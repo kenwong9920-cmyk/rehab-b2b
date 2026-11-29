@@ -24,6 +24,22 @@ Dos medidas deciden qué muleta puede vender, y ninguna de las dos es el materia
 
 **Carga admisible, con su base.** Una cifra sin base no es una especificación. «200 lb» no es la misma afirmación que «100 kg por par», y un proveedor que no aclara cuál se aplica al modelo que le presentan le está diciendo algo sobre el resto de su expediente.
 
+## Tabla de tallas por estatura
+
+La muleta axilar parte de la estatura del usuario menos 41 cm y después se corrige con la regla del puño. La tabla es esa aritmética aplicada a las estaturas que aparecen en un pedido europeo, cruzada con los modelos cuyo rango de regulación cubre el resultado.
+
+| Estatura del usuario | Longitud de la muleta axilar, estatura − 41 cm | Modelo que la cubre |
+| --- | --- | --- |
+| 150 cm | 109 cm | [LM4205](/es/products/aluminum-axillary-foldable-under-arm-crutches-rehabilitation/), talla 95–115 cm |
+| 160 cm | 119 cm | LM4205, talla 115–135 cm |
+| 170 cm | 129 cm | LM4205, talla 115–135 cm |
+| 178 cm | 137 cm | [LM4208](/es/products/aluminum-alloy-axillary-underarm-crutches/), 95–155 cm |
+| 185 cm | 144 cm | LM4205, talla 135–155 cm |
+| 195 cm | 154 cm | LM4208, 95–155 cm |
+| 200 cm | 159 cm | [LM4206S2](/es/products/adjustable-aluminum-crutch/), 155–195 cm |
+
+Léala como punto de partida y no como un ajuste ya hecho. La resta de 41 cm supone una postura erguida con los hombros bajos; un usuario que camina inclinado hacia delante necesita que se le mida el puño directamente. Las muletas de antebrazo se ajustan desde el pliegue de la muñeca sobre su propio rango publicado: la LM4401 va de 91 a 118 cm en doce posiciones.
+
 ## La gama, en cifras
 
 Veintiuna referencias de muletas en este catálogo, sobre tres tipos de chasis y cuatro grupos de usuarios. La tabla siguiente recoge solo los modelos con valores publicados, que es la forma honesta de presentarlo: un catálogo en el que todas las casillas están rellenas suele ser uno en el que las cifras se inventaron.

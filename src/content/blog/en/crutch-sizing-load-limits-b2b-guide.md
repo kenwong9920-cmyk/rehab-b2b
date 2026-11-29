@@ -24,6 +24,22 @@ Two measurements decide which crutch you can sell, and neither of them is the tu
 
 **Load rating, with its basis stated.** A number without a basis is not a specification. "200 lb" is not the same statement as "100 kg per pair", and a supplier who will not say which one applies to the model in front of you is telling you something about the rest of the file.
 
+## Crutch size chart by height
+
+An axillary crutch starts at the user's stature minus 41 cm, then gets corrected against the handgrip rule above. The table is that arithmetic run across the heights that turn up in a European or North American purchase order, matched to the models whose adjustment range covers the result.
+
+| User height | Axillary crutch length, stature − 41 cm | Model whose range covers it |
+| --- | --- | --- |
+| 150 cm / 4'11" | 109 cm | [LM4205](/en/products/aluminum-axillary-foldable-under-arm-crutches-rehabilitation/), 95–115 cm size |
+| 160 cm / 5'3" | 119 cm | LM4205, 115–135 cm size |
+| 170 cm / 5'7" | 129 cm | LM4205, 115–135 cm size |
+| 178 cm / 5'10" | 137 cm | [LM4208](/en/products/aluminum-alloy-axillary-underarm-crutches/), 95–155 cm |
+| 185 cm / 6'1" | 144 cm | LM4205, 135–155 cm size |
+| 195 cm / 6'5" | 154 cm | LM4208, 95–155 cm |
+| 200 cm / 6'7" | 159 cm | [LM4206S2](/en/products/adjustable-aluminum-crutch/), 155–195 cm |
+
+Read the column as a starting point, not a fitting. The 41 cm subtraction assumes an upright stance with relaxed shoulders; a user who walks with a forward lean needs the handgrip measured directly. Forearm models are fitted from the wrist crease on their own published range instead — the LM4401 runs 91–118 cm across twelve positions.
+
 ## The range, by the numbers
 
 Twenty-one crutch SKUs sit in this catalogue, across three frame types and four user groups. The table below is only the subset with published figures — which is the honest way to present it, because a catalogue where every cell is filled is usually one where the numbers were invented.
