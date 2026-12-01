@@ -31,7 +31,15 @@ const resourceLinks = [
     : []),
 ];
 
-const productLinks = PRODUCT_CATEGORIES.slice(0, 4).map((cat) => ({
+/**
+ * 页脚分类链接 = 全部分类。
+ * 原为 slice(0, 4)，只列前 4 个（walking-aids / crutches / walking-canes / walkers），
+ * bath-safety / toilet-safety / commode-chairs 三个商业分类因此**全站没有任何站级链接**：
+ * 实测 en 站入链 135 vs 39 / 21 / 24。这三个恰是 shower chair / commode chair / toilet rail
+ * 三个高意图 B2B 词组的落地页，且拿到展现时位次已在首页（de toilet-safety 5.0、
+ * fr toilet-safety 5.0、ko bath-safety 2.0）——是曝光不足，不是相关性不足。
+ */
+const productLinks = PRODUCT_CATEGORIES.map((cat) => ({
   href: `/${locale}/products/category/${cat.slug}/`,
   label: t(cat.nameKey),
 }));
