@@ -2,7 +2,7 @@
 title: "Duschstuhl: Sitzmaße und Sitzhöhe"
 description: "Drei von vierzehn Badhilfen nennen eine Sitzgröße. Was Sitzbreite, Sitztiefe und Sitzhöhe entscheiden, warum Stufen keine Höhe sind und die Mindestbestellmenge."
 date: 2026-11-18
-image: "https://bsg-i.nbxc.com/product/a0/53/4b/73101d2742f62b421068596f2b.jpg"
+image: "https://bsg-i.nbxc.com/product/a0/53/4b/73101d2742f62b421068596f2b.jpg@80Q_1200w.jpg"
 category: "Badehilfen"
 tags:
   - "Duschstuhl"
@@ -12,7 +12,7 @@ tags:
   - "Großhandel"
 ---
 
-![Weißer Duschstuhl aus Aluminium, 500 lb Traglast, Sitz mit Ablauflöchern und Schaumstoffarmlehnen](https://bsg-i.nbxc.com/product/a0/53/4b/73101d2742f62b421068596f2b.jpg)
+![Weißer Duschstuhl aus Aluminium, 500 lb Traglast, Sitz mit Ablauflöchern und Schaumstoffarmlehnen](https://bsg-i.nbxc.com/product/a0/53/4b/73101d2742f62b421068596f2b.jpg@80Q_800w.jpg)
 
 Ein Duschstuhl scheitert an der Passform, bevor er an der Traglast scheitert. Von vierzehn Badhilfen in diesem Katalog nennen neun eine Traglast und nur drei eine Sitzgröße — dabei entscheidet der Sitz, ob der Nutzer sitzen bleibt. Sitzbreite, Sitztiefe und Sitzhöhe über dem Boden sind die drei Zahlen, die zuerst feststehen müssen; das Rahmenmaterial folgt daraus.
 

@@ -2,7 +2,7 @@
 title: "Toilettenstuhl oder Toilettenaufsatz"
 description: "Vier von sechs Toilettenstühlen nennen 150 kg, zwei nennen nichts. Welche Modelle wirklich über die Toilette gehen und welcher RoHS-Bericht drei überspringt."
 date: 2026-11-25
-image: "https://bsg-i.nbxc.com/product/44/14/13/1d2187a57cad247c1f27b0fa31.jpg"
+image: "https://bsg-i.nbxc.com/product/44/14/13/1d2187a57cad247c1f27b0fa31.jpg@80Q_1200w.jpg"
 category: "Toilettenstühle"
 tags:
   - "Toilettenstuhl"
@@ -12,7 +12,7 @@ tags:
   - "B2B Beschaffung"
 ---
 
-![Faltbarer Toilettenstuhl mit wasserdichtem Lederbezug und Höhenverstellung](https://bsg-i.nbxc.com/product/44/14/13/1d2187a57cad247c1f27b0fa31.jpg)
+![Faltbarer Toilettenstuhl mit wasserdichtem Lederbezug und Höhenverstellung](https://bsg-i.nbxc.com/product/44/14/13/1d2187a57cad247c1f27b0fa31.jpg@80Q_800w.jpg)
 
 „Toilettenstuhl" ist im deutschen Fachhandel ein Sammelbegriff für zwei Produkte, die verschiedene Probleme lösen. Das eine ist ein Gestell über der vorhandenen Toilette — es muss nicht geleert werden. Das andere ist ein Stuhl mit eigenem Eimer für einen Raum ohne Wasseranschluss. Von den sechs SKUs dieser Serie nennen nur zwei die Über-Toiletten-Nutzung in der Spezifikation; die übrigen sind Eimergeräte, und bei einem davon fehlen Traglast und Werkstoff vollständig.
 

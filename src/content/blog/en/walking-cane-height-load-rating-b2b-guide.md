@@ -2,7 +2,7 @@
 title: "Cane Height and Load: The Spec Sheet"
 description: "Handle height range, a published load figure and folded length decide the cane SKU. Eight models by the numbers, and the standard behind a 100 kg column."
 date: 2026-11-12
-image: "https://bsg-i.nbxc.com/product/a1/4d/b7/68cd6f13d00b156bbd4e896ae4.jpg"
+image: "https://bsg-i.nbxc.com/product/a1/4d/b7/68cd6f13d00b156bbd4e896ae4.jpg@80Q_1200w.jpg"
 category: "Walking canes"
 tags:
   - "walking canes"
@@ -12,7 +12,7 @@ tags:
   - "grosshandel"
 ---
 
-![Carbon fibre folding cane with a rosewood T-handle and a reinforced TPR ferrule](https://bsg-i.nbxc.com/product/a1/4d/b7/68cd6f13d00b156bbd4e896ae4.jpg)
+![Carbon fibre folding cane with a rosewood T-handle and a reinforced TPR ferrule](https://bsg-i.nbxc.com/product/a1/4d/b7/68cd6f13d00b156bbd4e896ae4.jpg@80Q_800w.jpg)
 
 Every cane in this catalogue that publishes a load figure publishes the same one: 100 kg. That holds for a 120 g stick and for a 750 g model with an armrest. The uniformity matters: the load column will not separate one SKU from another. What separates them is the height range, the standard the model was actually tested against, and the folded length.
 

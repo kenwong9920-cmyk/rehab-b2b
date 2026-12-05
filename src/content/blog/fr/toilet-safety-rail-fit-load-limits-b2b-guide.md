@@ -2,7 +2,7 @@
 title: "Barre de sécurité WC : pose et charge"
 description: "Une barre à serrage échoue sur trois cotes, pas sur le prix. Les mesures à prendre avant le devis, les fixations qui tiennent, et la charge que vous pouvez vérifier."
 date: 2026-11-04
-image: "https://bsg-i.nbxc.com/product/b9/63/06/a7136a408771e0558b070902b2.jpg"
+image: "https://bsg-i.nbxc.com/product/b9/63/06/a7136a408771e0558b070902b2.jpg@80Q_1200w.jpg"
 category: "Sécurité WC"
 tags:
   - "barre de sécurité WC"
@@ -11,7 +11,7 @@ tags:
   - "achat en gros"
 ---
 
-![Barre de sécurité WC en inox mat crème avec poignées rembourrées](https://bsg-i.nbxc.com/product/b9/63/06/a7136a408771e0558b070902b2.jpg)
+![Barre de sécurité WC en inox mat crème avec poignées rembourrées](https://bsg-i.nbxc.com/product/b9/63/06/a7136a408771e0558b070902b2.jpg@80Q_800w.jpg)
 
 Une barre de sécurité à serrage est un cadre qui transmet l'effort au sol et à la cuvette par deux points de serrage. Elle lâche au serrage et aux pieds, pratiquement jamais dans le tube. Les questions qui décident d'un achat sont donc géométriques : le support de serrage passe-t-il à côté des charnières, les pieds filetés atteignent-ils le sol, et le cadre se place-t-il derrière la cuvette plutôt qu'au-dessus. Les écarts de prix dans cette catégorie sont faibles — **10 à 15 US$ FOB** sur quatre modèles — et le mauvais cadre coûte cher à n'importe quel prix.
 

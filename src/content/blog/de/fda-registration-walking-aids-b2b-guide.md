@@ -2,7 +2,7 @@
 title: "FDA-Registrierung für Gehhilfen"
 description: "Registrierung, Listing und 510(k)-Freistellung sind drei verschiedene Dinge. Was eine Gehhilfe braucht, wer es einreicht und was im Jahresfenster schiefgeht."
 date: 2026-11-02
-image: "https://bsg-i.nbxc.com/product/35/2c/2d/d30d5a06eadbb7d1dfd8eaef86.jpg"
+image: "https://bsg-i.nbxc.com/product/35/2c/2d/d30d5a06eadbb7d1dfd8eaef86.jpg@80Q_1200w.jpg"
 category: "Krücken"
 tags:
   - "FDA"
@@ -11,7 +11,7 @@ tags:
   - "USA-Export"
 ---
 
-![Aluminium-Achselkrücken mit ergonomischen Griffen und Höhenverstellung](https://bsg-i.nbxc.com/product/35/2c/2d/d30d5a06eadbb7d1dfd8eaef86.jpg)
+![Aluminium-Achselkrücken mit ergonomischen Griffen und Höhenverstellung](https://bsg-i.nbxc.com/product/35/2c/2d/d30d5a06eadbb7d1dfd8eaef86.jpg@80Q_800w.jpg)
 
 Eine Gehhilfe, die in die USA geht, ist ein Medizinprodukt der Klasse I — und praktisch alle sind von der 510(k)-Vorabanmeldung freigestellt. Genau an diesem Satz hören die meisten Käufer auf zu lesen, und genau dort beginnen die Konformitätsprobleme. Denn die Freistellung von der Vorabanmeldung ist keine Freistellung von der Regulierung: Die Produktionsstätte muss registriert sein, jedes Produkt muss gelistet werden, das Etikett muss den Vorgaben entsprechen — und die Registrierung verfällt jedes Jahr, wenn niemand sie erneuert.
 

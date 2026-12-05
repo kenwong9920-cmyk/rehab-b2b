@@ -2,7 +2,7 @@
 title: "Chaise percée : largeur pliée"
 description: "Largeur pliée de 17 cm, charge de 150 kg, cinq hauteurs d'assise et un seau de 33×28×13 cm : les quatre chiffres qui décident d'une commande, sur sept modèles."
 date: 2026-11-09
-image: "https://bsg-i.nbxc.com/product/e1/04/af/9f5972100ec3d03bd45ad565a5.jpg"
+image: "https://bsg-i.nbxc.com/product/e1/04/af/9f5972100ec3d03bd45ad565a5.jpg@80Q_1200w.jpg"
 category: "Chaises percées"
 tags:
   - "chaise percée"
@@ -12,7 +12,7 @@ tags:
   - "grossiste"
 ---
 
-![Chaise percée pliante en acier laqué blanc avec dossier rabattable en cuir](https://bsg-i.nbxc.com/product/e1/04/af/9f5972100ec3d03bd45ad565a5.jpg)
+![Chaise percée pliante en acier laqué blanc avec dossier rabattable en cuir](https://bsg-i.nbxc.com/product/e1/04/af/9f5972100ec3d03bd45ad565a5.jpg@80Q_800w.jpg)
 
 « Renforcé » est le mot le plus employé et le moins utile de cette catégorie. Une chaise percée s'achète sur quatre chiffres — plage de hauteur d'assise, largeur pliée, dimensions du seau et charge admissible — et chacun se vérifie avant l'arrivée de l'échantillon. Voici comment ces quatre grandeurs se comportent sur nos sept modèles, où la gamme s'arrête, et quelles lignes inscrire au bon de commande pour que le conteneur corresponde au catalogue imprimé.
 

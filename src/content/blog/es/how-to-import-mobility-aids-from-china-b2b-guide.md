@@ -2,7 +2,7 @@
 title: "Importar ayudas a la marcha desde China"
 description: "Nueve pasos del control del proveedor a la primera entrega: quién emite cada documento, qué entra en el coste puesto en destino y dónde se pierde dinero."
 date: 2026-11-02
-image: "https://bsg-i.nbxc.com/product/ca/7a/2b/13ecba8608845251139a5080f6.jpg"
+image: "https://bsg-i.nbxc.com/product/ca/7a/2b/13ecba8608845251139a5080f6.jpg@80Q_1200w.jpg"
 category: "Andadores y rollators"
 tags:
   - "importación"
@@ -11,7 +11,7 @@ tags:
   - "conformidad"
 ---
 
-![Rollator ligero de dos ruedas con frenos de mano y asiento acolchado](https://bsg-i.nbxc.com/product/ca/7a/2b/13ecba8608845251139a5080f6.jpg)
+![Rollator ligero de dos ruedas con frenos de mano y asiento acolchado](https://bsg-i.nbxc.com/product/ca/7a/2b/13ecba8608845251139a5080f6.jpg@80Q_800w.jpg)
 
 Lo caro de importar ayudas a la marcha no es el precio unitario. Son los documentos de los que no sabía que era responsable, y el coste fijo de un envío que usted dividió en tres. Un andador es un producto sanitario de clase I tanto en la UE como en Estados Unidos: el proceso empieza antes del pedido y no termina al descargar el contenedor. Esta es la secuencia, con el responsable de cada paso marcado.
 

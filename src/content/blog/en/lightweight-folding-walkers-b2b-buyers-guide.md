@@ -2,7 +2,7 @@
 title: "Lightweight Folding Walker Buyer's Guide"
 description: "Six folding walkers and rollators on one frame platform: flat 100-unit MOQ, 15–30 day lead time, US$12–20 FOB, and the specs that decide returns."
 date: 2026-10-26
-image: "https://bsg-i.nbxc.com/product/ca/7a/2b/13ecba8608845251139a5080f6.jpg"
+image: "https://bsg-i.nbxc.com/product/ca/7a/2b/13ecba8608845251139a5080f6.jpg@80Q_1200w.jpg"
 category: "Walkers"
 tags:
   - "folding walker"
@@ -11,7 +11,7 @@ tags:
   - "walkers"
 ---
 
-![Lightweight black two-wheel rollator with padded seat and hand brakes](https://bsg-i.nbxc.com/product/ca/7a/2b/13ecba8608845251139a5080f6.jpg)
+![Lightweight black two-wheel rollator with padded seat and hand brakes](https://bsg-i.nbxc.com/product/ca/7a/2b/13ecba8608845251139a5080f6.jpg@80Q_800w.jpg)
 
 Weight in a folding walker is not decided by the frame tube alone. It is decided by three things: what the leg tubes are made of, how the folding joint is built, and how much hardware — wheels, brakes, seat — you bolt onto the platform. Our range of six models sits on a single frame platform with a flat **100-unit MOQ per SKU**, so the buying decision is not "how cheap can I get a walker" but "which three of these six configurations will my market actually reorder".
 

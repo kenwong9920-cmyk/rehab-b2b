@@ -2,7 +2,7 @@
 title: "Béquilles pliantes : longueur et fret"
 description: "Dix des vingt et une béquilles se plient, cinq publient une longueur pliée. 45 cm contre 61,5 cm, et un colis de 44,5 cm facturé 1,89 kg pour 1,13 kg."
 date: 2026-11-23
-image: "https://bsg-i.nbxc.com/product/7d/a1/5c/6ad30c43c8c5326b59018d25e1.jpg"
+image: "https://bsg-i.nbxc.com/product/7d/a1/5c/6ad30c43c8c5326b59018d25e1.jpg@80Q_1200w.jpg"
 category: "Béquilles"
 tags:
   - "béquilles pliantes"
@@ -12,7 +12,7 @@ tags:
   - "achat b2b"
 ---
 
-![Béquilles axillaires pliantes en aluminium, finition imitation bois et embouts renforcés](https://bsg-i.nbxc.com/product/7d/a1/5c/6ad30c43c8c5326b59018d25e1.jpg)
+![Béquilles axillaires pliantes en aluminium, finition imitation bois et embouts renforcés](https://bsg-i.nbxc.com/product/7d/a1/5c/6ad30c43c8c5326b59018d25e1.jpg@80Q_800w.jpg)
 
 Une béquille pliante s'achète pour deux raisons : le patient doit la rapporter chez lui, ou le revendeur doit l'expédier. Les deux raisons portent sur la longueur, pas sur la solidité. Dix des vingt et un modèles se plient, cinq publient une longueur pliée, et ces cinq se répartissent en deux camps — 45 cm pour les conceptions en trois sections, 61,5 cm pour le modèle en deux sections. Tout le reste de cette comparaison découle de ces 16,5 cm.
 

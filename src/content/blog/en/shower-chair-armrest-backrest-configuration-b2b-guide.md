@@ -2,7 +2,7 @@
 title: "Shower Chair: Armrest or No Armrest"
 description: "Only three of fourteen bath-safety records publish an armrest, eight publish a backrest. Which configuration fits a side transfer, a carer wash, a 350 kg user."
 date: 2026-12-02
-image: "https://bsg-i.nbxc.com/product/0c/9e/16/3dc2fafa54f643a81f97f1d90f.jpg"
+image: "https://bsg-i.nbxc.com/product/0c/9e/16/3dc2fafa54f643a81f97f1d90f.jpg@80Q_1200w.jpg"
 category: "Bath safety"
 tags:
   - "shower chair"
@@ -12,7 +12,7 @@ tags:
   - "b2b sourcing"
 ---
 
-![Aluminium shower stool with flip-up backrest and U-shaped seat](https://bsg-i.nbxc.com/product/0c/9e/16/3dc2fafa54f643a81f97f1d90f.jpg)
+![Aluminium shower stool with flip-up backrest and U-shaped seat](https://bsg-i.nbxc.com/product/0c/9e/16/3dc2fafa54f643a81f97f1d90f.jpg@80Q_800w.jpg)
 
 Armrests and backrests are sold as comfort, and bought as transfer equipment. A fixed armrest gives an independent user something to push up from; the same armrest blocks a lateral transfer from a wheelchair. A flip-back backrest gives a carer access to wash a back; a hinged backrest is also the one part of the chair that moves while the user leans on it. Decide who transfers the user and who washes them before you look at the load rating — in this catalogue fourteen bath-safety records publish a backrest on eight and an armrest on three.
 

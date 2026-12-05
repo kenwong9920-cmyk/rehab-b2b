@@ -2,7 +2,7 @@
 title: "Faltstock oder Stock: Gewicht und Maß"
 description: "Ein Gelenk kostet 200 Gramm und bringt 34 cm. Siebzehn Faltstöcke gegen fünf starre Gehstöcke — Gewicht, Faltmaß, Frachtvolumen und die Kappe, die verschleißt."
 date: 2026-11-18
-image: "https://bsg-i.nbxc.com/product/0a/31/cb/71fa1f3823aa157ab44850e80e.jpg"
+image: "https://bsg-i.nbxc.com/product/0a/31/cb/71fa1f3823aa157ab44850e80e.jpg@80Q_1200w.jpg"
 category: "Gehstöcke"
 tags:
   - "Faltstock"
@@ -12,7 +12,7 @@ tags:
   - "Großhandel"
 ---
 
-![Schwarzer Carbon-Faltstock mit ergonomischem PP-Griff und Gummikappe](https://bsg-i.nbxc.com/product/0a/31/cb/71fa1f3823aa157ab44850e80e.jpg)
+![Schwarzer Carbon-Faltstock mit ergonomischem PP-Griff und Gummikappe](https://bsg-i.nbxc.com/product/0a/31/cb/71fa1f3823aa157ab44850e80e.jpg@80Q_800w.jpg)
 
 Falten ist kein Ausstattungsmerkmal, sondern ein Tausch: Sie geben Gewicht ab und gewinnen 34 cm Staumaß. In diesem Katalog wiegt der starre Carbonstock 120 g, die Faltstöcke beginnen bei 330 g — das 2,75-Fache der Masse für einen Stock, der in einen 35-cm-Karton passt. Siebzehn von zweiundzwanzig Stockartikeln sind Faltstöcke. Dieses Verhältnis ist kein Zufall: Es ist das, was der Fachhandel in Deutschland und Japan nachfragt, und der Grund, warum der starre Stock zur Spezialität geworden ist statt zur Voreinstellung.
 

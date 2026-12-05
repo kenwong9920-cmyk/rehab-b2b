@@ -2,7 +2,7 @@
 title: "Gehstock: Höhe und Belastbarkeit"
 description: "Griffhöhe, Last und Faltlänge entscheiden die Artikelnummer, nicht das Rohrmaterial. Acht Modelle in Zahlen und das Prüfzeugnis hinter der 100-kg-Spalte."
 date: 2026-11-12
-image: "https://bsg-i.nbxc.com/product/a1/4d/b7/68cd6f13d00b156bbd4e896ae4.jpg"
+image: "https://bsg-i.nbxc.com/product/a1/4d/b7/68cd6f13d00b156bbd4e896ae4.jpg@80Q_1200w.jpg"
 category: "Gehhilfen"
 tags:
   - "Gehstock"
@@ -12,7 +12,7 @@ tags:
   - "Großhandel"
 ---
 
-![Carbon-Faltstock mit Rosenholz-T-Griff und verstärkter TPR-Spitze](https://bsg-i.nbxc.com/product/a1/4d/b7/68cd6f13d00b156bbd4e896ae4.jpg)
+![Carbon-Faltstock mit Rosenholz-T-Griff und verstärkter TPR-Spitze](https://bsg-i.nbxc.com/product/a1/4d/b7/68cd6f13d00b156bbd4e896ae4.jpg@80Q_800w.jpg)
 
 Jeder Gehstock in diesem Katalog, der eine Last angibt, gibt dieselbe an: 100 kg. Das gilt für einen 120-g-Stock genauso wie für ein 750-g-Modell mit Armauflage. Diese Gleichförmigkeit ist die erste Beobachtung für einen Einkäufer: Über die Lastspalte lassen sich Artikelnummern nicht trennen. Getrennt werden sie über den Höhenbereich, das Prüfzeugnis hinter dem Modell und die Faltlänge.
 

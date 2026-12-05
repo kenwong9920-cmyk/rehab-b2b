@@ -2,7 +2,7 @@
 title: "Chaise de douche : alu ou acier"
 description: "En milieu humide, le cadre lâche rarement sur la charge : il lâche au raccord de pied et au tube coupé. Épaisseur de paroi, finition et poids sur sept modèles."
 date: 2026-11-12
-image: "https://bsg-i.nbxc.com/product/a6/3d/33/02de2dee49aba871ef7a9dbc38.jpg"
+image: "https://bsg-i.nbxc.com/product/a6/3d/33/02de2dee49aba871ef7a9dbc38.jpg@80Q_1200w.jpg"
 category: "Aides au bain"
 tags:
   - "chaise de douche"
@@ -12,7 +12,7 @@ tags:
   - "grossiste"
 ---
 
-![Chaise de douche extra-large en acier inoxydable, assise moulée et pieds antidérapants inclinés](https://bsg-i.nbxc.com/product/a6/3d/33/02de2dee49aba871ef7a9dbc38.jpg)
+![Chaise de douche extra-large en acier inoxydable, assise moulée et pieds antidérapants inclinés](https://bsg-i.nbxc.com/product/a6/3d/33/02de2dee49aba871ef7a9dbc38.jpg@80Q_800w.jpg)
 
 Une chaise de douche ne lâche presque jamais sur sa charge déclarée. Elle lâche au raccord de pied, au tube coupé net, ou sur la vis qui tient le support d'assise — trois endroits où la finition s'arrête et où le métal nu commence. La question du matériau est donc en réalité une question d'épaisseur de paroi et de traitement de surface : c'est pourquoi un cadre aluminium de 1,2 mm donné pour 150 kg survit à un cadre acier plus lourd qui n'annonce rien.
 

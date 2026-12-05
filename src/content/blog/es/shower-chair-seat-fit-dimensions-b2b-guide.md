@@ -2,7 +2,7 @@
 title: "Silla de ducha: asiento y altura"
 description: "Tres de catorce fichas de baño publican el tamaño del asiento. Qué deciden anchura, profundidad y altura, por qué un número de posiciones no es una altura."
 date: 2026-11-18
-image: "https://bsg-i.nbxc.com/product/a0/53/4b/73101d2742f62b421068596f2b.jpg"
+image: "https://bsg-i.nbxc.com/product/a0/53/4b/73101d2742f62b421068596f2b.jpg@80Q_1200w.jpg"
 category: "Seguridad en baño"
 tags:
   - "silla de ducha"
@@ -12,7 +12,7 @@ tags:
   - "mayorista"
 ---
 
-![Silla de ducha de aluminio blanca, 500 lb de carga, asiento con orificios de desagüe y reposabrazos de espuma](https://bsg-i.nbxc.com/product/a0/53/4b/73101d2742f62b421068596f2b.jpg)
+![Silla de ducha de aluminio blanca, 500 lb de carga, asiento con orificios de desagüe y reposabrazos de espuma](https://bsg-i.nbxc.com/product/a0/53/4b/73101d2742f62b421068596f2b.jpg@80Q_800w.jpg)
 
 Una silla de ducha falla por ajuste antes de fallar por carga. De las catorce fichas de la familia de baño en este catálogo, nueve publican una carga admisible y solo tres publican el tamaño del asiento — y es el asiento lo que decide si el usuario permanece sentado. Anchura, profundidad y altura sobre el suelo son las tres cifras que hay que fijar primero; el material del bastidor es una consecuencia.
 

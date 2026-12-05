@@ -2,7 +2,7 @@
 title: "Crutch Sizing Chart: Axillary vs Forearm"
 description: "Handgrip height, underarm clearance and a published load rating decide the model, not the material: three measurements, 21 crutches by the numbers, and the PO lines."
 date: 2026-11-09
-image: "https://bsg-i.nbxc.com/product/7d/a1/5c/6ad30c43c8c5326b59018d25e1.jpg"
+image: "https://bsg-i.nbxc.com/product/7d/a1/5c/6ad30c43c8c5326b59018d25e1.jpg@80Q_1200w.jpg"
 category: "Crutches"
 tags:
   - "axillary crutches"
@@ -12,7 +12,7 @@ tags:
   - "b2b sourcing"
 ---
 
-![Carbon fibre elbow crutch with a contoured PP cuff and a thickened TPR tip](https://bsg-i.nbxc.com/product/7d/a1/5c/6ad30c43c8c5326b59018d25e1.jpg)
+![Carbon fibre elbow crutch with a contoured PP cuff and a thickened TPR tip](https://bsg-i.nbxc.com/product/7d/a1/5c/6ad30c43c8c5326b59018d25e1.jpg@80Q_800w.jpg)
 
 Two measurements decide which crutch you can sell, and neither of them is the tube material. The handgrip has to sit at the wrist crease of a standing user, and an axillary crutch has to leave two to three finger widths of clearance below the armpit. Get those wrong and you have a crutch that is returned for a sore wrist or, worse, for nerve pressure under the arm. Everything else — carbon versus aluminium, folding versus fixed, 100 kg versus 200 lb — is a decision made after those two numbers are fixed.
 

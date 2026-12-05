@@ -2,7 +2,7 @@
 title: "Dimensionner un déambulateur enfant"
 description: "L'âge ne dimensionne rien : la hauteur de poignée décide. Les deux cotes à figer, trois modèles enfant comparés et les documents qu'exige un dispositif de classe I."
 date: 2026-11-04
-image: "https://bsg-i.nbxc.com/product/9c/3f/3d/8205421f56e3d423f6051c1688.jpg"
+image: "https://bsg-i.nbxc.com/product/9c/3f/3d/8205421f56e3d423f6051c1688.jpg@80Q_1200w.jpg"
 category: "Aides à la marche"
 tags:
   - "déambulateur enfant"
@@ -11,7 +11,7 @@ tags:
   - "achat en gros"
 ---
 
-![Déambulateur enfant avec motifs imprimés sur les tubes de jambe](https://bsg-i.nbxc.com/product/9c/3f/3d/8205421f56e3d423f6051c1688.jpg)
+![Déambulateur enfant avec motifs imprimés sur les tubes de jambe](https://bsg-i.nbxc.com/product/9c/3f/3d/8205421f56e3d423f6051c1688.jpg@80Q_800w.jpg)
 
 Les tranches d'âge sont un raccourci commercial, la hauteur de poignée est la spécification. Un cadre trop haut oblige l'enfant à se suspendre aux poignées : c'est le cadre qui porte le poids, plus le sol. Un cadre trop bas impose une position courbée et annule l'intérêt du dispositif. Avant de comparer les prix, figez trois chiffres avec votre fournisseur : la **plage de hauteur de poignée**, la **largeur intérieure du cadre** et la **profondeur pliée**.
 

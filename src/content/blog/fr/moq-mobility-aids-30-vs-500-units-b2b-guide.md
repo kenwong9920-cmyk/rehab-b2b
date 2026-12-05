@@ -2,7 +2,7 @@
 title: "Quantité minimale de commande : 30 à 500"
 description: "Un catalogue qui va de 30 à 500 pièces par référence. D'où viennent ces planchers, ce que coûte vraiment un petit premier lot et comment monter un conteneur mixte."
 date: 2026-10-28
-image: "https://bsg-i.nbxc.com/product/a8/c8/a0/4e41e8659dd549881c675bff4d.jpg"
+image: "https://bsg-i.nbxc.com/product/a8/c8/a0/4e41e8659dd549881c675bff4d.jpg@80Q_1200w.jpg"
 category: "Chaises percées"
 tags:
   - "quantité minimale"
@@ -11,7 +11,7 @@ tags:
   - "sourcing"
 ---
 
-![Chaise percée pliante en acier à haut carbone avec assise en cuir imperméable](https://bsg-i.nbxc.com/product/a8/c8/a0/4e41e8659dd549881c675bff4d.jpg)
+![Chaise percée pliante en acier à haut carbone avec assise en cuir imperméable](https://bsg-i.nbxc.com/product/a8/c8/a0/4e41e8659dd549881c675bff4d.jpg@80Q_800w.jpg)
 
 La quantité minimale de commande n'est pas une position de négociation. C'est un calcul de coût de série que l'usine a déjà fait pour vous, et l'écart de 30 à 500 pièces dans un même catalogue est une carte de l'outillage que chaque modèle exige. Notre gamme de chaises percées démarre à **30 pièces** sur un modèle pliant en acier et monte à **500** sur un modèle rembourré. Entre les deux, il n'y a pas de politique commerciale : il y a des gabarits de soudure, un moule d'assise et un sous-ensemble en cuir cousu.
 

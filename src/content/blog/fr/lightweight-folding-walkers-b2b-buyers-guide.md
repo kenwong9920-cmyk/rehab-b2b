@@ -2,7 +2,7 @@
 title: "Déambulateurs pliants : guide d'achat"
 description: "Six déambulateurs et rollators sur un même châssis : 100 pièces de MOQ, 15–30 jours de délai, 12–20 US$ FOB. D'où vient le poids et quelles specs éviter les retours."
 date: 2026-10-26
-image: "https://bsg-i.nbxc.com/product/ca/7a/2b/13ecba8608845251139a5080f6.jpg"
+image: "https://bsg-i.nbxc.com/product/ca/7a/2b/13ecba8608845251139a5080f6.jpg@80Q_1200w.jpg"
 category: "Aides à la marche"
 tags:
   - "déambulateur"
@@ -10,7 +10,7 @@ tags:
   - "grossiste"
 ---
 
-![Rollator noir léger à deux roues, assise rembourrée et freins à main](https://bsg-i.nbxc.com/product/ca/7a/2b/13ecba8608845251139a5080f6.jpg)
+![Rollator noir léger à deux roues, assise rembourrée et freins à main](https://bsg-i.nbxc.com/product/ca/7a/2b/13ecba8608845251139a5080f6.jpg@80Q_800w.jpg)
 
 Le poids d'un déambulateur pliant ne se décide pas au tube du châssis : il se décide au matériau des tubes de jambe, à la conception de l'articulation pliante et au nombre d'éléments rapportés — roues, freins, assise. Notre série compte six modèles sur une seule plateforme de châssis, avec **100 pièces de MOQ par référence**. La question n'est donc pas « combien coûte un déambulateur » mais « lesquelles de ces six configurations mon marché recommandera une deuxième fois ».
 

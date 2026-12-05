@@ -2,7 +2,7 @@
 title: "Silla orinal: ancho plegado y carga"
 description: "Ancho plegado de 17 cm, carga de 150 kg, cinco alturas de asiento y cubo de 33×28×13 cm: las cuatro cifras que deciden un pedido, en siete modelos."
 date: 2026-11-09
-image: "https://bsg-i.nbxc.com/product/e1/04/af/9f5972100ec3d03bd45ad565a5.jpg"
+image: "https://bsg-i.nbxc.com/product/e1/04/af/9f5972100ec3d03bd45ad565a5.jpg@80Q_1200w.jpg"
 category: "Sillas orinal"
 tags:
   - "silla orinal"
@@ -12,7 +12,7 @@ tags:
   - "mayorista"
 ---
 
-![Silla orinal plegable de acero lacado en blanco con respaldo abatible de cuero](https://bsg-i.nbxc.com/product/e1/04/af/9f5972100ec3d03bd45ad565a5.jpg)
+![Silla orinal plegable de acero lacado en blanco con respaldo abatible de cuero](https://bsg-i.nbxc.com/product/e1/04/af/9f5972100ec3d03bd45ad565a5.jpg@80Q_800w.jpg)
 
 «Reforzada» es la palabra más usada y menos útil de esta categoría. Una silla orinal se compra con cuatro cifras — rango de altura del asiento, ancho plegado, medidas del cubo y carga admisible — y todas se comprueban antes de que llegue la muestra. Lo que sigue es cómo se comportan esas cuatro magnitudes en nuestros siete modelos, dónde termina la gama y qué líneas hay que poner en el pedido para que el contenedor coincida con el catálogo que ya imprimió.
 

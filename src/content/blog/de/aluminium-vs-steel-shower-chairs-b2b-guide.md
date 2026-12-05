@@ -2,7 +2,7 @@
 title: "Duschstuhl: Aluminium oder Edelstahl"
 description: "Im Nassbereich versagt der Rahmen selten an der Last, sondern am Beingelenk und am offenen Rohrende. Wandstärke, Finish und Gewicht über sieben Modelle, in Zahlen."
 date: 2026-11-12
-image: "https://bsg-i.nbxc.com/product/a6/3d/33/02de2dee49aba871ef7a9dbc38.jpg"
+image: "https://bsg-i.nbxc.com/product/a6/3d/33/02de2dee49aba871ef7a9dbc38.jpg@80Q_1200w.jpg"
 category: "Badehilfen"
 tags:
   - "Duschstuhl"
@@ -12,7 +12,7 @@ tags:
   - "Großhandel"
 ---
 
-![Weißer Schwerlast-Duschstuhl aus Edelstahl mit Blasform-Sitz und abgewinkelten rutschfesten Füßen](https://bsg-i.nbxc.com/product/a6/3d/33/02de2dee49aba871ef7a9dbc38.jpg)
+![Weißer Schwerlast-Duschstuhl aus Edelstahl mit Blasform-Sitz und abgewinkelten rutschfesten Füßen](https://bsg-i.nbxc.com/product/a6/3d/33/02de2dee49aba871ef7a9dbc38.jpg@80Q_800w.jpg)
 
 Ein Duschstuhl versagt fast nie an der ausgewiesenen Last. Er versagt am Beingelenk, am abgeschnittenen Rohrende oder an der Schraube, die den Sitzträger hält — drei Stellen, an denen das Finish aufhört und blankes Metall beginnt. Deshalb ist die Materialfrage in Wahrheit eine Frage nach Wandstärke und Oberflächenbehandlung, und deshalb überlebt ein Aluminiumrahmen mit 1,2 mm Wand und 150 kg einen schwereren Stahlrahmen, der gar nichts ausweist.
 

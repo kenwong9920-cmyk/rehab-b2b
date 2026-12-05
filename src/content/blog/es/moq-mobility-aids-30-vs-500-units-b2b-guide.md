@@ -2,7 +2,7 @@
 title: "Cantidad mínima de pedido: 30 o 500"
 description: "Un catálogo que va de 30 a 500 unidades por referencia. De dónde salen esos mínimos, qué cuesta de verdad un primer pedido pequeño y cómo montar un contenedor mixto."
 date: 2026-10-28
-image: "https://bsg-i.nbxc.com/product/a8/c8/a0/4e41e8659dd549881c675bff4d.jpg"
+image: "https://bsg-i.nbxc.com/product/a8/c8/a0/4e41e8659dd549881c675bff4d.jpg@80Q_1200w.jpg"
 category: "Sillas inodoro"
 tags:
   - "cantidad mínima"
@@ -11,7 +11,7 @@ tags:
   - "aprovisionamiento"
 ---
 
-![Silla inodoro plegable de acero al alto carbono con asiento de cuero impermeable](https://bsg-i.nbxc.com/product/a8/c8/a0/4e41e8659dd549881c675bff4d.jpg)
+![Silla inodoro plegable de acero al alto carbono con asiento de cuero impermeable](https://bsg-i.nbxc.com/product/a8/c8/a0/4e41e8659dd549881c675bff4d.jpg@80Q_800w.jpg)
 
 La cantidad mínima de pedido no es una postura negociadora. Es un cálculo de coste de preparación que la fábrica ya ha hecho por usted, y la horquilla de 30 a 500 unidades dentro de un mismo catálogo es un mapa de la utillaje que exige cada modelo. Nuestra gama de sillas inodoro arranca en **30 unidades** en un modelo plegable de acero y llega a **500** en uno acolchado. Entre ambos números no hay política comercial: hay plantillas de soldadura, un molde de asiento y un conjunto de cuero cosido.
 

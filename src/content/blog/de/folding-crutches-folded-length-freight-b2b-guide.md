@@ -2,7 +2,7 @@
 title: "Faltbare Achselstützen: Länge und Fracht"
 description: "Zehn von 21 Gehhilfen sind faltbar, fünf nennen ein Faltmaß. 45 cm gegen 61,5 cm — und ein 44,5-cm-Karton, der 1,89 kg für 1,13 kg Inhalt berechnet."
 date: 2026-11-23
-image: "https://bsg-i.nbxc.com/product/7d/a1/5c/6ad30c43c8c5326b59018d25e1.jpg"
+image: "https://bsg-i.nbxc.com/product/7d/a1/5c/6ad30c43c8c5326b59018d25e1.jpg@80Q_1200w.jpg"
 category: "Gehhilfen"
 tags:
   - "Achselstützen"
@@ -12,7 +12,7 @@ tags:
   - "Großhandel"
 ---
 
-![Aluminium-Achselstützen mit Holzimitat-Finish und verstärkten Kappen](https://bsg-i.nbxc.com/product/7d/a1/5c/6ad30c43c8c5326b59018d25e1.jpg)
+![Aluminium-Achselstützen mit Holzimitat-Finish und verstärkten Kappen](https://bsg-i.nbxc.com/product/7d/a1/5c/6ad30c43c8c5326b59018d25e1.jpg@80Q_800w.jpg)
 
 Eine faltbare Gehhilfe kauft man aus zwei Gründen: Der Patient muss sie nach Hause bringen, oder der Händler muss sie verschicken. Beide Gründe betreffen die Länge, nicht die Festigkeit. Zehn der einundzwanzig Artikel sind faltbar, fünf nennen ein Faltmaß, und diese fünf teilen sich in zwei Lager — 45 cm bei den dreiteiligen Bauformen, 61,5 cm beim zweiteiligen Modell. Alles Weitere in diesem Vergleich folgt aus diesen 16,5 cm.
 

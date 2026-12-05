@@ -2,7 +2,7 @@
 title: "Shower Chair Seats: HDPE, PU, Leather"
 description: "Seven of fourteen bath-safety models publish a seat material, four publish only a size, three publish nothing. What each seat does under daily disinfection."
 date: 2026-11-23
-image: "https://bsg-i.nbxc.com/product/b9/63/06/a7136a408771e0558b070902b2.jpg"
+image: "https://bsg-i.nbxc.com/product/b9/63/06/a7136a408771e0558b070902b2.jpg@80Q_1200w.jpg"
 category: "Bath safety"
 tags:
   - "shower chair"
@@ -12,7 +12,7 @@ tags:
   - "b2b sourcing"
 ---
 
-![White stainless steel heavy duty shower chair with blow-moulded seat and leather backrest](https://bsg-i.nbxc.com/product/b9/63/06/a7136a408771e0558b070902b2.jpg)
+![White stainless steel heavy duty shower chair with blow-moulded seat and leather backrest](https://bsg-i.nbxc.com/product/b9/63/06/a7136a408771e0558b070902b2.jpg@80Q_800w.jpg)
 
 Buy the frame for the load and the seat for the cleaning schedule. Across the fourteen bath-safety models in this catalogue, seven publish a seat material, four publish only a seat size or a shape, and three publish nothing about the seat at all. That gap matters most in institutional use, where the seat is wiped with alcohol, chlorine or a quaternary ammonium product several times a day, and where no load rating — 150 kg, 500 lb, 770 lb — describes what the surface will look like after two years of it.
 

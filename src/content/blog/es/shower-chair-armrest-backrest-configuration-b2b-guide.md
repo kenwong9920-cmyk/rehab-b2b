@@ -2,7 +2,7 @@
 title: "Silla de ducha: reposabrazos"
 description: "Solo tres de catorce fichas de seguridad en baño declaran reposabrazos y ocho respaldo. Qué configuración encaja con traslado lateral, lavado asistido o 350 kg."
 date: 2026-12-02
-image: "https://bsg-i.nbxc.com/product/0c/9e/16/3dc2fafa54f643a81f97f1d90f.jpg"
+image: "https://bsg-i.nbxc.com/product/0c/9e/16/3dc2fafa54f643a81f97f1d90f.jpg@80Q_1200w.jpg"
 category: "Seguridad en baño"
 tags:
   - "silla de ducha"
@@ -12,7 +12,7 @@ tags:
   - "compra b2b"
 ---
 
-![Taburete de ducha de aluminio con respaldo abatible y asiento en U](https://bsg-i.nbxc.com/product/0c/9e/16/3dc2fafa54f643a81f97f1d90f.jpg)
+![Taburete de ducha de aluminio con respaldo abatible y asiento en U](https://bsg-i.nbxc.com/product/0c/9e/16/3dc2fafa54f643a81f97f1d90f.jpg@80Q_800w.jpg)
 
 Los reposabrazos y el respaldo se venden como confort y se compran como equipo de traslado. Un reposabrazos fijo da al usuario autónomo un punto donde empujar para levantarse — y bloquea justo ese gesto cuando el usuario pasa deslizándose desde una silla de ruedas. Un respaldo abatible da al cuidador acceso a la espalda; también es la única pieza que se mueve mientras el usuario se apoya. Decida primero quién traslada y quién lava, y después la carga admisible: en este catálogo, ocho de catorce fichas declaran respaldo y tres reposabrazos.
 

@@ -2,7 +2,7 @@
 title: "Bastón o muleta: qué carga"
 description: "El estado de carga, no la edad, decide entre bastón y muleta. 22 bastones y 21 muletas comparados por peso, altura, carga publicada y pedido mínimo."
 date: 2026-11-16
-image: "https://bsg-i.nbxc.com/product/7d/a1/5c/6ad30c43c8c5326b59018d25e1.jpg"
+image: "https://bsg-i.nbxc.com/product/7d/a1/5c/6ad30c43c8c5326b59018d25e1.jpg@80Q_1200w.jpg"
 category: "Bastones"
 tags:
   - "bastón"
@@ -12,7 +12,7 @@ tags:
   - "mayorista"
 ---
 
-![Muleta de antebrazo de carbono con abrazadera de PP contorneada y contera de TPR reforzada](https://bsg-i.nbxc.com/product/7d/a1/5c/6ad30c43c8c5326b59018d25e1.jpg)
+![Muleta de antebrazo de carbono con abrazadera de PP contorneada y contera de TPR reforzada](https://bsg-i.nbxc.com/product/7d/a1/5c/6ad30c43c8c5326b59018d25e1.jpg@80Q_800w.jpg)
 
 Un bastón y una muleta no son dos versiones del mismo producto a distinto precio. El bastón retira parte de la carga de una pierna y da un punto de equilibrio; la muleta retira la carga por completo y la traslada a la mano, al antebrazo o —mal colocado— a la axila. Esa diferencia, el estado de carga del usuario, fija la referencia. La edad no fija nada, y el material del tubo tampoco: una gama montada sobre «un bastón, una muleta, los dos baratos» acaba con dos referencias muertas y un problema de devoluciones.
 

@@ -2,7 +2,7 @@
 title: "Marquage CE des aides à la marche"
 description: "Aides à la marche classe I : c'est la déclaration UE de conformité MDR qui compte, pas un certificat GPSR ou RoHS. Ce que prouve chaque document."
 date: 2026-10-28
-image: "https://bsg-i.nbxc.com/product/7d/a1/5c/6ad30c43c8c5326b59018d25e1.jpg"
+image: "https://bsg-i.nbxc.com/product/7d/a1/5c/6ad30c43c8c5326b59018d25e1.jpg@80Q_1200w.jpg"
 category: "Béquilles"
 tags:
   - "marquage CE"
@@ -11,7 +11,7 @@ tags:
   - "grossiste"
 ---
 
-![Béquilles anglaises en fibre de carbone avec manchette ergonomique](https://bsg-i.nbxc.com/product/7d/a1/5c/6ad30c43c8c5326b59018d25e1.jpg)
+![Béquilles anglaises en fibre de carbone avec manchette ergonomique](https://bsg-i.nbxc.com/product/7d/a1/5c/6ad30c43c8c5326b59018d25e1.jpg@80Q_800w.jpg)
 
 Trois documents arrivent dans la plupart des offres chinoises d'aides à la marche, et les trois sont appelés « CE ». Un seul rend une béquille ou une canne légalement commercialisable comme dispositif médical dans l'UE : la **déclaration UE de conformité établie par le fabricant au titre du règlement MDR 2017/745**. Le certificat GPSR et le rapport RoHS sont des documents réels, avec de vrais numéros, et ils sont régulièrement présentés comme s'il s'agissait du premier. Ils ne sont pas interchangeables.
 

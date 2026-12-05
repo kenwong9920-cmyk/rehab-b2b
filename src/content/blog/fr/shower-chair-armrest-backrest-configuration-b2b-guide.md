@@ -2,7 +2,7 @@
 title: "Chaise de douche : accoudoirs"
 description: "Trois fiches sur quatorze déclarent un accoudoir, huit un dossier. Quelle configuration convient à un transfert latéral, à une toilette aidée ou à 350 kg."
 date: 2026-12-02
-image: "https://bsg-i.nbxc.com/product/0c/9e/16/3dc2fafa54f643a81f97f1d90f.jpg"
+image: "https://bsg-i.nbxc.com/product/0c/9e/16/3dc2fafa54f643a81f97f1d90f.jpg@80Q_1200w.jpg"
 category: "Aides au bain"
 tags:
   - "chaise de douche"
@@ -12,7 +12,7 @@ tags:
   - "achat b2b"
 ---
 
-![Tabouret de douche aluminium avec dossier rabattable et assise en U](https://bsg-i.nbxc.com/product/0c/9e/16/3dc2fafa54f643a81f97f1d90f.jpg)
+![Tabouret de douche aluminium avec dossier rabattable et assise en U](https://bsg-i.nbxc.com/product/0c/9e/16/3dc2fafa54f643a81f97f1d90f.jpg@80Q_800w.jpg)
 
 L'accoudoir et le dossier se vendent comme du confort et s'achètent comme une aide au transfert. Un accoudoir fixe donne à l'utilisateur autonome un point d'appui pour se relever — et bloque exactement ce geste quand l'utilisateur glisse depuis un fauteuil roulant. Un dossier rabattable donne au soignant accès au dos ; c'est aussi la seule pièce qui bouge pendant que l'utilisateur s'y appuie. Réglez donc d'abord qui transfère et qui lave, la charge admissible ensuite. Dans ce catalogue, huit fiches sur quatorze mentionnent un dossier et trois un accoudoir.
 

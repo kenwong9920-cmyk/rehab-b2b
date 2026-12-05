@@ -2,7 +2,7 @@
 title: "Chaise de douche : assise et hauteur"
 description: "Trois références sur quatorze publient une taille d'assise. Ce que largeur, profondeur et hauteur décident, pourquoi un nombre de crans n'est pas une hauteur."
 date: 2026-11-18
-image: "https://bsg-i.nbxc.com/product/a0/53/4b/73101d2742f62b421068596f2b.jpg"
+image: "https://bsg-i.nbxc.com/product/a0/53/4b/73101d2742f62b421068596f2b.jpg@80Q_1200w.jpg"
 category: "Aides au bain"
 tags:
   - "chaise de douche"
@@ -12,7 +12,7 @@ tags:
   - "grossiste"
 ---
 
-![Chaise de douche en aluminium blanc, 500 lb de charge, assise à trous d'évacuation et accoudoirs mousse](https://bsg-i.nbxc.com/product/a0/53/4b/73101d2742f62b421068596f2b.jpg)
+![Chaise de douche en aluminium blanc, 500 lb de charge, assise à trous d'évacuation et accoudoirs mousse](https://bsg-i.nbxc.com/product/a0/53/4b/73101d2742f62b421068596f2b.jpg@80Q_800w.jpg)
 
 Une chaise de douche échoue sur l'ajustement avant d'échouer sur la charge. Sur quatorze références de notre catalogue bain, neuf publient une charge admissible et trois seulement une taille d'assise — alors que c'est l'assise qui décide si l'utilisateur reste assis. Largeur, profondeur et hauteur au sol sont les trois chiffres à figer d'abord ; le matériau du cadre en découle.
 

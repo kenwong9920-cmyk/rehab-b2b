@@ -2,7 +2,7 @@
 title: "Andador infantil: cómo elegir la talla"
 description: "La edad no dimensiona nada: manda la altura del manillar. Las dos cotas que hay que fijar, tres modelos infantiles comparados y los papeles de clase I."
 date: 2026-11-04
-image: "https://bsg-i.nbxc.com/product/9c/3f/3d/8205421f56e3d423f6051c1688.jpg"
+image: "https://bsg-i.nbxc.com/product/9c/3f/3d/8205421f56e3d423f6051c1688.jpg@80Q_1200w.jpg"
 category: "Ayudas a la marcha"
 tags:
   - "andador infantil"
@@ -11,7 +11,7 @@ tags:
   - "compra mayorista"
 ---
 
-![Andador infantil con patas impresas y empuñaduras acolchadas](https://bsg-i.nbxc.com/product/9c/3f/3d/8205421f56e3d423f6051c1688.jpg)
+![Andador infantil con patas impresas y empuñaduras acolchadas](https://bsg-i.nbxc.com/product/9c/3f/3d/8205421f56e3d423f6051c1688.jpg@80Q_800w.jpg)
 
 Las franjas de edad son un atajo comercial; la altura del manillar es la especificación. Un bastidor demasiado alto obliga al niño a colgarse de las empuñaduras: el peso lo soporta el bastidor y no el suelo. Uno demasiado bajo impone una postura encorvada y anula la utilidad del producto. Antes de comparar precios, fije tres cifras con el proveedor: el **rango de altura del manillar**, la **anchura interior del bastidor** y la **profundidad plegado**.
 

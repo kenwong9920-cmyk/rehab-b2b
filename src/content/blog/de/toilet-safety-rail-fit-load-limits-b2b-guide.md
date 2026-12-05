@@ -2,7 +2,7 @@
 title: "Toilettensicherheitsgeländer: Passung"
 description: "Ein Klemmgeländer scheitert an drei Abständen, nicht am Preis. Welche Maße vor dem Angebot zu nehmen sind, welche Klemmung trägt und welche Lastangabe prüfbar ist."
 date: 2026-11-04
-image: "https://bsg-i.nbxc.com/product/b9/63/06/a7136a408771e0558b070902b2.jpg"
+image: "https://bsg-i.nbxc.com/product/b9/63/06/a7136a408771e0558b070902b2.jpg@80Q_1200w.jpg"
 category: "Toilettensicherheit"
 tags:
   - "Toilettensicherheitsgeländer"
@@ -11,7 +11,7 @@ tags:
   - "Großhandel"
 ---
 
-![Toilettensicherheitsgeländer aus mattem Edelstahl mit gepolsterten Griffen](https://bsg-i.nbxc.com/product/b9/63/06/a7136a408771e0558b070902b2.jpg)
+![Toilettensicherheitsgeländer aus mattem Edelstahl mit gepolsterten Griffen](https://bsg-i.nbxc.com/product/b9/63/06/a7136a408771e0558b070902b2.jpg@80Q_800w.jpg)
 
 Ein Klemm-Toilettensicherheitsgeländer ist ein Rahmen, der Last über zwei Klemmungen in den Boden und in das Becken einleitet. Er versagt an der Klemmung und an den Füßen, praktisch nie im Rohr. Entscheidend sind deshalb geometrische Fragen: Kommt die Klemmaufnahme an den Scharnierbolzen vorbei, erreichen die Gewindefüße den Boden, und steht der Rahmen hinter statt über dem Becken. Die Preisunterschiede innerhalb dieser Kategorie sind klein — **10–15 US$ FOB** über vier Modelle — und der falsche Rahmen ist bei jedem Preis teuer.
 

@@ -2,7 +2,7 @@
 title: "Muletas plegables: longitud y flete"
 description: "Diez de las veintiuna muletas se pliegan y cinco publican la longitud plegada. 45 cm frente a 61,5 cm, y una caja de 44,5 cm que factura 1,89 kg por 1,13 kg."
 date: 2026-11-23
-image: "https://bsg-i.nbxc.com/product/7d/a1/5c/6ad30c43c8c5326b59018d25e1.jpg"
+image: "https://bsg-i.nbxc.com/product/7d/a1/5c/6ad30c43c8c5326b59018d25e1.jpg@80Q_1200w.jpg"
 category: "Muletas"
 tags:
   - "muletas plegables"
@@ -12,7 +12,7 @@ tags:
   - "compra b2b"
 ---
 
-![Muletas axilares plegables de aluminio con acabado imitación madera y conteras reforzadas](https://bsg-i.nbxc.com/product/7d/a1/5c/6ad30c43c8c5326b59018d25e1.jpg)
+![Muletas axilares plegables de aluminio con acabado imitación madera y conteras reforzadas](https://bsg-i.nbxc.com/product/7d/a1/5c/6ad30c43c8c5326b59018d25e1.jpg@80Q_800w.jpg)
 
 Una muleta plegable se compra por dos razones: el paciente tiene que llevarla a casa o el distribuidor tiene que enviarla. Ambas razones son de longitud, no de resistencia. Diez de las veintiuna referencias se pliegan, cinco publican la longitud plegada y esas cinco se dividen en dos bandos: 45 cm en los diseños de tres tramos y 61,5 cm en el de dos tramos. Todo lo demás en esta comparación se deriva de esos 16,5 cm.
 

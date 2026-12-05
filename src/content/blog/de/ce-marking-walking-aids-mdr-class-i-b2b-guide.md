@@ -2,7 +2,7 @@
 title: "CE-Kennzeichnung für Gehhilfen: Klasse I"
 description: "Klasse-I-Gehhilfen brauchen eine MDR-Konformitätserklärung, kein GPSR- oder RoHS-Zertifikat. Welches Dokument was belegt, wo die Normlücke liegt, wie Sie prüfen."
 date: 2026-10-28
-image: "https://bsg-i.nbxc.com/product/7d/a1/5c/6ad30c43c8c5326b59018d25e1.jpg"
+image: "https://bsg-i.nbxc.com/product/7d/a1/5c/6ad30c43c8c5326b59018d25e1.jpg@80Q_1200w.jpg"
 category: "Gehhilfen"
 tags:
   - "CE-Kennzeichnung"
@@ -11,7 +11,7 @@ tags:
   - "Großhandel"
 ---
 
-![Carbonfaser-Unterarmgehstützen mit ergonomischer Manschette und rutschfestem Fuß](https://bsg-i.nbxc.com/product/7d/a1/5c/6ad30c43c8c5326b59018d25e1.jpg)
+![Carbonfaser-Unterarmgehstützen mit ergonomischer Manschette und rutschfestem Fuß](https://bsg-i.nbxc.com/product/7d/a1/5c/6ad30c43c8c5326b59018d25e1.jpg@80Q_800w.jpg)
 
 In fast jedem Angebot eines chinesischen Gehhilfen-Herstellers liegen drei Dokumente, und alle drei werden „CE" genannt. Nur eines davon macht eine Gehstütze oder einen Gehstock als Medizinprodukt verkehrsfähig: die **Konformitätserklärung des Herstellers nach MDR 2017/745**. Das GPSR-Konformitätszertifikat und der RoHS-Prüfbericht sind echte Dokumente mit echten Nummern — und sie werden regelmäßig so präsentiert, als wären sie das erste. Das sind sie nicht. Der Unterschied ist in etwa zwanzig Minuten Prüfarbeit zu klären, und er entscheidet über die Frage, ob Ihre Charge in Deutschland als Medizinprodukt verkauft werden darf.
 

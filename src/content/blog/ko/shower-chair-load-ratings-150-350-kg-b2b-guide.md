@@ -2,7 +2,7 @@
 title: "샤워체어 하중 등급 150~350kg"
 description: "욕실 안전 6개 모델의 하중 등급은 150kg에서 350kg, 그 사이에 500lb 알루미늄 모델이 있습니다. 표기 의미와 입증 서류, 사용자별 배정 기준을 정리합니다."
 date: 2026-10-26
-image: "https://bsg-i.nbxc.com/product/a6/3d/33/02de2dee49aba871ef7a9dbc38.jpg"
+image: "https://bsg-i.nbxc.com/product/a6/3d/33/02de2dee49aba871ef7a9dbc38.jpg@80Q_1200w.jpg"
 category: "욕실 안전"
 tags:
   - "샤워체어"
@@ -10,7 +10,7 @@ tags:
   - "도매"
 ---
 
-![350kg 하중을 견디는 초대형 샤워체어](https://bsg-i.nbxc.com/product/a6/3d/33/02de2dee49aba871ef7a9dbc38.jpg)
+![350kg 하중을 견디는 초대형 샤워체어](https://bsg-i.nbxc.com/product/a6/3d/33/02de2dee49aba871ef7a9dbc38.jpg@80Q_800w.jpg)
 
 샤워체어의 하중 등급은 프레임과 좌면에 대한 정적 표기값입니다. 의료기기 규격에 따른 시험 성적을 뜻하지 않으며, 이 둘을 같은 것으로 다루는 것이 신규 수입사에서 가장 흔한 서류상 실수입니다. 당사 욕실 안전 라인은 150kg에서 350kg까지, 그 사이에 500lb(227kg) 알루미늄 모델이 있습니다. 반품률을 좌우하는 것은 표기 숫자가 아니라 좌면 폭, 높이 조절 범위, 등받이와 팔걸이 체결 방식입니다.
 

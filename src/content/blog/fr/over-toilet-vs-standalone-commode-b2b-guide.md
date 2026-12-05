@@ -2,7 +2,7 @@
 title: "Chaise percée ou sur-toilette"
 description: "Quatre des six chaises percées annoncent 150 kg, deux n'annoncent rien. Quels modèles vont vraiment au-dessus des toilettes, et le rapport RoHS qui en omet trois."
 date: 2026-11-25
-image: "https://bsg-i.nbxc.com/product/44/14/13/1d2187a57cad247c1f27b0fa31.jpg"
+image: "https://bsg-i.nbxc.com/product/44/14/13/1d2187a57cad247c1f27b0fa31.jpg@80Q_1200w.jpg"
 category: "Chaises percées"
 tags:
   - "chaise percée"
@@ -11,7 +11,7 @@ tags:
   - "achat B2B"
 ---
 
-![Chaise percée pliante avec assise en cuir imperméable et hauteur réglable](https://bsg-i.nbxc.com/product/44/14/13/1d2187a57cad247c1f27b0fa31.jpg)
+![Chaise percée pliante avec assise en cuir imperméable et hauteur réglable](https://bsg-i.nbxc.com/product/44/14/13/1d2187a57cad247c1f27b0fa31.jpg@80Q_800w.jpg)
 
 « Chaise percée » recouvre deux produits qui règlent deux problèmes différents. L'un est un cadre posé au-dessus des toilettes existantes : rien n'est à vider. L'autre est une chaise à seau propre, pour une pièce sans arrivée d'eau. Sur les six références de cette série, deux seulement mentionnent l'usage sur-toilette dans leur fiche ; les autres sont des chaises à seau, et l'une d'elles ne publie ni charge ni matériau.
 

@@ -2,7 +2,7 @@
 title: "Canne ou béquille : quel appui"
 description: "Le statut d'appui, et non l'âge, décide entre canne et béquille. 22 cannes et 21 béquilles comparées sur poids, hauteur, charge publiée et quantité minimale."
 date: 2026-11-16
-image: "https://bsg-i.nbxc.com/product/7d/a1/5c/6ad30c43c8c5326b59018d25e1.jpg"
+image: "https://bsg-i.nbxc.com/product/7d/a1/5c/6ad30c43c8c5326b59018d25e1.jpg@80Q_1200w.jpg"
 category: "Cannes"
 tags:
   - "canne de marche"
@@ -12,7 +12,7 @@ tags:
   - "grossiste"
 ---
 
-![Béquille d'avant-bras en carbone avec manchette PP profilée et embout TPR renforcé](https://bsg-i.nbxc.com/product/7d/a1/5c/6ad30c43c8c5326b59018d25e1.jpg)
+![Béquille d'avant-bras en carbone avec manchette PP profilée et embout TPR renforcé](https://bsg-i.nbxc.com/product/7d/a1/5c/6ad30c43c8c5326b59018d25e1.jpg@80Q_800w.jpg)
 
 Une canne et une béquille ne sont pas deux versions d'un même produit à deux prix. La canne reprend une partie de la charge d'un membre inférieur et donne un point d'équilibre ; la béquille retire la charge du membre et la transfère dans la main, l'avant-bras ou — à tort — dans le creux axillaire. Cette différence, le statut d'appui de l'utilisateur, fixe la référence. L'âge ne fixe rien, le matériau du tube non plus : une gamme construite sur « une canne, une béquille, les deux pas chères » finit avec deux invendus et un taux de retour.
 

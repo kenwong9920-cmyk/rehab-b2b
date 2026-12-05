@@ -2,7 +2,7 @@
 title: "Canne pliante ou canne fixe"
 description: "Une charnière coûte 200 grammes et rapporte 34 cm. Dix-sept cannes pliantes contre cinq fixes : poids, longueur pliée, volume de fret et l'embout qui s'use."
 date: 2026-11-18
-image: "https://bsg-i.nbxc.com/product/0a/31/cb/71fa1f3823aa157ab44850e80e.jpg"
+image: "https://bsg-i.nbxc.com/product/0a/31/cb/71fa1f3823aa157ab44850e80e.jpg@80Q_1200w.jpg"
 category: "Cannes"
 tags:
   - "canne pliante"
@@ -12,7 +12,7 @@ tags:
   - "grossiste"
 ---
 
-![Canne pliante en fibre de carbone noire, poignée PP ergonomique et embout caoutchouc](https://bsg-i.nbxc.com/product/0a/31/cb/71fa1f3823aa157ab44850e80e.jpg)
+![Canne pliante en fibre de carbone noire, poignée PP ergonomique et embout caoutchouc](https://bsg-i.nbxc.com/product/0a/31/cb/71fa1f3823aa157ab44850e80e.jpg@80Q_800w.jpg)
 
 Le pliage n'est pas un équipement, c'est un échange : vous cédez du poids et gagnez 34 cm de rangement. Dans ce catalogue, la canne carbone fixe pèse 120 g et les pliantes partent de 330 g — 2,75 fois la masse pour un bâton qui tient dans un carton de 35 cm. Dix-sept des vingt-deux références sont pliantes. Ce rapport n'est pas un hasard : c'est ce que demandent les réseaux de distribution européens et japonais, et c'est pourquoi la canne fixe est devenue une spécialité plutôt qu'un standard.
 

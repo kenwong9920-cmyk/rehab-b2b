@@ -2,10 +2,10 @@
 title: "Walkers — Standard, Pediatric & Carbon Fiber Hybrid Construction"
 description: "From pediatric walkers to tall adult models, 2-wheel rollators to carbon fiber hybrid constructions. This guide covers the full walker product spectrum and the material innovation that sets premium models apart."
 date: 2026-05-30
-image: "https://bsg-i.nbxc.com/product/ca/7a/2b/13ecba8608845251139a5080f6.jpg"
+image: "https://bsg-i.nbxc.com/product/ca/7a/2b/13ecba8608845251139a5080f6.jpg@80Q_1200w.jpg"
 ---
 
-![Walkers — Standard, Pediatric & Carbon Fiber Hybrid Construction](https://bsg-i.nbxc.com/product/ca/7a/2b/13ecba8608845251139a5080f6.jpg)
+![Walkers — Standard, Pediatric & Carbon Fiber Hybrid Construction](https://bsg-i.nbxc.com/product/ca/7a/2b/13ecba8608845251139a5080f6.jpg@80Q_800w.jpg)
 
 *JinDa Rehab Medical — ISO 13485 certified, CE & FDA registered manufacturing facility.*
 

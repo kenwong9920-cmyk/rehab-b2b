@@ -2,7 +2,7 @@
 title: "Gehhilfen importieren: ein Leitfaden"
 description: "Neun Schritte von der Lieferantenprüfung bis zur ersten Lieferung: wer welches Dokument schuldet, was in die Landed Cost gehört und wo Einsteiger Geld verlieren."
 date: 2026-11-02
-image: "https://bsg-i.nbxc.com/product/ca/7a/2b/13ecba8608845251139a5080f6.jpg"
+image: "https://bsg-i.nbxc.com/product/ca/7a/2b/13ecba8608845251139a5080f6.jpg@80Q_1200w.jpg"
 category: "Gehrahmen & Rollatoren"
 tags:
   - "Import"
@@ -11,7 +11,7 @@ tags:
   - "Konformität"
 ---
 
-![Leichter Rollator mit zwei Rädern, Handbremse und gepolstertem Sitz](https://bsg-i.nbxc.com/product/ca/7a/2b/13ecba8608845251139a5080f6.jpg)
+![Leichter Rollator mit zwei Rädern, Handbremse und gepolstertem Sitz](https://bsg-i.nbxc.com/product/ca/7a/2b/13ecba8608845251139a5080f6.jpg@80Q_800w.jpg)
 
 Der teure Teil beim Import von Gehhilfen ist nicht der Stückpreis. Es sind die Dokumente, von denen Sie nicht wussten, dass Sie sie schulden, und die Fixkosten einer Sendung, die Sie in drei Teile zerlegt haben. Ein Rollator ist in der EU ein Medizinprodukt der Klasse I — der Prozess beginnt also vor der Bestellung und endet nicht an der Rampe. Hier ist die Reihenfolge, mit dem Eigentümer jedes Schritts.
 

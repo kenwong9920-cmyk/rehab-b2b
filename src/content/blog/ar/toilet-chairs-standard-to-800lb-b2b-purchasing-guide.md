@@ -2,10 +2,10 @@
 title: "Toilet Chairs — From Standard to 800 lb Capacity: The Complete Purchasing Guide"
 description: "Our toilet chair line spans four tiers — from standard stainless steel to 800 lb bariatric models. This guide helps wholesale buyers build a complete product matrix covering multiple price points and user requirements."
 date: 2026-05-30
-image: "https://bsg-i.nbxc.com/product/e1/04/af/9f5972100ec3d03bd45ad565a5.jpg"
+image: "https://bsg-i.nbxc.com/product/e1/04/af/9f5972100ec3d03bd45ad565a5.jpg@80Q_1200w.jpg"
 ---
 
-![Toilet Chairs — From Standard to 800 lb Capacity: The Complete Purchasing Guide](https://bsg-i.nbxc.com/product/e1/04/af/9f5972100ec3d03bd45ad565a5.jpg)
+![Toilet Chairs — From Standard to 800 lb Capacity: The Complete Purchasing Guide](https://bsg-i.nbxc.com/product/e1/04/af/9f5972100ec3d03bd45ad565a5.jpg@80Q_800w.jpg)
 
 *JinDa Rehab Medical — ISO 13485 certified, CE & FDA registered manufacturing facility.*
 

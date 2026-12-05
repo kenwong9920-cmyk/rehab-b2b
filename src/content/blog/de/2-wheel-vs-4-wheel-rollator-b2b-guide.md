@@ -2,7 +2,7 @@
 title: "Rollator mit 2 oder 4 Rädern: B2B"
 description: "Sechs Gehhilfen-SKUs, nur einer mit zwei Rädern und Handbremse. Was ein Zweirad-Rahmen vom Nutzer verlangt und welche Traglast keiner der sechs nennt."
 date: 2026-11-25
-image: "https://bsg-i.nbxc.com/product/ca/7a/2b/13ecba8608845251139a5080f6.jpg"
+image: "https://bsg-i.nbxc.com/product/ca/7a/2b/13ecba8608845251139a5080f6.jpg@80Q_1200w.jpg"
 category: "Gehhilfen"
 tags:
   - "Faltrollator"
@@ -12,7 +12,7 @@ tags:
   - "B2B Beschaffung"
 ---
 
-![Schwarzer Rollator mit zwei Rädern, gepolsterter Sitzfläche und Handbremse](https://bsg-i.nbxc.com/product/ca/7a/2b/13ecba8608845251139a5080f6.jpg)
+![Schwarzer Rollator mit zwei Rädern, gepolsterter Sitzfläche und Handbremse](https://bsg-i.nbxc.com/product/ca/7a/2b/13ecba8608845251139a5080f6.jpg@80Q_800w.jpg)
 
 Ein Rahmen mit zwei Rädern ist kein Rollator mit vier Rädern, dem man zwei Räder abgeschraubt hat. Von den sechs Gehhilfen-SKUs dieser Serie trägt genau einer — LM2002-S-W1 — zwei Räder und eine Handbremse. Die übrigen fünf sind Faltrahmen mit Sitz oder Kinderrahmen auf denselben zwei Plattformen. Dieser eine Unterschied entscheidet, wer das Produkt überhaupt nutzen kann, und er steht in keinem Katalogfoto.
 

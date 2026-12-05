@@ -2,7 +2,7 @@
 title: "Rollator de 2 o 4 ruedas: guía B2B"
 description: "De las seis referencias, solo una lleva dos ruedas y freno de mano. Qué exige el bastidor de dos ruedas al usuario y qué carga no publica ninguna."
 date: 2026-11-25
-image: "https://bsg-i.nbxc.com/product/ca/7a/2b/13ecba8608845251139a5080f6.jpg"
+image: "https://bsg-i.nbxc.com/product/ca/7a/2b/13ecba8608845251139a5080f6.jpg@80Q_1200w.jpg"
 category: "Ayudas a la marcha"
 tags:
   - "rollator 2 ruedas"
@@ -11,7 +11,7 @@ tags:
   - "compra B2B"
 ---
 
-![Rollator negro de dos ruedas con asiento acolchado y frenos de mano](https://bsg-i.nbxc.com/product/ca/7a/2b/13ecba8608845251139a5080f6.jpg)
+![Rollator negro de dos ruedas con asiento acolchado y frenos de mano](https://bsg-i.nbxc.com/product/ca/7a/2b/13ecba8608845251139a5080f6.jpg@80Q_800w.jpg)
 
 Un bastidor de dos ruedas no es un rollator de cuatro al que se le han quitado dos ruedas. De las seis referencias de andadores de esta serie, exactamente una —LM2002-S-W1— lleva dos ruedas y freno de mano. Las otras cinco son bastidores plegables con asiento, o bastidores infantiles, construidos sobre las mismas dos plataformas. Esa diferencia decide quién puede usar el producto, y no aparece en ninguna foto de catálogo.
 

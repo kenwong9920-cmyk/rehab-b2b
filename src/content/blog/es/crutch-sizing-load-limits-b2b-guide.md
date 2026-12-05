@@ -2,7 +2,7 @@
 title: "Muletas: talla y carga admisible"
 description: "La altura del puño, el hueco bajo la axila y la carga declarada deciden el modelo, no el material: tres medidas, 21 referencias y las líneas que van al pedido."
 date: 2026-11-09
-image: "https://bsg-i.nbxc.com/product/7d/a1/5c/6ad30c43c8c5326b59018d25e1.jpg"
+image: "https://bsg-i.nbxc.com/product/7d/a1/5c/6ad30c43c8c5326b59018d25e1.jpg@80Q_1200w.jpg"
 category: "Muletas"
 tags:
   - "muletas axilares"
@@ -12,7 +12,7 @@ tags:
   - "mayorista"
 ---
 
-![Muleta de antebrazo de fibra de carbono con abrazadera de PP y regatón de TPR reforzado](https://bsg-i.nbxc.com/product/7d/a1/5c/6ad30c43c8c5326b59018d25e1.jpg)
+![Muleta de antebrazo de fibra de carbono con abrazadera de PP y regatón de TPR reforzado](https://bsg-i.nbxc.com/product/7d/a1/5c/6ad30c43c8c5326b59018d25e1.jpg@80Q_800w.jpg)
 
 Dos medidas deciden qué muleta puede vender, y ninguna de las dos es el material del tubo. El puño debe quedar a la altura del pliegue de la muñeca con el usuario de pie, y una muleta axilar debe dejar dos o tres dedos de hueco bajo la axila. Falle en esos dos puntos y tendrá una devolución por dolor de muñeca o, peor, por compresión nerviosa bajo el brazo. Todo lo demás — carbono o aluminio, plegable o fija, 100 kg o 200 lb — se decide después.
 

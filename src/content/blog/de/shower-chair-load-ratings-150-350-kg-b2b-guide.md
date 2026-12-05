@@ -2,7 +2,7 @@
 title: "Schwerlast-Duschstuhl: 350 kg Traglast"
 description: "Sechs Modelle von 150 bis 350 kg Traglast: was die Angabe abdeckt, welche Nachweise vorliegen und wie Einkäufer im DACH-Raum zuordnen."
 date: 2026-10-26
-image: "https://bsg-i.nbxc.com/product/a6/3d/33/02de2dee49aba871ef7a9dbc38.jpg"
+image: "https://bsg-i.nbxc.com/product/a6/3d/33/02de2dee49aba871ef7a9dbc38.jpg@80Q_1200w.jpg"
 category: "Badsicherheit"
 tags:
   - "Duschstuhl"
@@ -11,7 +11,7 @@ tags:
   - "Badsicherheit"
 ---
 
-![Weißer Schwerlast-Duschstuhl, Traglast 350 kg](https://bsg-i.nbxc.com/product/a6/3d/33/02de2dee49aba871ef7a9dbc38.jpg)
+![Weißer Schwerlast-Duschstuhl, Traglast 350 kg](https://bsg-i.nbxc.com/product/a6/3d/33/02de2dee49aba871ef7a9dbc38.jpg@80Q_800w.jpg)
 
 Die Traglast auf dem Datenblatt eines Duschstuhls ist eine statische Angabe für Rahmen und Sitzfläche. Sie ist **kein** Nachweis einer Prüfung nach Medizinproduktnorm — und genau diese beiden Dinge werden bei der ersten Bestellung am häufigsten verwechselt. Unsere Badsicherheits-Serie reicht von 150 kg bis 350 kg Traglast, dazwischen liegt ein Aluminiummodell mit 500 lb (227 kg). Für Rücksendequoten entscheidend sind allerdings nicht die Kopfnummer, sondern Sitzbreite, Höhenverstellung und die Befestigung von Rücken- und Armlehne.
 

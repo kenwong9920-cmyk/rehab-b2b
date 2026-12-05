@@ -2,7 +2,7 @@
 title: "Enregistrement FDA des aides à la marche"
 description: "Enregistrement, listing et dispense de 510(k) sont trois statuts distincts. Lequel s'applique, qui le dépose et ce que la fenêtre annuelle casse."
 date: 2026-11-02
-image: "https://bsg-i.nbxc.com/product/35/2c/2d/d30d5a06eadbb7d1dfd8eaef86.jpg"
+image: "https://bsg-i.nbxc.com/product/35/2c/2d/d30d5a06eadbb7d1dfd8eaef86.jpg@80Q_1200w.jpg"
 category: "Béquilles"
 tags:
   - "FDA"
@@ -11,7 +11,7 @@ tags:
   - "marché américain"
 ---
 
-![Béquilles axillaires en aluminium avec poignées ergonomiques et hauteur réglable](https://bsg-i.nbxc.com/product/35/2c/2d/d30d5a06eadbb7d1dfd8eaef86.jpg)
+![Béquilles axillaires en aluminium avec poignées ergonomiques et hauteur réglable](https://bsg-i.nbxc.com/product/35/2c/2d/d30d5a06eadbb7d1dfd8eaef86.jpg@80Q_800w.jpg)
 
 Une aide à la marche entrant aux États-Unis est un dispositif médical de classe I, et la quasi-totalité sont dispensés de la notification préalable 510(k). C'est à cette phrase que la plupart des acheteurs arrêtent leur lecture, et c'est là que commencent les problèmes de conformité : la dispense de notification préalable n'est pas une dispense de réglementation. L'établissement doit être enregistré, chaque dispositif doit être listé, l'étiquette doit être conforme — et l'enregistrement expire chaque année si personne ne le renouvelle.
 

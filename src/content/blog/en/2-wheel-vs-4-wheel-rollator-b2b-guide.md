@@ -2,7 +2,7 @@
 title: "2-Wheel vs 4-Wheel Rollator: A B2B Guide"
 description: "Of six walker SKUs, one runs two wheels with hand brakes. What a two-wheel frame asks of the user, and the load figure none of the six publishes."
 date: 2026-11-25
-image: "https://bsg-i.nbxc.com/product/ca/7a/2b/13ecba8608845251139a5080f6.jpg"
+image: "https://bsg-i.nbxc.com/product/ca/7a/2b/13ecba8608845251139a5080f6.jpg@80Q_1200w.jpg"
 category: "Walkers"
 tags:
   - "2-wheel rollator"
@@ -12,7 +12,7 @@ tags:
   - "load rating"
 ---
 
-![Black two-wheel rollator with padded seat and hand-operated brakes](https://bsg-i.nbxc.com/product/ca/7a/2b/13ecba8608845251139a5080f6.jpg)
+![Black two-wheel rollator with padded seat and hand-operated brakes](https://bsg-i.nbxc.com/product/ca/7a/2b/13ecba8608845251139a5080f6.jpg@80Q_800w.jpg)
 
 A two-wheel walking frame is not a four-wheel rollator with two wheels removed. Of the six walker SKUs in this range, exactly one — LM2002-S-W1 — carries two wheels and a hand brake. The other five are folding frames with a seat, or paediatric frames, built on the same two platforms. That single difference decides who can use the product at all, and it is the one thing a catalogue photo will not tell you.
 

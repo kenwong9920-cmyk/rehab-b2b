@@ -2,7 +2,7 @@
 title: "샤워체어: 알루미늄과 스테인리스"
 description: "욕실에서 프레임은 표기 하중에서 무너지지 않습니다. 다리 연결부와 절단된 관 끝에서 무너집니다. 벽 두께와 마감, 무게를 7개 모델 수치로 정리했습니다."
 date: 2026-11-12
-image: "https://bsg-i.nbxc.com/product/a6/3d/33/02de2dee49aba871ef7a9dbc38.jpg"
+image: "https://bsg-i.nbxc.com/product/a6/3d/33/02de2dee49aba871ef7a9dbc38.jpg@80Q_1200w.jpg"
 category: "욕실 안전"
 tags:
   - "샤워체어"
@@ -12,7 +12,7 @@ tags:
   - "도매"
 ---
 
-![성형 시트와 경사형 미끄럼 방지 발을 적용한 백색 스테인리스 강화 샤워체어](https://bsg-i.nbxc.com/product/a6/3d/33/02de2dee49aba871ef7a9dbc38.jpg)
+![성형 시트와 경사형 미끄럼 방지 발을 적용한 백색 스테인리스 강화 샤워체어](https://bsg-i.nbxc.com/product/a6/3d/33/02de2dee49aba871ef7a9dbc38.jpg@80Q_800w.jpg)
 
 샤워체어는 표기 하중에서 거의 무너지지 않습니다. 다리 연결부, 절단된 관 끝, 시트 브래킷을 고정하는 나사에서 무너집니다. 마감이 끝나고 생금속이 시작되는 세 지점입니다. 그래서 소재 질문은 사실상 벽 두께와 표면 처리에 대한 질문이고, 1.2mm 알루미늄 프레임이 150kg을 표기하고도 아무 수치도 표기하지 않은 더 무거운 강철 프레임보다 오래 버티는 이유입니다.
 

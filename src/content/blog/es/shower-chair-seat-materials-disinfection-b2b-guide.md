@@ -2,7 +2,7 @@
 title: "Asientos de silla de ducha: HDPE y PU"
 description: "Siete de los catorce modelos publican el material del asiento, cuatro solo una medida y tres nada. Qué hacen HDPE, PU perforado y polipiel bajo desinfección."
 date: 2026-11-23
-image: "https://bsg-i.nbxc.com/product/b9/63/06/a7136a408771e0558b070902b2.jpg"
+image: "https://bsg-i.nbxc.com/product/b9/63/06/a7136a408771e0558b070902b2.jpg@80Q_1200w.jpg"
 category: "Seguridad en baño"
 tags:
   - "silla de ducha"
@@ -12,7 +12,7 @@ tags:
   - "compra b2b"
 ---
 
-![Silla de ducha reforzada de acero inoxidable con asiento moldeado y respaldo de cuero](https://bsg-i.nbxc.com/product/b9/63/06/a7136a408771e0558b070902b2.jpg)
+![Silla de ducha reforzada de acero inoxidable con asiento moldeado y respaldo de cuero](https://bsg-i.nbxc.com/product/b9/63/06/a7136a408771e0558b070902b2.jpg@80Q_800w.jpg)
 
 El chasis se compra por la carga y el asiento por el protocolo de limpieza. De los catorce modelos de la gama de seguridad en baño, siete publican el material del asiento, cuatro solo una medida o una forma y tres nada. Esa laguna importa en residencias, donde la superficie se limpia varias veces al día con alcohol, cloro o amonio cuaternario, y donde ninguna carga declarada —150 kg, 500 lb, 770 lb— describe cómo estará el asiento a los dos años.
 

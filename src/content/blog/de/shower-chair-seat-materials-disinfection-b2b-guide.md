@@ -2,7 +2,7 @@
 title: "Duschstuhl-Sitzflächen: HDPE, PU, Leder"
 description: "Sieben von vierzehn Modellen nennen den Sitzwerkstoff, vier nur ein Maß, drei nichts. Was HDPE, PU mit Ablauflöchern und PU-Leder unter Desinfektion tun."
 date: 2026-11-23
-image: "https://bsg-i.nbxc.com/product/b9/63/06/a7136a408771e0558b070902b2.jpg"
+image: "https://bsg-i.nbxc.com/product/b9/63/06/a7136a408771e0558b070902b2.jpg@80Q_1200w.jpg"
 category: "Badsicherheit"
 tags:
   - "Duschstuhl"
@@ -12,7 +12,7 @@ tags:
   - "Großhandel"
 ---
 
-![Weißer Edelstahl-Duschstuhl mit blasgeformter Sitzfläche und Lederlehne](https://bsg-i.nbxc.com/product/b9/63/06/a7136a408771e0558b070902b2.jpg)
+![Weißer Edelstahl-Duschstuhl mit blasgeformter Sitzfläche und Lederlehne](https://bsg-i.nbxc.com/product/b9/63/06/a7136a408771e0558b070902b2.jpg@80Q_800w.jpg)
 
 Den Rahmen kaufen Sie für die Last, den Sitz für den Reinigungsplan. Von den vierzehn Modellen im Bereich Badsicherheit nennen sieben einen Sitzwerkstoff, vier nur ein Sitzmaß oder eine Sitzform, drei gar nichts. Diese Lücke entscheidet in der stationären Pflege, wo die Fläche täglich mehrfach mit Alkohol, Chlor oder einem quaternären Ammoniumprodukt gewischt wird — und wo keine Lastangabe, ob 150 kg, 500 lb oder 770 lb, beschreibt, wie die Oberfläche nach zwei Jahren aussieht.
 

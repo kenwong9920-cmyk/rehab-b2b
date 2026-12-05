@@ -2,7 +2,7 @@
 title: "보행보조기 CE 마킹: 클래스I"
 description: "클래스I 보행보조기에 필요한 것은 MDR 적합성 선언이며 GPSR 증명서나 RoHS 성적서가 아닙니다. 각 서류가 무엇을 입증하는지 정리합니다."
 date: 2026-10-28
-image: "https://bsg-i.nbxc.com/product/7d/a1/5c/6ad30c43c8c5326b59018d25e1.jpg"
+image: "https://bsg-i.nbxc.com/product/7d/a1/5c/6ad30c43c8c5326b59018d25e1.jpg@80Q_1200w.jpg"
 category: "목발"
 tags:
   - "CE 마킹"
@@ -11,7 +11,7 @@ tags:
   - "도매"
 ---
 
-![인체공학 커프가 장착된 카본파이버 전완 목발](https://bsg-i.nbxc.com/product/7d/a1/5c/6ad30c43c8c5326b59018d25e1.jpg)
+![인체공학 커프가 장착된 카본파이버 전완 목발](https://bsg-i.nbxc.com/product/7d/a1/5c/6ad30c43c8c5326b59018d25e1.jpg@80Q_800w.jpg)
 
 중국산 보행보조기 견적서에는 보통 세 가지 서류가 따라붙고, 세 가지 모두 "CE"라고 불립니다. EU에서 의료기기로 판매할 수 있게 만드는 것은 그중 하나뿐입니다. **MDR 2017/745에 따라 제조사가 직접 발행하는 EU 적합성 선언**입니다. GPSR 증명서와 RoHS 성적서는 번호가 있는 실제 서류이지만, 앞의 서류를 대신하는 것처럼 제시되는 경우가 많고 서로 대체할 수 없습니다.
 

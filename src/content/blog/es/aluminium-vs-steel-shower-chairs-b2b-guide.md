@@ -2,7 +2,7 @@
 title: "Silla de ducha: aluminio o acero"
 description: "En un cuarto húmedo la estructura casi nunca falla por la carga: falla en la unión de la pata y en el tubo cortado. Espesor, acabado y peso en siete modelos."
 date: 2026-11-12
-image: "https://bsg-i.nbxc.com/product/a6/3d/33/02de2dee49aba871ef7a9dbc38.jpg"
+image: "https://bsg-i.nbxc.com/product/a6/3d/33/02de2dee49aba871ef7a9dbc38.jpg@80Q_1200w.jpg"
 category: "Seguridad en baño"
 tags:
   - "silla de ducha"
@@ -12,7 +12,7 @@ tags:
   - "mayorista"
 ---
 
-![Silla de ducha reforzada de acero inoxidable blanco con asiento moldeado y patas antideslizantes inclinadas](https://bsg-i.nbxc.com/product/a6/3d/33/02de2dee49aba871ef7a9dbc38.jpg)
+![Silla de ducha reforzada de acero inoxidable blanco con asiento moldeado y patas antideslizantes inclinadas](https://bsg-i.nbxc.com/product/a6/3d/33/02de2dee49aba871ef7a9dbc38.jpg@80Q_800w.jpg)
 
 Una silla de ducha casi nunca falla por la carga declarada. Falla en la unión de la pata, en el extremo cortado de un tubo o en el tornillo que sostiene el soporte del asiento: tres puntos donde termina el acabado y empieza el metal desnudo. Por eso la pregunta del material es en realidad una pregunta sobre espesor de pared y tratamiento superficial, y por eso una estructura de aluminio de 1,2 mm con 150 kg sobrevive a una de acero más pesada que no declara nada.
 

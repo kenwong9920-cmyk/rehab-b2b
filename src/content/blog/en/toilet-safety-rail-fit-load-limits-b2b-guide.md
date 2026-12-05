@@ -2,7 +2,7 @@
 title: "Toilet Safety Rail Fit and Load Limits"
 description: "A clamp-on toilet rail succeeds or fails on three clearances, not on price. The measurements to take, clamp and foot options, and which load figure you can verify."
 date: 2026-11-04
-image: "https://bsg-i.nbxc.com/product/b9/63/06/a7136a408771e0558b070902b2.jpg"
+image: "https://bsg-i.nbxc.com/product/b9/63/06/a7136a408771e0558b070902b2.jpg@80Q_1200w.jpg"
 category: "Toilet safety"
 tags:
   - "toilet safety rail"
@@ -11,7 +11,7 @@ tags:
   - "b2b sourcing"
 ---
 
-![Cream matte stainless steel toilet safety rail with cushioned grips](https://bsg-i.nbxc.com/product/b9/63/06/a7136a408771e0558b070902b2.jpg)
+![Cream matte stainless steel toilet safety rail with cushioned grips](https://bsg-i.nbxc.com/product/b9/63/06/a7136a408771e0558b070902b2.jpg@80Q_800w.jpg)
 
 A clamp-on toilet safety rail is a frame that transfers load into the floor and into the toilet pan through two clamps. It fails at the clamps and at the feet, almost never in the tube. So the questions that decide a purchase are geometric: does the clamp bracket clear the seat hinge, do the threaded feet reach the floor, and does the frame sit behind the bowl rather than over it. Price differences inside this category are small — **US$10–15 FOB** across four models — and the wrong frame is expensive at any price.
 

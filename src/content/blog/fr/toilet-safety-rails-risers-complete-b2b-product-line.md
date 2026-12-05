@@ -2,7 +2,7 @@
 title: "Toilet Safety Rails & Risers — Complete B2B Product Line Guide"
 description: "Over 80 SKU variants spanning two product families: floor-standing safety rails and toilet-mounted risers. Learn the engineering variables that matter — frame materials, clamp types, armrest configurations, and installation requirements."
 date: 2026-05-30
-image: "https://bsg-i.nbxc.com/product/b9/63/06/a7136a408771e0558b070902b2.jpg"
+image: "https://bsg-i.nbxc.com/product/b9/63/06/a7136a408771e0558b070902b2.jpg@80Q_1200w.jpg"
 ---
 
 Toilet Safety Rails & Risers — Complete B2B Product Line

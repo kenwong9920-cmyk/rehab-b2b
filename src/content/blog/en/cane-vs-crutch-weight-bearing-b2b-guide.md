@@ -2,7 +2,7 @@
 title: "Cane vs Crutch: Which Aid, Which Load"
 description: "Weight-bearing status, not age, decides between a cane and a crutch. Twenty-two canes and twenty-one crutches, compared on published weight, height, load and MOQ."
 date: 2026-11-16
-image: "https://bsg-i.nbxc.com/product/7d/a1/5c/6ad30c43c8c5326b59018d25e1.jpg"
+image: "https://bsg-i.nbxc.com/product/7d/a1/5c/6ad30c43c8c5326b59018d25e1.jpg@80Q_1200w.jpg"
 category: "Walking canes"
 tags:
   - "walking canes"
@@ -12,7 +12,7 @@ tags:
   - "b2b sourcing"
 ---
 
-![Carbon fibre elbow crutch with a contoured PP cuff and a thickened TPR tip](https://bsg-i.nbxc.com/product/7d/a1/5c/6ad30c43c8c5326b59018d25e1.jpg)
+![Carbon fibre elbow crutch with a contoured PP cuff and a thickened TPR tip](https://bsg-i.nbxc.com/product/7d/a1/5c/6ad30c43c8c5326b59018d25e1.jpg@80Q_800w.jpg)
 
 A cane and a crutch are not two versions of the same product at different prices. A cane takes a share of load off one leg and gives the user a balance point; a crutch takes load off the leg entirely and puts it into the hand, the forearm or — wrongly — the armpit. That single difference, the user's weight-bearing status, decides the SKU. Age decides nothing, and neither does frame material, which is why a range built on "one cane, one crutch, both cheap" ends up with two dead lines.
 

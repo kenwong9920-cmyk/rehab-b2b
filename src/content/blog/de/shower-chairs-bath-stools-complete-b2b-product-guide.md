@@ -2,7 +2,7 @@
 title: "Shower Chairs & Bath Stools — Complete B2B Product Guide"
 description: "A shower chair endures constant moisture and chemical exposure daily. This guide covers the full product line — classic bath stools, folding chairs, swivel seats, bariatric models, and cross-border compact packaging solutions."
 date: 2026-05-30
-image: "https://bsg-i.nbxc.com/product/aa/ba/08/5854412fe24b42e1892d3ddca9.jpg"
+image: "https://bsg-i.nbxc.com/product/aa/ba/08/5854412fe24b42e1892d3ddca9.jpg@80Q_1200w.jpg"
 ---
 
 Shower Chairs & Bath Stools — Complete B2B Product Guide

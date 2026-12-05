@@ -2,7 +2,7 @@
 title: "Poignées de canne : T ou anatomique"
 description: "Treize des vingt-deux références de cannes précisent la poignée. Comment le T, l'anatomique, le bois de rose et l'accoudoir font passer le poids de 120 g à 750 g."
 date: 2026-12-02
-image: "https://bsg-i.nbxc.com/product/a1/4d/b7/68cd6f13d00b156bbd4e896ae4.jpg"
+image: "https://bsg-i.nbxc.com/product/a1/4d/b7/68cd6f13d00b156bbd4e896ae4.jpg@80Q_1200w.jpg"
 category: "Cannes"
 tags:
   - "poignée de canne"
@@ -12,7 +12,7 @@ tags:
   - "achat b2b"
 ---
 
-![Canne pliable en fibre de carbone, poignée ergonomique en T et embout caoutchouc](https://bsg-i.nbxc.com/product/a1/4d/b7/68cd6f13d00b156bbd4e896ae4.jpg)
+![Canne pliable en fibre de carbone, poignée ergonomique en T et embout caoutchouc](https://bsg-i.nbxc.com/product/a1/4d/b7/68cd6f13d00b156bbd4e896ae4.jpg@80Q_800w.jpg)
 
 La poignée décide de trois choses qu'aucune fiche technique n'indique : la position de la paume par rapport à l'axe du tube, le poids de la canne, et sa résistance au nettoyage désinfectant quotidien. Dans ce catalogue, la canne la plus légère dont la poignée est documentée pèse 120 g, la plus lourde 750 g — et l'écart ne vient pas de la fibre de carbone, mais d'un appui-bras vissé sur la poignée. Lisez donc la poignée avant la charge admissible : celle-ci reste à 100 kg sur presque toute la série, alors que c'est la géométrie de la poignée qui sépare réellement les références.
 

@@ -2,7 +2,7 @@
 title: "MOQ for Mobility Aids: 30 vs 500 Units"
 description: "One catalogue runs from 30 to 500 units per SKU. The setup cost behind each floor, what a small first order really costs, and how to structure a mixed container."
 date: 2026-10-28
-image: "https://bsg-i.nbxc.com/product/a8/c8/a0/4e41e8659dd549881c675bff4d.jpg"
+image: "https://bsg-i.nbxc.com/product/a8/c8/a0/4e41e8659dd549881c675bff4d.jpg@80Q_1200w.jpg"
 category: "Commode chairs"
 tags:
   - "MOQ"
@@ -11,7 +11,7 @@ tags:
   - "b2b sourcing"
 ---
 
-![Portable folding commode chair in high-carbon steel with waterproof leather seat](https://bsg-i.nbxc.com/product/a8/c8/a0/4e41e8659dd549881c675bff4d.jpg)
+![Portable folding commode chair in high-carbon steel with waterproof leather seat](https://bsg-i.nbxc.com/product/a8/c8/a0/4e41e8659dd549881c675bff4d.jpg@80Q_800w.jpg)
 
 The minimum order quantity is not a negotiating position. It is a setup-cost calculation that the factory has already done for you, and the 30-to-500 spread inside a single catalogue is a map of how much dedicated tooling each model needs. Our commode chair range starts at 30 units on a folding steel model and reaches 500 on a padded one, and the difference between those two numbers is not sales policy — it is welding jigs, a seat mould and a sewn leather subassembly.
 

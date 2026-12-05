@@ -2,7 +2,7 @@
 title: "Marque propre : trois niveaux"
 description: "Logo et carton sur les 73 références, coloris sur les 73, hauteur sur 26. Ce qu'une marque propre change sans outil neuf, et ce qui impose un nouvel essai."
 date: 2026-11-16
-image: "https://bsg-i.nbxc.com/product/ca/7a/2b/13ecba8608845251139a5080f6.jpg"
+image: "https://bsg-i.nbxc.com/product/ca/7a/2b/13ecba8608845251139a5080f6.jpg@80Q_1200w.jpg"
 category: "OEM & marque propre"
 tags:
   - "marque de distributeur"
@@ -12,7 +12,7 @@ tags:
   - "grossiste"
 ---
 
-![Déambulateur pliant noir léger avec assise rembourrée et poignées réglables en hauteur](https://bsg-i.nbxc.com/product/ca/7a/2b/13ecba8608845251139a5080f6.jpg)
+![Déambulateur pliant noir léger avec assise rembourrée et poignées réglables en hauteur](https://bsg-i.nbxc.com/product/ca/7a/2b/13ecba8608845251139a5080f6.jpg@80Q_800w.jpg)
 
 Presque tout ce qu'un distributeur appelle « personnalisation » relève de l'un de trois niveaux, et le niveau décide du coût, de la quantité minimale et — la question que les acheteurs posent tard — de savoir si le dossier de conformité décrit encore le produit importé. Dans ce catalogue, les 73 références acceptent toutes un logo, un carton et un coloris propres. Seules 26 acceptent une plage de hauteur propre, et 30 une modification de poignée, de manche ou d'assise. Ce sont des projets différents, pas des cases différentes.
 

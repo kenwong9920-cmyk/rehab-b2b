@@ -2,7 +2,7 @@
 title: "Folding Crutches: Length and Freight"
 description: "Ten of twenty-one crutches fold, five publish a folded dimension. 45 cm against 61.5 cm, and a 44.5 cm carton that bills 1.89 kg for 1.13 kg of crutch."
 date: 2026-11-23
-image: "https://bsg-i.nbxc.com/product/7d/a1/5c/6ad30c43c8c5326b59018d25e1.jpg"
+image: "https://bsg-i.nbxc.com/product/7d/a1/5c/6ad30c43c8c5326b59018d25e1.jpg@80Q_1200w.jpg"
 category: "Crutches"
 tags:
   - "folding crutches"
@@ -12,7 +12,7 @@ tags:
   - "b2b sourcing"
 ---
 
-![Aluminium folding axillary crutches with wood grain finish and reinforced tips](https://bsg-i.nbxc.com/product/7d/a1/5c/6ad30c43c8c5326b59018d25e1.jpg)
+![Aluminium folding axillary crutches with wood grain finish and reinforced tips](https://bsg-i.nbxc.com/product/7d/a1/5c/6ad30c43c8c5326b59018d25e1.jpg@80Q_800w.jpg)
 
 A folding crutch is bought for two reasons: a patient has to get it home, or a dealer has to post it. Both reasons are about length, not strength. Ten of the twenty-one crutch SKUs here fold, five publish a folded dimension, and those five split into two clear camps — 45 cm on the three-section designs, 61.5 cm on the two-section one. Everything else in this comparison follows from that 16.5 cm.
 

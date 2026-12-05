@@ -2,7 +2,7 @@
 title: "Aluminium vs Steel Shower Chairs"
 description: "A wet-room frame fails at the leg joint and the cut tube end, not at its rated load. Wall thickness, finish and weight across seven models, with the numbers."
 date: 2026-11-12
-image: "https://bsg-i.nbxc.com/product/a6/3d/33/02de2dee49aba871ef7a9dbc38.jpg"
+image: "https://bsg-i.nbxc.com/product/a6/3d/33/02de2dee49aba871ef7a9dbc38.jpg@80Q_1200w.jpg"
 category: "Bath safety"
 tags:
   - "shower chairs"
@@ -12,7 +12,7 @@ tags:
   - "grosshandel"
 ---
 
-![White heavy-duty stainless steel shower chair with a blow-moulded seat and angled non-slip feet](https://bsg-i.nbxc.com/product/a6/3d/33/02de2dee49aba871ef7a9dbc38.jpg)
+![White heavy-duty stainless steel shower chair with a blow-moulded seat and angled non-slip feet](https://bsg-i.nbxc.com/product/a6/3d/33/02de2dee49aba871ef7a9dbc38.jpg@80Q_800w.jpg)
 
 A shower chair almost never fails at its rated load. It fails at the leg joint, at the cut end of a tube, or at the screw that holds a seat bracket — three places where the finish stops and bare metal starts. The material question is really a wall-thickness and finish question, and that is why a 1.2 mm aluminium frame rated at 150 kg outlives a heavier steel frame rated at nothing in particular.
 

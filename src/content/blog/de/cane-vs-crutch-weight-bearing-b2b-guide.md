@@ -2,7 +2,7 @@
 title: "Gehstock oder Krücke: Last und Auswahl"
 description: "Der Belastungsstatus entscheidet, nicht das Alter. 22 Gehstöcke und 21 Gehstützen mit Gewicht, Höhe, Lastangabe und Mindestbestellmenge — plus GPSR-Pflichten."
 date: 2026-11-16
-image: "https://bsg-i.nbxc.com/product/7d/a1/5c/6ad30c43c8c5326b59018d25e1.jpg"
+image: "https://bsg-i.nbxc.com/product/7d/a1/5c/6ad30c43c8c5326b59018d25e1.jpg@80Q_1200w.jpg"
 category: "Gehhilfen"
 tags:
   - "Gehstock"
@@ -12,7 +12,7 @@ tags:
   - "Großhandel"
 ---
 
-![Unterarmgehstütze aus Carbon mit konturierter PP-Manschette und verstärktem TPR-Fuß](https://bsg-i.nbxc.com/product/7d/a1/5c/6ad30c43c8c5326b59018d25e1.jpg)
+![Unterarmgehstütze aus Carbon mit konturierter PP-Manschette und verstärktem TPR-Fuß](https://bsg-i.nbxc.com/product/7d/a1/5c/6ad30c43c8c5326b59018d25e1.jpg@80Q_800w.jpg)
 
 Gehstock und Gehstütze sind keine zwei Preisvarianten desselben Produkts. Ein Stock nimmt einen Teil der Last von einem Bein und gibt dem Nutzer einen Balancepunkt. Eine Stütze nimmt die Last ganz vom Bein und verlagert sie in Hand, Unterarm oder — falsch angelegt — in die Achselhöhle. Diese eine Unterscheidung, der Belastungsstatus des Nutzers, legt die Artikelnummer fest. Das Alter legt nichts fest, und das Rohrmaterial auch nicht. Wer sein Sortiment nach „ein Stock, eine Stütze, beide günstig" aufbaut, hat zwei Ladenhüter und eine Retourenquote.
 

@@ -2,7 +2,7 @@
 title: "Duschstuhl: Armlehne oder ohne"
 description: "Nur drei von vierzehn Badehilfen-Datensätzen nennen eine Armlehne, acht eine Rückenlehne. Welche Konfiguration zu Seitentransfer, Pflegewäsche oder 350 kg passt."
 date: 2026-12-02
-image: "https://bsg-i.nbxc.com/product/0c/9e/16/3dc2fafa54f643a81f97f1d90f.jpg"
+image: "https://bsg-i.nbxc.com/product/0c/9e/16/3dc2fafa54f643a81f97f1d90f.jpg@80Q_1200w.jpg"
 category: "Badehilfen"
 tags:
   - "Duschstuhl"
@@ -12,7 +12,7 @@ tags:
   - "Großhandel"
 ---
 
-![Aluminium-Duschhocker mit hochklappbarer Rückenlehne und U-Sitz](https://bsg-i.nbxc.com/product/0c/9e/16/3dc2fafa54f643a81f97f1d90f.jpg)
+![Aluminium-Duschhocker mit hochklappbarer Rückenlehne und U-Sitz](https://bsg-i.nbxc.com/product/0c/9e/16/3dc2fafa54f643a81f97f1d90f.jpg@80Q_800w.jpg)
 
 Armlehne und Rückenlehne werden als Komfort verkauft und als Transferhilfe eingekauft. Eine feste Armlehne gibt dem selbstständigen Nutzer einen Punkt, von dem er sich hochdrücken kann — und blockiert genau diesen Weg, wenn der Nutzer seitlich aus dem Rollstuhl umgesetzt wird. Eine hochklappbare Rückenlehne gibt der Pflegekraft Zugang zum Rücken; sie ist gleichzeitig das einzige Bauteil, das sich bewegt, während der Nutzer sich anlehnt. Klären Sie deshalb zuerst, wer umsetzt und wer wäscht, und erst danach die Belastungsangabe. In diesem Katalog nennen acht von vierzehn Badehilfen-Datensätzen eine Rückenlehne und drei eine Armlehne.
 

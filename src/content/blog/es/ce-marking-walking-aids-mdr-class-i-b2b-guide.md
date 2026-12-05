@@ -2,7 +2,7 @@
 title: "Marcado CE de ayudas para caminar"
 description: "Las ayudas para caminar de clase I exigen la declaración UE de conformidad del MDR, no un certificado GPSR ni RoHS. Qué prueba cada documento."
 date: 2026-10-28
-image: "https://bsg-i.nbxc.com/product/7d/a1/5c/6ad30c43c8c5326b59018d25e1.jpg"
+image: "https://bsg-i.nbxc.com/product/7d/a1/5c/6ad30c43c8c5326b59018d25e1.jpg@80Q_1200w.jpg"
 category: "Muletas"
 tags:
   - "marcado CE"
@@ -11,7 +11,7 @@ tags:
   - "mayorista"
 ---
 
-![Muletas de antebrazo de fibra de carbono con abrazadera ergonómica](https://bsg-i.nbxc.com/product/7d/a1/5c/6ad30c43c8c5326b59018d25e1.jpg)
+![Muletas de antebrazo de fibra de carbono con abrazadera ergonómica](https://bsg-i.nbxc.com/product/7d/a1/5c/6ad30c43c8c5326b59018d25e1.jpg@80Q_800w.jpg)
 
 En casi toda oferta china de ayudas para caminar llegan tres documentos, y los tres se llaman «CE». Solo uno convierte una muleta o un bastón en un producto legalmente comercializable como producto sanitario en la UE: la **declaración UE de conformidad que firma el fabricante conforme al Reglamento MDR 2017/745**. El certificado GPSR y el informe RoHS son documentos reales, con números reales, y se presentan con frecuencia como si fueran el primero. No son intercambiables.
 

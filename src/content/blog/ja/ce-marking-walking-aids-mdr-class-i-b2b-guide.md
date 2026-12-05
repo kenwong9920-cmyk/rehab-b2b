@@ -2,7 +2,7 @@
 title: "歩行補助具のCEマーキング：クラスI"
 description: "クラスIの歩行補助具に必要なのはMDR適合宣言書であり、GPSR証明書やRoHS報告書ではありません。各書類が何を証明するかを整理します。"
 date: 2026-10-28
-image: "https://bsg-i.nbxc.com/product/7d/a1/5c/6ad30c43c8c5326b59018d25e1.jpg"
+image: "https://bsg-i.nbxc.com/product/7d/a1/5c/6ad30c43c8c5326b59018d25e1.jpg@80Q_1200w.jpg"
 category: "松葉杖"
 tags:
   - "CEマーキング"
@@ -11,7 +11,7 @@ tags:
   - "卸売"
 ---
 
-![人間工学カフ付きカーボンファイバー前腕松葉杖](https://bsg-i.nbxc.com/product/7d/a1/5c/6ad30c43c8c5326b59018d25e1.jpg)
+![人間工学カフ付きカーボンファイバー前腕松葉杖](https://bsg-i.nbxc.com/product/7d/a1/5c/6ad30c43c8c5326b59018d25e1.jpg@80Q_800w.jpg)
 
 中国製の歩行補助具の見積には、たいてい3種類の書類が添付され、そのすべてが「CE」と呼ばれます。EUで医療機器として販売できる状態にするのは、そのうち1つだけです。**MDR 2017/745に基づき製造者が自ら発行するEU適合宣言書**です。GPSR証明書とRoHS試験報告書は、番号のある本物の書類ですが、前者の代わりとして提示されることが多く、互換性はありません。
 

@@ -2,7 +2,7 @@
 title: "Bastón plegable o bastón fijo"
 description: "Una bisagra cuesta 200 gramos y aporta 34 cm. 17 bastones plegables frente a 5 fijos: peso, longitud plegada, volumen de flete y la contera que se gasta."
 date: 2026-11-18
-image: "https://bsg-i.nbxc.com/product/0a/31/cb/71fa1f3823aa157ab44850e80e.jpg"
+image: "https://bsg-i.nbxc.com/product/0a/31/cb/71fa1f3823aa157ab44850e80e.jpg@80Q_1200w.jpg"
 category: "Bastones"
 tags:
   - "bastón plegable"
@@ -12,7 +12,7 @@ tags:
   - "mayorista"
 ---
 
-![Bastón plegable de fibra de carbono negro con empuñadura PP ergonómica y contera de goma](https://bsg-i.nbxc.com/product/0a/31/cb/71fa1f3823aa157ab44850e80e.jpg)
+![Bastón plegable de fibra de carbono negro con empuñadura PP ergonómica y contera de goma](https://bsg-i.nbxc.com/product/0a/31/cb/71fa1f3823aa157ab44850e80e.jpg@80Q_800w.jpg)
 
 Plegar no es un equipamiento, es un intercambio: se cede peso y se ganan 34 cm de almacenaje. En este catálogo el bastón fijo de carbono pesa 120 g y los plegables parten de 330 g — 2,75 veces la masa para un bastón que cabe en una caja de 35 cm. Diecisiete de las veintidós referencias son plegables. Esa proporción no es casual: es lo que pide el canal minorista europeo y japonés, y la razón por la que el bastón fijo se ha vuelto una especialidad en lugar de la opción por defecto.
 

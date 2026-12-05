@@ -2,7 +2,7 @@
 title: "Bastón: altura y carga admisible"
 description: "Rango de ajuste, carga declarada y longitud plegada deciden la referencia, no el material. Ocho modelos con cifras y el informe detrás de una columna de 100 kg."
 date: 2026-11-12
-image: "https://bsg-i.nbxc.com/product/a1/4d/b7/68cd6f13d00b156bbd4e896ae4.jpg"
+image: "https://bsg-i.nbxc.com/product/a1/4d/b7/68cd6f13d00b156bbd4e896ae4.jpg@80Q_1200w.jpg"
 category: "Bastones"
 tags:
   - "bastón"
@@ -12,7 +12,7 @@ tags:
   - "mayorista"
 ---
 
-![Bastón plegable de fibra de carbono con empuñadura de palo rosa y contera TPR reforzada](https://bsg-i.nbxc.com/product/a1/4d/b7/68cd6f13d00b156bbd4e896ae4.jpg)
+![Bastón plegable de fibra de carbono con empuñadura de palo rosa y contera TPR reforzada](https://bsg-i.nbxc.com/product/a1/4d/b7/68cd6f13d00b156bbd4e896ae4.jpg@80Q_800w.jpg)
 
 Todos los bastones de este catálogo que publican una carga publican la misma: 100 kg. Da igual el bastón de 120 g o el modelo de 750 g con apoyo de brazo. Esa uniformidad es lo primero que debe mirar un comprador, porque significa que la columna de carga no separa una referencia de otra. Lo que las separa es el rango de altura, el informe de ensayo que realmente respalda al modelo y la longitud plegada.
 

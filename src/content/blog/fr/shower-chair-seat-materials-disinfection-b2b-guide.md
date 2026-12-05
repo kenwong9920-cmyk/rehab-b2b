@@ -2,7 +2,7 @@
 title: "Assises de douche : HDPE, PU, similicuir"
 description: "Sept des quatorze modèles publient la matière de l'assise, quatre une simple cote, trois rien. Ce que HDPE, PU percé et similicuir subissent au nettoyage."
 date: 2026-11-23
-image: "https://bsg-i.nbxc.com/product/b9/63/06/a7136a408771e0558b070902b2.jpg"
+image: "https://bsg-i.nbxc.com/product/b9/63/06/a7136a408771e0558b070902b2.jpg@80Q_1200w.jpg"
 category: "Aides au bain"
 tags:
   - "chaise de douche"
@@ -12,7 +12,7 @@ tags:
   - "achat b2b"
 ---
 
-![Chaise de douche renforcée en inox avec assise moulée et dossier en cuir](https://bsg-i.nbxc.com/product/b9/63/06/a7136a408771e0558b070902b2.jpg)
+![Chaise de douche renforcée en inox avec assise moulée et dossier en cuir](https://bsg-i.nbxc.com/product/b9/63/06/a7136a408771e0558b070902b2.jpg@80Q_800w.jpg)
 
 On choisit le cadre pour la charge et l'assise pour le protocole de nettoyage. Sur les quatorze modèles de la gamme aides au bain, sept publient une matière d'assise, quatre seulement une cote ou une forme, et trois rien du tout. Cet écart compte en établissement, où l'assise est essuyée plusieurs fois par jour à l'alcool, au chlore ou à un ammonium quaternaire, et où aucune charge déclarée — 150 kg, 500 lb, 770 lb — ne décrit l'état de la surface après deux ans.
 

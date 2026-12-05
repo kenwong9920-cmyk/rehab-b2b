@@ -2,7 +2,7 @@
 title: "Leichter Faltrollator für Großhändler"
 description: "Sechs Faltrollatoren auf einer Rahmenplattform: 100 Stück Mindestbestellmenge, 15–30 Tage Lieferzeit, 12–20 US$ FOB und die Angaben, die Rücksendungen verhindern."
 date: 2026-10-26
-image: "https://bsg-i.nbxc.com/product/ca/7a/2b/13ecba8608845251139a5080f6.jpg"
+image: "https://bsg-i.nbxc.com/product/ca/7a/2b/13ecba8608845251139a5080f6.jpg@80Q_1200w.jpg"
 category: "Gehhilfen"
 tags:
   - "Faltrollator"
@@ -11,7 +11,7 @@ tags:
   - "Gehhilfen"
 ---
 
-![Leichter Rollator mit zwei Rädern, gepolstertem Sitz und Handbremse](https://bsg-i.nbxc.com/product/ca/7a/2b/13ecba8608845251139a5080f6.jpg)
+![Leichter Rollator mit zwei Rädern, gepolstertem Sitz und Handbremse](https://bsg-i.nbxc.com/product/ca/7a/2b/13ecba8608845251139a5080f6.jpg@80Q_800w.jpg)
 
 Das Gewicht eines Faltrollators entscheidet sich nicht am Rahmenrohr allein, sondern an drei Stellen: am Material der Beinrohre, an der Ausführung des Faltgelenks und an der Menge der Anbauteile — Räder, Bremsen, Sitz. Unsere Serie umfasst sechs Modelle auf einer einzigen Rahmenplattform mit **einheitlich 100 Stück Mindestbestellmenge pro Modell**. Die Einkaufsentscheidung lautet deshalb nicht „wie günstig bekomme ich einen Gehwagen", sondern „welche drei dieser sechs Konfigurationen bestellt mein Markt ein zweites Mal".
 

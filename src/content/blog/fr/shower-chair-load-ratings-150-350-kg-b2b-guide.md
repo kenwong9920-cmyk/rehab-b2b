@@ -2,7 +2,7 @@
 title: "Chaises de douche : charge maximale"
 description: "Six modèles de 150 à 350 kg de charge, dont une chaise aluminium 500 lb. Ce que couvre la valeur, quels certificats la documentent et comment la choisir."
 date: 2026-10-26
-image: "https://bsg-i.nbxc.com/product/a6/3d/33/02de2dee49aba871ef7a9dbc38.jpg"
+image: "https://bsg-i.nbxc.com/product/a6/3d/33/02de2dee49aba871ef7a9dbc38.jpg@80Q_1200w.jpg"
 category: "Sécurité salle de bain"
 tags:
   - "chaise de douche"
@@ -10,7 +10,7 @@ tags:
   - "grossiste"
 ---
 
-![Chaise de douche renforcée grand format, 350 kg de charge](https://bsg-i.nbxc.com/product/a6/3d/33/02de2dee49aba871ef7a9dbc38.jpg)
+![Chaise de douche renforcée grand format, 350 kg de charge](https://bsg-i.nbxc.com/product/a6/3d/33/02de2dee49aba871ef7a9dbc38.jpg@80Q_800w.jpg)
 
 La charge maximale indiquée sur une chaise de douche est une valeur statique pour le châssis et l'assise. Ce n'est pas la preuve d'un essai selon une norme de dispositif médical, et confondre les deux est l'erreur documentaire la plus fréquente chez les nouveaux importateurs. Notre gamme va de 150 kg à 350 kg, avec un modèle aluminium de 500 lb (227 kg) entre les deux. Ce qui décide des retours, ce n'est pas la valeur affichée mais la largeur d'assise, la plage de hauteur et la fixation du dossier et des accoudoirs.
 

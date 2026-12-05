@@ -2,7 +2,7 @@
 title: "Pediatric Walker Sizing & Height Ranges"
 description: "Age charts do not size a child walker. Handle height, frame width and folded depth do. Three pediatric frames, the measurements, and the Class I documents."
 date: 2026-11-04
-image: "https://bsg-i.nbxc.com/product/9c/3f/3d/8205421f56e3d423f6051c1688.jpg"
+image: "https://bsg-i.nbxc.com/product/9c/3f/3d/8205421f56e3d423f6051c1688.jpg@80Q_1200w.jpg"
 category: "Walkers"
 tags:
   - "pediatric walker"
@@ -11,7 +11,7 @@ tags:
   - "b2b sourcing"
 ---
 
-![Pediatric walker with printed leg patterns and padded grips](https://bsg-i.nbxc.com/product/9c/3f/3d/8205421f56e3d423f6051c1688.jpg)
+![Pediatric walker with printed leg patterns and padded grips](https://bsg-i.nbxc.com/product/9c/3f/3d/8205421f56e3d423f6051c1688.jpg@80Q_800w.jpg)
 
 Age bands are a proxy; handle height is the specification. A child walker that stands too tall makes the child hang from the grips and load the frame instead of the floor, and one that stands too low forces a stoop that defeats the purpose of the device. Before comparing prices, fix three numbers with your supplier: the **handle height range**, the **internal frame width**, and the **folded depth**.
 

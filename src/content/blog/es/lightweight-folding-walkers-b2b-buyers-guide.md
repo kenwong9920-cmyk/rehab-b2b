@@ -2,7 +2,7 @@
 title: "Andadores plegables: guía de compra B2B"
 description: "Seis andadores y rollators sobre un mismo bastidor: 100 unidades de MOQ, 15–30 días de plazo, 12–20 US$ FOB y las especificaciones que evitan devoluciones."
 date: 2026-10-26
-image: "https://bsg-i.nbxc.com/product/ca/7a/2b/13ecba8608845251139a5080f6.jpg"
+image: "https://bsg-i.nbxc.com/product/ca/7a/2b/13ecba8608845251139a5080f6.jpg@80Q_1200w.jpg"
 category: "Ayudas a la marcha"
 tags:
   - "andador"
@@ -10,7 +10,7 @@ tags:
   - "mayorista"
 ---
 
-![Rollator negro ligero de dos ruedas con asiento acolchado y frenos de mano](https://bsg-i.nbxc.com/product/ca/7a/2b/13ecba8608845251139a5080f6.jpg)
+![Rollator negro ligero de dos ruedas con asiento acolchado y frenos de mano](https://bsg-i.nbxc.com/product/ca/7a/2b/13ecba8608845251139a5080f6.jpg@80Q_800w.jpg)
 
 El peso de un andador plegable no se decide en el tubo del bastidor: se decide en el material de las patas, en cómo está construida la articulación plegable y en cuántos elementos añadidos — ruedas, frenos, asiento — lleva encima. Nuestra serie son seis modelos sobre una sola plataforma, con **100 unidades de MOQ por referencia**. La pregunta no es «cuánto cuesta un andador» sino «cuáles de estas seis configuraciones va a reponer mi mercado».
 

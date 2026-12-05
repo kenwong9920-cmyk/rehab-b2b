@@ -2,7 +2,7 @@
 title: "Toilettenstuhl: 7 Modelle, 150 kg, 17 cm"
 description: "Sieben Toilettenstühle, fünf davon mit 150 kg Traglast, zwei nur 17 cm breit gefaltet. Welches Modell für Pflegeheim, Sanitätshaus oder Reise taugt."
 date: 2026-05-30
-image: "https://bsg-i.nbxc.com/product/e1/04/af/9f5972100ec3d03bd45ad565a5.jpg"
+image: "https://bsg-i.nbxc.com/product/e1/04/af/9f5972100ec3d03bd45ad565a5.jpg@80Q_1200w.jpg"
 category: "Toilettenstühle"
 tags:
   - "Toilettenstuhl"
@@ -11,7 +11,7 @@ tags:
   - "Großhandel"
 ---
 
-![Faltbarer Toilettenstuhl mit klappbarer Lederrückenlehne](https://bsg-i.nbxc.com/product/e1/04/af/9f5972100ec3d03bd45ad565a5.jpg)
+![Faltbarer Toilettenstuhl mit klappbarer Lederrückenlehne](https://bsg-i.nbxc.com/product/e1/04/af/9f5972100ec3d03bd45ad565a5.jpg@80Q_800w.jpg)
 
 Ein Toilettenstuhl wird nicht nach dem Stückpreis verkauft, sondern nach drei Maßen: Faltbreite, Sitzhöhe und Rückenlehne. Wer diese drei Größen im Katalog richtig angibt, verkauft in dieser Kategorie nahezu ohne Rücksendung — wer sie weglässt, bekommt sie zurück, weil der Stuhl nicht durch die Badezimmertür passt oder der Nutzer nicht selbstständig aufsteht. Sechs unserer sieben Modelle arbeiten mit **fünf Höhenstufen**; unterschieden werden sie über Faltmaß, Sitzform, Rahmenmaterial und Funktion.
 

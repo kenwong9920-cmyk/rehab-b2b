@@ -2,7 +2,7 @@
 title: "Eigenmarke Gehhilfen: drei Stufen"
 description: "Logo und Karton auf allen 73 Artikeln, Farbe auf allen 73, Höhenbereich auf 26. Was eine Eigenmarke ohne neues Werkzeug ändert — und was eine Nachprüfung auslöst."
 date: 2026-11-16
-image: "https://bsg-i.nbxc.com/product/ca/7a/2b/13ecba8608845251139a5080f6.jpg"
+image: "https://bsg-i.nbxc.com/product/ca/7a/2b/13ecba8608845251139a5080f6.jpg@80Q_1200w.jpg"
 category: "OEM & Eigenmarke"
 tags:
   - "Eigenmarke"
@@ -12,7 +12,7 @@ tags:
   - "Großhandel"
 ---
 
-![Leichter schwarzer Faltrollator mit Sitzpolster und höhenverstellbaren Griffen](https://bsg-i.nbxc.com/product/ca/7a/2b/13ecba8608845251139a5080f6.jpg)
+![Leichter schwarzer Faltrollator mit Sitzpolster und höhenverstellbaren Griffen](https://bsg-i.nbxc.com/product/ca/7a/2b/13ecba8608845251139a5080f6.jpg@80Q_800w.jpg)
 
 Fast alles, was ein Großhändler „Individualisierung" nennt, fällt in eine von drei Stufen — und die Stufe entscheidet über Kosten, Mindestbestellmenge und über die Frage, die Einkäufer erst spät stellen: ob die Konformitätsunterlagen noch das Produkt beschreiben, das Sie einführen. Über diesen Katalog hinweg nehmen alle 73 Artikelnummern ein eigenes Logo, einen eigenen Karton und eine eigene Farbe an. Nur 26 nehmen einen eigenen Höhenbereich an, und 30 eine Änderung an Griff, Handhabe oder Sitz. Das sind verschiedene Projekte, keine verschiedenen Häkchen.
 

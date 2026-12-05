@@ -2,7 +2,7 @@
 title: "Shower Chair Load Ratings: 150–350 kg"
 description: "Six bath-safety models rated 150 kg to 350 kg. What the figure covers, which certificates back it, and how to match a rating to care home, bariatric and home users."
 date: 2026-10-26
-image: "https://bsg-i.nbxc.com/product/a6/3d/33/02de2dee49aba871ef7a9dbc38.jpg"
+image: "https://bsg-i.nbxc.com/product/a6/3d/33/02de2dee49aba871ef7a9dbc38.jpg@80Q_1200w.jpg"
 category: "Bath safety"
 tags:
   - "shower chair"
@@ -11,7 +11,7 @@ tags:
   - "bath safety"
 ---
 
-![White extra-wide heavy-duty shower chair rated to 350 kg](https://bsg-i.nbxc.com/product/a6/3d/33/02de2dee49aba871ef7a9dbc38.jpg)
+![White extra-wide heavy-duty shower chair rated to 350 kg](https://bsg-i.nbxc.com/product/a6/3d/33/02de2dee49aba871ef7a9dbc38.jpg@80Q_800w.jpg)
 
 The rated load on a shower chair is a static figure for the frame and seat assembly. It is not evidence that the chair has been tested to a medical device standard, and treating the two as the same thing is the most common documentation mistake we see from new importers. Our bath-safety range runs from 150 kg (330 lb) to 350 kg (770 lb), with one 500 lb aluminium model in between — and the differences that decide returns are seat width, height range and how the backrest and armrests attach, not the headline number.
 

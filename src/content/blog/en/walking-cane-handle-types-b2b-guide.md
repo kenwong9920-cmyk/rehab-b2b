@@ -2,7 +2,7 @@
 title: "Cane Handle Types: T-Grip vs Anatomical"
 description: "Thirteen of twenty-two cane SKUs publish a handle. How T-grips, offset anatomical grips, rosewood and the armrest version move weight from 120 g to 750 g."
 date: 2026-12-02
-image: "https://bsg-i.nbxc.com/product/a1/4d/b7/68cd6f13d00b156bbd4e896ae4.jpg"
+image: "https://bsg-i.nbxc.com/product/a1/4d/b7/68cd6f13d00b156bbd4e896ae4.jpg@80Q_1200w.jpg"
 category: "Walking canes"
 tags:
   - "cane handle"
@@ -12,7 +12,7 @@ tags:
   - "b2b sourcing"
 ---
 
-![Black carbon fibre folding cane with ergonomic T-handle and rubber tip](https://bsg-i.nbxc.com/product/a1/4d/b7/68cd6f13d00b156bbd4e896ae4.jpg)
+![Black carbon fibre folding cane with ergonomic T-handle and rubber tip](https://bsg-i.nbxc.com/product/a1/4d/b7/68cd6f13d00b156bbd4e896ae4.jpg@80Q_800w.jpg)
 
 The handle decides three things a spec sheet does not state: where the palm sits relative to the shaft, how much the cane weighs, and whether the stick survives daily wiping with disinfectant. In this catalogue the lightest cane with a published handle is 120 g and the heaviest is 750 g, and the difference is not the carbon fibre — it is a forearm cradle bolted to the grip. Read the handle before you read the load figure, because load is the same 100 kg across most of the range while handle geometry is where the SKUs actually diverge.
 

@@ -2,7 +2,7 @@
 title: "Importer des aides à la marche : guide"
 description: "Neuf étapes du contrôle fournisseur à la première livraison : qui fournit quel document, ce que contient le coût rendu et les erreurs qui coûtent cher."
 date: 2026-11-02
-image: "https://bsg-i.nbxc.com/product/ca/7a/2b/13ecba8608845251139a5080f6.jpg"
+image: "https://bsg-i.nbxc.com/product/ca/7a/2b/13ecba8608845251139a5080f6.jpg@80Q_1200w.jpg"
 category: "Déambulateurs et rollators"
 tags:
   - "import"
@@ -11,7 +11,7 @@ tags:
   - "conformité"
 ---
 
-![Rollator léger à deux roues avec freins à main et assise rembourrée](https://bsg-i.nbxc.com/product/ca/7a/2b/13ecba8608845251139a5080f6.jpg)
+![Rollator léger à deux roues avec freins à main et assise rembourrée](https://bsg-i.nbxc.com/product/ca/7a/2b/13ecba8608845251139a5080f6.jpg@80Q_800w.jpg)
 
 Ce qui coûte cher à l'importation d'aides à la marche n'est pas le prix unitaire. Ce sont les documents dont vous ignoriez être redevable, et le coût fixe d'une expédition que vous avez fractionnée en trois. Un déambulateur est un dispositif médical de classe I dans l'UE comme aux États-Unis : le processus commence avant la commande et ne s'arrête pas au déchargement du conteneur. Voici la séquence, avec le responsable de chaque étape.
 

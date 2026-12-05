@@ -2,7 +2,7 @@
 title: "Canne anglaise : hauteur et charge"
 description: "Plage de réglage, charge déclarée et longueur pliée décident de la référence, pas le matériau. Huit modèles chiffrés et le rapport derrière un 100 kg uniforme."
 date: 2026-11-12
-image: "https://bsg-i.nbxc.com/product/a1/4d/b7/68cd6f13d00b156bbd4e896ae4.jpg"
+image: "https://bsg-i.nbxc.com/product/a1/4d/b7/68cd6f13d00b156bbd4e896ae4.jpg@80Q_1200w.jpg"
 category: "Cannes"
 tags:
   - "canne anglaise"
@@ -12,7 +12,7 @@ tags:
   - "grossiste"
 ---
 
-![Canne pliante en fibre de carbone, poignée en palissandre et embout TPR renforcé](https://bsg-i.nbxc.com/product/a1/4d/b7/68cd6f13d00b156bbd4e896ae4.jpg)
+![Canne pliante en fibre de carbone, poignée en palissandre et embout TPR renforcé](https://bsg-i.nbxc.com/product/a1/4d/b7/68cd6f13d00b156bbd4e896ae4.jpg@80Q_800w.jpg)
 
 Toutes les cannes de ce catalogue qui publient une charge publient la même : 100 kg. Du bâton de 120 g au modèle de 750 g avec appui-bras. Cette uniformité est la première chose à remarquer, car elle signifie que la colonne « charge » ne sépare aucune référence. Ce qui les sépare, c'est la plage de réglage, le rapport d'essai réellement associé au modèle, et la longueur pliée.
 

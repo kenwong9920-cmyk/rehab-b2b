@@ -2,7 +2,7 @@
 title: "지팡이 높이와 허용 하중 사양"
 description: "손잡이 높이 범위, 표기 하중, 접힌 길이가 품번을 결정합니다. 120g 지팡이와 750g 모델이 모두 100kg인 이유와, 22개 품번 중 8개만 수치를 공개한 내역을 정리했습니다."
 date: 2026-11-12
-image: "https://bsg-i.nbxc.com/product/a1/4d/b7/68cd6f13d00b156bbd4e896ae4.jpg"
+image: "https://bsg-i.nbxc.com/product/a1/4d/b7/68cd6f13d00b156bbd4e896ae4.jpg@80Q_1200w.jpg"
 category: "지팡이"
 tags:
   - "지팡이"
@@ -12,7 +12,7 @@ tags:
   - "도매"
 ---
 
-![로즈우드 T자 손잡이와 강화 TPR 팁을 적용한 카본 파이버 접이식 지팡이](https://bsg-i.nbxc.com/product/a1/4d/b7/68cd6f13d00b156bbd4e896ae4.jpg)
+![로즈우드 T자 손잡이와 강화 TPR 팁을 적용한 카본 파이버 접이식 지팡이](https://bsg-i.nbxc.com/product/a1/4d/b7/68cd6f13d00b156bbd4e896ae4.jpg@80Q_800w.jpg)
 
 이 카탈로그에서 하중을 표기한 지팡이는 모두 같은 숫자를 씁니다. 100kg입니다. 120g 카본 지팡이도, 팔걸이가 달린 750g 모델도 같습니다. 구매 담당자가 가장 먼저 봐야 할 것은 이 균일함입니다. 하중 항목으로는 품번을 구분할 수 없다는 뜻이기 때문입니다. 품번을 가르는 것은 높이 범위, 해당 모델에 실제로 붙은 시험 성적서, 그리고 접힌 길이입니다.
 

@@ -2,7 +2,7 @@
 title: "Kinderrollator: Maße richtig festlegen"
 description: "Nicht das Alter entscheidet, sondern die Griffhöhe. Die zwei Maße, die den Rahmen festlegen, drei Kindermodelle im Vergleich und die nötigen Papiere."
 date: 2026-11-04
-image: "https://bsg-i.nbxc.com/product/9c/3f/3d/8205421f56e3d423f6051c1688.jpg"
+image: "https://bsg-i.nbxc.com/product/9c/3f/3d/8205421f56e3d423f6051c1688.jpg@80Q_1200w.jpg"
 category: "Gehhilfen"
 tags:
   - "Kinderrollator"
@@ -11,7 +11,7 @@ tags:
   - "Großhandel"
 ---
 
-![Kindergehwagen mit bedruckten Beinmustern und gepolsterten Griffen](https://bsg-i.nbxc.com/product/9c/3f/3d/8205421f56e3d423f6051c1688.jpg)
+![Kindergehwagen mit bedruckten Beinmustern und gepolsterten Griffen](https://bsg-i.nbxc.com/product/9c/3f/3d/8205421f56e3d423f6051c1688.jpg@80Q_800w.jpg)
 
 Altersangaben sind eine Krücke, die Griffhöhe ist die Spezifikation. Ein Rahmen, der zu hoch steht, zwingt das Kind, sich an den Griffen abzustützen — dann trägt der Rahmen das Gewicht und nicht der Boden. Ein Rahmen, der zu niedrig steht, erzwingt eine gebeugte Haltung und hebt den Zweck des Geräts auf. Legen Sie deshalb vor jedem Preisvergleich drei Zahlen fest: **Griffhöhenbereich**, **lichte Rahmenbreite** und **Falttiefe**.
 

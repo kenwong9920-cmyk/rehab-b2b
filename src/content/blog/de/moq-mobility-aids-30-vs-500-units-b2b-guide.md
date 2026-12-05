@@ -2,7 +2,7 @@
 title: "Mindestbestellmenge Gehhilfen: 30 vs 500"
 description: "Ein Katalog, Spanne 30 bis 500 Stück pro Artikel. Woher die Untergrenzen kommen, was eine kleine erste Bestellung wirklich kostet und wie ein Mischcontainer läuft."
 date: 2026-10-28
-image: "https://bsg-i.nbxc.com/product/a8/c8/a0/4e41e8659dd549881c675bff4d.jpg"
+image: "https://bsg-i.nbxc.com/product/a8/c8/a0/4e41e8659dd549881c675bff4d.jpg@80Q_1200w.jpg"
 category: "Toilettenstühle"
 tags:
   - "Mindestbestellmenge"
@@ -11,7 +11,7 @@ tags:
   - "Beschaffung"
 ---
 
-![Faltbarer Toilettenstuhl aus hochkohlenstoffarmem Stahl mit wasserdichtem Ledersitz](https://bsg-i.nbxc.com/product/a8/c8/a0/4e41e8659dd549881c675bff4d.jpg)
+![Faltbarer Toilettenstuhl aus hochkohlenstoffarmem Stahl mit wasserdichtem Ledersitz](https://bsg-i.nbxc.com/product/a8/c8/a0/4e41e8659dd549881c675bff4d.jpg@80Q_800w.jpg)
 
 Die Mindestbestellmenge ist keine Verhandlungsposition. Sie ist eine Rüstkostenrechnung, die die Fabrik bereits für Sie erledigt hat — und die Spanne von 30 bis 500 Stück innerhalb eines Katalogs ist eine Landkarte dafür, wie viel eigene Werkzeugausstattung ein Modell braucht. Unsere Toilettenstuhl-Serie beginnt bei **30 Stück** für ein Faltmodell aus Stahl und endet bei **500** für ein gepolstertes Modell. Zwischen diesen beiden Zahlen liegen keine Vertriebsregeln, sondern Schweißvorrichtungen, ein Sitzformwerkzeug und eine genähte Lederbaugruppe.
 

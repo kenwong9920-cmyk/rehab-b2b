@@ -2,7 +2,7 @@
 title: "Marca blanca: tres niveles"
 description: "Logo y cartón en las 73 referencias, color en las 73, rango de altura en 26. Qué cambia una marca blanca sin utillaje nuevo y qué obliga a un nuevo ensayo."
 date: 2026-11-16
-image: "https://bsg-i.nbxc.com/product/ca/7a/2b/13ecba8608845251139a5080f6.jpg"
+image: "https://bsg-i.nbxc.com/product/ca/7a/2b/13ecba8608845251139a5080f6.jpg@80Q_1200w.jpg"
 category: "OEM y marca propia"
 tags:
   - "marca blanca"
@@ -12,7 +12,7 @@ tags:
   - "mayorista"
 ---
 
-![Andador plegable negro ligero con asiento acolchado y manillares regulables en altura](https://bsg-i.nbxc.com/product/ca/7a/2b/13ecba8608845251139a5080f6.jpg)
+![Andador plegable negro ligero con asiento acolchado y manillares regulables en altura](https://bsg-i.nbxc.com/product/ca/7a/2b/13ecba8608845251139a5080f6.jpg@80Q_800w.jpg)
 
 Casi todo lo que un distribuidor llama «personalización» cae en uno de tres niveles, y el nivel decide el coste, el pedido mínimo y — la pregunta que los compradores hacen tarde — si el expediente de conformidad sigue describiendo el producto que se importa. En este catálogo, las 73 referencias aceptan logo, cartón y color propios. Solo 26 aceptan un rango de altura propio y 30 una modificación de empuñadura, manillar o asiento. Son proyectos distintos, no casillas distintas.
 

@@ -2,7 +2,7 @@
 title: "Folding Cane vs Fixed Cane: What Changes"
 description: "A hinge costs 200 grams and buys 34 cm. Seventeen folding canes against five fixed ones, on weight, folded length, freight volume and the tip that wears out."
 date: 2026-11-18
-image: "https://bsg-i.nbxc.com/product/0a/31/cb/71fa1f3823aa157ab44850e80e.jpg"
+image: "https://bsg-i.nbxc.com/product/0a/31/cb/71fa1f3823aa157ab44850e80e.jpg@80Q_1200w.jpg"
 category: "Walking canes"
 tags:
   - "folding cane"
@@ -12,7 +12,7 @@ tags:
   - "b2b sourcing"
 ---
 
-![Black carbon fibre folding cane with ergonomic PP handle and rubber tip](https://bsg-i.nbxc.com/product/0a/31/cb/71fa1f3823aa157ab44850e80e.jpg)
+![Black carbon fibre folding cane with ergonomic PP handle and rubber tip](https://bsg-i.nbxc.com/product/0a/31/cb/71fa1f3823aa157ab44850e80e.jpg@80Q_800w.jpg)
 
 Folding is not a feature, it is a trade: you give up weight and gain 34 cm of stowage. In this catalogue the fixed carbon cane weighs 120 g and the folding ones start at 330 g — 2.75 times the mass for a stick that fits in a 35 cm carton. Seventeen of twenty-two cane SKUs are folding. That ratio is not a coincidence: it is what the retail channel in Europe and Japan asks for, and it is why the fixed cane has become the specialist item rather than the default.
 

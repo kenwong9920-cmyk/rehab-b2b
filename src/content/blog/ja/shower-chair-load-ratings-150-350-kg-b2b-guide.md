@@ -2,7 +2,7 @@
 title: "シャワーチェアの耐荷重 150〜350kg"
 description: "介護用シャワーチェア6機種の耐荷重は150kgから350kg、間に500lbのアルミモデル。表示の意味、根拠となる証明書、使用者への割り当て方を整理します。"
 date: 2026-10-26
-image: "https://bsg-i.nbxc.com/product/a6/3d/33/02de2dee49aba871ef7a9dbc38.jpg"
+image: "https://bsg-i.nbxc.com/product/a6/3d/33/02de2dee49aba871ef7a9dbc38.jpg@80Q_1200w.jpg"
 category: "浴室安全"
 tags:
   - "シャワーチェア"
@@ -10,7 +10,7 @@ tags:
   - "卸売"
 ---
 
-![耐荷重350kgの大型シャワーチェア](https://bsg-i.nbxc.com/product/a6/3d/33/02de2dee49aba871ef7a9dbc38.jpg)
+![耐荷重350kgの大型シャワーチェア](https://bsg-i.nbxc.com/product/a6/3d/33/02de2dee49aba871ef7a9dbc38.jpg@80Q_800w.jpg)
 
 シャワーチェアの耐荷重は、フレームと座面に対する静的な表示値です。医療機器規格に基づく試験の証明ではありません。この二つを同じものとして扱うのが、新規輸入業者で最も多い書類上の誤りです。当社の浴室安全シリーズは150kgから350kg、その間に500lb（227kg）のアルミモデルがあります。返品率を決めるのは表示値ではなく、座面幅、高さ調整範囲、背もたれと肘掛けの固定方法です。
 

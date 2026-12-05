@@ -2,7 +2,7 @@
 title: "Sillas de ducha: carga máxima 150–350 kg"
 description: "Seis modelos de 150 a 350 kg, con una silla de aluminio de 500 lb. Qué cubre la cifra, qué certificados la respaldan y cómo asignarla según el usuario."
 date: 2026-10-26
-image: "https://bsg-i.nbxc.com/product/a6/3d/33/02de2dee49aba871ef7a9dbc38.jpg"
+image: "https://bsg-i.nbxc.com/product/a6/3d/33/02de2dee49aba871ef7a9dbc38.jpg@80Q_1200w.jpg"
 category: "Seguridad en baño"
 tags:
   - "silla de ducha"
@@ -10,7 +10,7 @@ tags:
   - "mayorista"
 ---
 
-![Silla de ducha reforzada de gran anchura, 350 kg de carga](https://bsg-i.nbxc.com/product/a6/3d/33/02de2dee49aba871ef7a9dbc38.jpg)
+![Silla de ducha reforzada de gran anchura, 350 kg de carga](https://bsg-i.nbxc.com/product/a6/3d/33/02de2dee49aba871ef7a9dbc38.jpg@80Q_800w.jpg)
 
 La carga máxima de una silla de ducha es un valor estático del bastidor y el asiento. No es la prueba de un ensayo según norma de producto sanitario, y confundir ambas cosas es el error documental más habitual entre importadores nuevos. Nuestra gama va de 150 kg a 350 kg, con un modelo de aluminio de 500 lb (227 kg) entre medias. Lo que decide las devoluciones no es la cifra de portada, sino el ancho de asiento, el rango de altura y cómo se fijan respaldo y reposabrazos.
 

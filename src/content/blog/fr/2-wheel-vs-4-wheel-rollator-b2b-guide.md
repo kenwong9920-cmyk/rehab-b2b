@@ -2,7 +2,7 @@
 title: "Rollator 2 ou 4 roues : guide B2B"
 description: "Un seul des six modèles a deux roues et un frein à main. Ce que le cadre à deux roues exige de l'utilisateur, et la charge que personne ne publie."
 date: 2026-11-25
-image: "https://bsg-i.nbxc.com/product/ca/7a/2b/13ecba8608845251139a5080f6.jpg"
+image: "https://bsg-i.nbxc.com/product/ca/7a/2b/13ecba8608845251139a5080f6.jpg@80Q_1200w.jpg"
 category: "Aides à la marche"
 tags:
   - "rollator 2 roues"
@@ -11,7 +11,7 @@ tags:
   - "achat B2B"
 ---
 
-![Rollator noir à deux roues avec assise rembourrée et freins à main](https://bsg-i.nbxc.com/product/ca/7a/2b/13ecba8608845251139a5080f6.jpg)
+![Rollator noir à deux roues avec assise rembourrée et freins à main](https://bsg-i.nbxc.com/product/ca/7a/2b/13ecba8608845251139a5080f6.jpg@80Q_800w.jpg)
 
 Un cadre à deux roues n'est pas un rollator à quatre roues auquel on a retiré deux roues. Sur les six références de déambulateurs de cette série, une seule — LM2002-S-W1 — porte deux roues et un frein à main. Les cinq autres sont des cadres pliants avec assise, ou des cadres enfants, construits sur les deux mêmes plateformes. Cette différence décide qui peut utiliser le produit, et aucune photo de catalogue ne la montre.
 

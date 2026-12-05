@@ -2,7 +2,7 @@
 title: "Registro FDA de ayudas a la marcha"
 description: "Registro, listado y exención de 510(k) son tres estados distintos. Cuál necesita una ayuda a la marcha, quién lo presenta y qué rompe el plazo anual."
 date: 2026-11-02
-image: "https://bsg-i.nbxc.com/product/35/2c/2d/d30d5a06eadbb7d1dfd8eaef86.jpg"
+image: "https://bsg-i.nbxc.com/product/35/2c/2d/d30d5a06eadbb7d1dfd8eaef86.jpg@80Q_1200w.jpg"
 category: "Muletas"
 tags:
   - "FDA"
@@ -11,7 +11,7 @@ tags:
   - "mercado estadounidense"
 ---
 
-![Muletas axilares de aluminio con empuñaduras ergonómicas y altura regulable](https://bsg-i.nbxc.com/product/35/2c/2d/d30d5a06eadbb7d1dfd8eaef86.jpg)
+![Muletas axilares de aluminio con empuñaduras ergonómicas y altura regulable](https://bsg-i.nbxc.com/product/35/2c/2d/d30d5a06eadbb7d1dfd8eaef86.jpg@80Q_800w.jpg)
 
 Una ayuda a la marcha que entra en Estados Unidos es un producto sanitario de clase I, y casi todas están exentas de la notificación previa 510(k). En esa frase deja de leer la mayoría de compradores, y ahí empiezan los problemas de conformidad: la exención de la notificación previa no exime de la regulación. El establecimiento debe estar registrado, cada producto debe estar listado, la etiqueta debe cumplir, y el registro caduca cada año si nadie lo renueva.
 

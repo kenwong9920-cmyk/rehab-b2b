@@ -2,7 +2,7 @@
 title: "CE Marking Requirements for Walking Aids"
 description: "Class I walking aids need an MDR declaration of conformity — not a GPSR or RoHS report. Which document proves what, the standards gap, and how to verify it."
 date: 2026-10-28
-image: "https://bsg-i.nbxc.com/product/7d/a1/5c/6ad30c43c8c5326b59018d25e1.jpg"
+image: "https://bsg-i.nbxc.com/product/7d/a1/5c/6ad30c43c8c5326b59018d25e1.jpg@80Q_1200w.jpg"
 category: "Crutches"
 tags:
   - "CE marking"
@@ -11,7 +11,7 @@ tags:
   - "b2b sourcing"
 ---
 
-![Carbon fibre elbow crutches with ergonomic cuff and non-slip tip](https://bsg-i.nbxc.com/product/7d/a1/5c/6ad30c43c8c5326b59018d25e1.jpg)
+![Carbon fibre elbow crutches with ergonomic cuff and non-slip tip](https://bsg-i.nbxc.com/product/7d/a1/5c/6ad30c43c8c5326b59018d25e1.jpg@80Q_800w.jpg)
 
 Three documents arrive in most Chinese walking-aid quotations, and all three get called "CE". Only one makes a crutch or a cane lawful to sell as a medical device in the EU: the manufacturer's own Declaration of Conformity under MDR 2017/745. The other two — a GPSR certificate and a RoHS test report — are genuine documents with real numbers, and they are routinely presented as if they were the first. They are not interchangeable, and telling them apart takes about twenty minutes.
 

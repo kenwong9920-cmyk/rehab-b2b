@@ -2,7 +2,7 @@
 title: "Mangos de bastón: T o anatómico"
 description: "Trece de veintidós fichas de bastones indican el mango. Cómo el mango en T, el anatómico, el palisandro y el apoyabrazos llevan el peso de 120 g a 750 g."
 date: 2026-12-02
-image: "https://bsg-i.nbxc.com/product/a1/4d/b7/68cd6f13d00b156bbd4e896ae4.jpg"
+image: "https://bsg-i.nbxc.com/product/a1/4d/b7/68cd6f13d00b156bbd4e896ae4.jpg@80Q_1200w.jpg"
 category: "Bastones"
 tags:
   - "mango de bastón"
@@ -12,7 +12,7 @@ tags:
   - "compra b2b"
 ---
 
-![Bastón plegable de fibra de carbono con mango en T y contera de goma](https://bsg-i.nbxc.com/product/a1/4d/b7/68cd6f13d00b156bbd4e896ae4.jpg)
+![Bastón plegable de fibra de carbono con mango en T y contera de goma](https://bsg-i.nbxc.com/product/a1/4d/b7/68cd6f13d00b156bbd4e896ae4.jpg@80Q_800w.jpg)
 
 El mango decide tres cosas que ninguna ficha técnica declara: dónde queda la palma respecto al eje del tubo, cuánto pesa el bastón y si aguanta la desinfección diaria por frotamiento. En este catálogo el bastón más ligero con mango documentado pesa 120 g y el más pesado 750 g, y la diferencia no es la fibra de carbono: es un apoyabrazos atornillado al mango. Lea el mango antes que la carga admisible, porque la carga es de 100 kg en casi toda la serie mientras que la geometría del mango es lo que realmente separa las referencias.
 

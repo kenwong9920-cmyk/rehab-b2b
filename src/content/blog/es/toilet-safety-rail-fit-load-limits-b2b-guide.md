@@ -2,7 +2,7 @@
 title: "Barra de seguridad para inodoro: ajuste"
 description: "Una barra de apriete falla por tres cotas, no por el precio. Qué medir antes de la cotización, qué fijación aguanta y qué cifra de carga se puede verificar."
 date: 2026-11-04
-image: "https://bsg-i.nbxc.com/product/b9/63/06/a7136a408771e0558b070902b2.jpg"
+image: "https://bsg-i.nbxc.com/product/b9/63/06/a7136a408771e0558b070902b2.jpg@80Q_1200w.jpg"
 category: "Seguridad inodoro"
 tags:
   - "barra de seguridad inodoro"
@@ -11,7 +11,7 @@ tags:
   - "compra mayorista"
 ---
 
-![Barra de seguridad para inodoro en acero inoxidable mate con asideros acolchados](https://bsg-i.nbxc.com/product/b9/63/06/a7136a408771e0558b070902b2.jpg)
+![Barra de seguridad para inodoro en acero inoxidable mate con asideros acolchados](https://bsg-i.nbxc.com/product/b9/63/06/a7136a408771e0558b070902b2.jpg@80Q_800w.jpg)
 
 Una barra de seguridad de apriete es un bastidor que transmite la carga al suelo y a la taza mediante dos puntos de fijación. Falla en la abrazadera y en los pies, prácticamente nunca en el tubo. Las preguntas que deciden la compra son, por tanto, geométricas: ¿el soporte de la abrazadera salva las bisagras?, ¿los pies roscados llegan al suelo?, ¿el bastidor queda detrás de la taza y no encima? Las diferencias de precio dentro de la categoría son pequeñas — **10–15 US$ FOB** en cuatro modelos — y el bastidor equivocado resulta caro a cualquier precio.
 

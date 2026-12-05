@@ -2,7 +2,7 @@
 title: "How to Import Mobility Aids from China"
 description: "The nine steps from factory check to first delivery, who owns each document, and the four errors that turn a first walking-aid container into a loss."
 date: 2026-11-02
-image: "https://bsg-i.nbxc.com/product/ca/7a/2b/13ecba8608845251139a5080f6.jpg"
+image: "https://bsg-i.nbxc.com/product/ca/7a/2b/13ecba8608845251139a5080f6.jpg@80Q_1200w.jpg"
 category: "Walkers & rollators"
 tags:
   - "import"
@@ -11,7 +11,7 @@ tags:
   - "compliance"
 ---
 
-![Lightweight two-wheel rollator with hand brakes and padded seat](https://bsg-i.nbxc.com/product/ca/7a/2b/13ecba8608845251139a5080f6.jpg)
+![Lightweight two-wheel rollator with hand brakes and padded seat](https://bsg-i.nbxc.com/product/ca/7a/2b/13ecba8608845251139a5080f6.jpg@80Q_800w.jpg)
 
 The expensive part of importing mobility aids is not the unit price. It is the paperwork you did not know you had to own, and the fixed cost of a shipment you split into three. A walker or a rollator is a Class I medical device in both the EU and the US, so the process starts before the purchase order and does not end when the container is unloaded. Here is the sequence, with the owner of every step marked.
 

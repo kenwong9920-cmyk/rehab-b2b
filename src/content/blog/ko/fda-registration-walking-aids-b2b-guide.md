@@ -2,7 +2,7 @@
 title: "보행보조기 FDA 등록 안내"
 description: "등록·리스팅·510(k) 면제는 서로 다른 상태입니다. 보행보조기에 무엇이 필요한지, 누가 제출하는지, 연례 갱신 창이 무엇을 깨뜨리는지."
 date: 2026-11-02
-image: "https://bsg-i.nbxc.com/product/35/2c/2d/d30d5a06eadbb7d1dfd8eaef86.jpg"
+image: "https://bsg-i.nbxc.com/product/35/2c/2d/d30d5a06eadbb7d1dfd8eaef86.jpg@80Q_1200w.jpg"
 category: "목발"
 tags:
   - "FDA"
@@ -11,7 +11,7 @@ tags:
   - "미국 시장"
 ---
 
-![인체공학적 그립과 높이 조절이 가능한 알루미늄 겨드랑이 목발](https://bsg-i.nbxc.com/product/35/2c/2d/d30d5a06eadbb7d1dfd8eaef86.jpg)
+![인체공학적 그립과 높이 조절이 가능한 알루미늄 겨드랑이 목발](https://bsg-i.nbxc.com/product/35/2c/2d/d30d5a06eadbb7d1dfd8eaef86.jpg@80Q_800w.jpg)
 
 미국으로 들어가는 보행보조기는 1등급 의료기기이고, 거의 대부분이 510(k) 사전신고 면제 대상입니다. 대다수 바이어가 이 문장에서 읽기를 멈추고, 바로 그 지점에서 인증 문제가 시작됩니다. 사전신고 면제는 규제 면제가 아닙니다. 시설은 등록되어야 하고, 각 제품은 리스팅되어야 하며, 라벨은 규정을 따라야 하고, 등록은 매년 갱신되지 않으면 만료됩니다.
 

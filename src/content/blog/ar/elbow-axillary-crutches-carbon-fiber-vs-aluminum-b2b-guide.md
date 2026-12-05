@@ -2,10 +2,10 @@
 title: "Elbow & Axillary Crutches — Carbon Fiber vs. Aluminum: A B2B Comparison Guide"
 description: "A deep comparison of carbon fiber vs aluminum crutches for B2B buyers. Carbon fiber crutches weigh 570g per unit — 330g lighter than aluminum — with premium custom-print capabilities. Covers the full elbow and axillary crutch lineup."
 date: 2026-05-30
-image: "https://bsg-i.nbxc.com/product/a3/c0/26/5aa46080796e92eaa6c5128fad.jpg"
+image: "https://bsg-i.nbxc.com/product/a3/c0/26/5aa46080796e92eaa6c5128fad.jpg@80Q_1200w.jpg"
 ---
 
-![Elbow & Axillary Crutches — Carbon Fiber vs. Aluminum: A B2B Comparison Guide](https://bsg-i.nbxc.com/product/a3/c0/26/5aa46080796e92eaa6c5128fad.jpg)
+![Elbow & Axillary Crutches — Carbon Fiber vs. Aluminum: A B2B Comparison Guide](https://bsg-i.nbxc.com/product/a3/c0/26/5aa46080796e92eaa6c5128fad.jpg@80Q_800w.jpg)
 
 *JinDa Rehab Medical — ISO 13485 certified, CE & FDA registered manufacturing facility.*
 

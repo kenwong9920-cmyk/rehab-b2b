@@ -2,7 +2,7 @@
 title: "歩行補助具のFDA登録とは"
 description: "登録・リスティング・510(k)免除は別々の状態です。歩行補助具に必要なのはどれか、誰が提出するのか、毎年の更新期間が何を壊すのか。"
 date: 2026-11-02
-image: "https://bsg-i.nbxc.com/product/35/2c/2d/d30d5a06eadbb7d1dfd8eaef86.jpg"
+image: "https://bsg-i.nbxc.com/product/35/2c/2d/d30d5a06eadbb7d1dfd8eaef86.jpg@80Q_1200w.jpg"
 category: "松葉杖"
 tags:
   - "FDA"
@@ -11,7 +11,7 @@ tags:
   - "米国市場"
 ---
 
-![人間工学グリップと高さ調節を備えたアルミ腋下松葉杖](https://bsg-i.nbxc.com/product/35/2c/2d/d30d5a06eadbb7d1dfd8eaef86.jpg)
+![人間工学グリップと高さ調節を備えたアルミ腋下松葉杖](https://bsg-i.nbxc.com/product/35/2c/2d/d30d5a06eadbb7d1dfd8eaef86.jpg@80Q_800w.jpg)
 
 米国に入る歩行補助具はクラスIの医療機器で、ほぼすべてが510(k)事前届出の免除対象です。多くの買い手はこの一文で読むのをやめ、まさにそこで適合性の問題が始まります。事前届出の免除は規制の免除ではありません。施設は登録され、各製品はリスティングされ、表示は要件を満たし、登録は毎年更新されなければ失効します。
 

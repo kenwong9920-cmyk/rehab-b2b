@@ -2,7 +2,7 @@
 title: "FDA Registration for Walking Aids"
 description: "Registered, listed and 510(k)-cleared are three different statuses. Which one a walking aid needs, who files it, and what the annual window breaks."
 date: 2026-11-02
-image: "https://bsg-i.nbxc.com/product/35/2c/2d/d30d5a06eadbb7d1dfd8eaef86.jpg"
+image: "https://bsg-i.nbxc.com/product/35/2c/2d/d30d5a06eadbb7d1dfd8eaef86.jpg@80Q_1200w.jpg"
 category: "Crutches"
 tags:
   - "FDA"
@@ -11,7 +11,7 @@ tags:
   - "US market"
 ---
 
-![Aluminium underarm crutches with ergonomic grips and adjustable height](https://bsg-i.nbxc.com/product/35/2c/2d/d30d5a06eadbb7d1dfd8eaef86.jpg)
+![Aluminium underarm crutches with ergonomic grips and adjustable height](https://bsg-i.nbxc.com/product/35/2c/2d/d30d5a06eadbb7d1dfd8eaef86.jpg@80Q_800w.jpg)
 
 A walking aid entering the US is a Class I medical device, and almost all of them are exempt from 510(k) premarket notification. That sentence is where most buyers stop reading, and where most compliance problems begin — because exemption from premarket notification is not exemption from regulation. The establishment must register, every device must be listed, the label must comply, and the registration lapses every year unless somebody renews it.
 

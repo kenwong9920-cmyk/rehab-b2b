@@ -2,7 +2,7 @@
 title: "Béquilles : taille et charge utile"
 description: "Hauteur de poignée, dégagement sous l'aisselle et charge déclarée décident du modèle, pas le matériau. 21 références comparées et quatre lignes au bon de commande."
 date: 2026-11-09
-image: "https://bsg-i.nbxc.com/product/7d/a1/5c/6ad30c43c8c5326b59018d25e1.jpg"
+image: "https://bsg-i.nbxc.com/product/7d/a1/5c/6ad30c43c8c5326b59018d25e1.jpg@80Q_1200w.jpg"
 category: "Béquilles"
 tags:
   - "béquilles axillaires"
@@ -12,7 +12,7 @@ tags:
   - "grossiste"
 ---
 
-![Béquille anglaise en fibre de carbone avec manchette PP profilée et embout TPR renforcé](https://bsg-i.nbxc.com/product/7d/a1/5c/6ad30c43c8c5326b59018d25e1.jpg)
+![Béquille anglaise en fibre de carbone avec manchette PP profilée et embout TPR renforcé](https://bsg-i.nbxc.com/product/7d/a1/5c/6ad30c43c8c5326b59018d25e1.jpg@80Q_800w.jpg)
 
 Deux mesures décident de la béquille que vous pouvez vendre, et aucune des deux n'est le matériau du tube. La poignée doit se situer à hauteur du pli du poignet d'un utilisateur debout, et une béquille axillaire doit laisser deux à trois largeurs de doigt sous l'aisselle. Ratez ces deux points et vous avez une béquille retournée pour douleur au poignet ou, pire, pour compression nerveuse sous le bras. Le reste — carbone ou aluminium, pliable ou fixe, 100 kg ou 200 lb — se décide après.
 

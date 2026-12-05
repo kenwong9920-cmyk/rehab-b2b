@@ -2,7 +2,7 @@
 title: "Unterarmgehstützen: Carbon vs. Aluminium"
 description: "570 g pro Carbonfaser-Unterarmgehstütze gegen rund 900 g bei Aluminium: 12 Raststufen, 91–118 cm, 100 kg Traglast pro Paar. Vergleich für den Einkauf."
 date: 2026-05-30
-image: "https://bsg-i.nbxc.com/product/a3/c0/26/5aa46080796e92eaa6c5128fad.jpg"
+image: "https://bsg-i.nbxc.com/product/a3/c0/26/5aa46080796e92eaa6c5128fad.jpg@80Q_1200w.jpg"
 category: "Gehhilfen"
 tags:
   - "Unterarmgehstützen"
@@ -11,7 +11,7 @@ tags:
   - "Großhandel"
 ---
 
-![Carbonfaser-Unterarmgehstützen mit offener Manschette und TPR-Fußspitze](https://bsg-i.nbxc.com/product/a3/c0/26/5aa46080796e92eaa6c5128fad.jpg)
+![Carbonfaser-Unterarmgehstützen mit offener Manschette und TPR-Fußspitze](https://bsg-i.nbxc.com/product/a3/c0/26/5aa46080796e92eaa6c5128fad.jpg@80Q_800w.jpg)
 
 Unterarmgehstützen bedienen eine enge Nutzergruppe: Menschen mit dauerhafter Gehbehinderung, die täglich über Stunden auf die Stütze angewiesen sind. Für sie ist das Produkt kein gelegentliches Hilfsmittel, sondern eine Verlängerung des Körpers — Gewicht, Ergonomie und Haltbarkeit entscheiden darüber, ob es akzeptiert oder in die Ecke gestellt wird. Für den Einkauf teilt sich die Kategorie deshalb in zwei sauber getrennte Segmente: **Kohlefaser für das Premiumregal, Aluminium für das Volumengeschäft.** Der Unterschied liegt bei rund 330 Gramm pro Stütze — und diese 330 Gramm entscheiden in der Praxis, ob ein Sanitätshaus das Modell als Aufpreisartikel oder als Kassenartikel führt.
 

@@ -2,7 +2,7 @@
 title: "Over-Toilet vs Standalone Commode: B2B"
 description: "Four of six commode SKUs publish 150 kg, two publish nothing. Which models really go over a toilet, and the RoHS report that skips three of them."
 date: 2026-11-25
-image: "https://bsg-i.nbxc.com/product/44/14/13/1d2187a57cad247c1f27b0fa31.jpg"
+image: "https://bsg-i.nbxc.com/product/44/14/13/1d2187a57cad247c1f27b0fa31.jpg@80Q_1200w.jpg"
 category: "Commode Chairs"
 tags:
   - "commode chair"
@@ -12,7 +12,7 @@ tags:
   - "rohs coverage"
 ---
 
-![Folding commode chair with waterproof leather seat and adjustable height](https://bsg-i.nbxc.com/product/44/14/13/1d2187a57cad247c1f27b0fa31.jpg)
+![Folding commode chair with waterproof leather seat and adjustable height](https://bsg-i.nbxc.com/product/44/14/13/1d2187a57cad247c1f27b0fa31.jpg@80Q_800w.jpg)
 
 "Commode chair" covers two products that solve different problems. One is a frame that sits over an existing toilet, so nothing has to be emptied. The other is a chair with its own bucket, for a room that has no toilet in it. In this range of six SKUs only two name over-toilet use in their specification; the rest are bucket chairs, and one of them publishes no load rating and no material at all.
 

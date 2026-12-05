@@ -2,7 +2,7 @@
 title: "Toilettenstuhl: Faltmaß, Becken, Last"
 description: "Faltbreite 17 cm, 150 kg Traglast, fünf Sitzhöhen und ein Becken von 33×28×13 cm — die vier Zahlen, die über eine Bestellung entscheiden, über sieben Modelle."
 date: 2026-11-09
-image: "https://bsg-i.nbxc.com/product/e1/04/af/9f5972100ec3d03bd45ad565a5.jpg"
+image: "https://bsg-i.nbxc.com/product/e1/04/af/9f5972100ec3d03bd45ad565a5.jpg@80Q_1200w.jpg"
 category: "Toilettenstühle"
 tags:
   - "Toilettenstuhl"
@@ -12,7 +12,7 @@ tags:
   - "Großhandel"
 ---
 
-![Weiß pulverbeschichteter Klapp-Toilettenstuhl mit umklappbarer Lederlehne](https://bsg-i.nbxc.com/product/e1/04/af/9f5972100ec3d03bd45ad565a5.jpg)
+![Weiß pulverbeschichteter Klapp-Toilettenstuhl mit umklappbarer Lederlehne](https://bsg-i.nbxc.com/product/e1/04/af/9f5972100ec3d03bd45ad565a5.jpg@80Q_800w.jpg)
 
 „Schwerlast" ist der meistbenutzte und nutzloseste Begriff dieser Kategorie. Ein Toilettenstuhl wird über vier Zahlen eingekauft — Sitzhöhenbereich, Faltbreite, Beckenmaße und zulässige Traglast — und jede davon ist prüfbar, bevor das Muster ankommt. Im Folgenden: wie diese vier Größen über unsere sieben Modelle laufen, wo das Programm endet, und welche Zeilen in die Bestellung gehören, damit der Container zu dem Katalog passt, den Sie gedruckt haben.
 

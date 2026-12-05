@@ -2,7 +2,7 @@
 title: "Gehstützen Länge: Achsel und Unterarm"
 description: "Griffhöhe, Achselfreiheit und eine belastbare Lastangabe entscheiden das Modell, nicht das Material. Drei Maße, 21 Modelle und die vier Zeilen für die Bestellung."
 date: 2026-11-09
-image: "https://bsg-i.nbxc.com/product/7d/a1/5c/6ad30c43c8c5326b59018d25e1.jpg"
+image: "https://bsg-i.nbxc.com/product/7d/a1/5c/6ad30c43c8c5326b59018d25e1.jpg@80Q_1200w.jpg"
 category: "Gehstützen"
 tags:
   - "Achselstützen"
@@ -12,7 +12,7 @@ tags:
   - "Großhandel"
 ---
 
-![Unterarmgehstütze aus Carbon mit konturierter PP-Manschette und verstärktem TPR-Fuß](https://bsg-i.nbxc.com/product/7d/a1/5c/6ad30c43c8c5326b59018d25e1.jpg)
+![Unterarmgehstütze aus Carbon mit konturierter PP-Manschette und verstärktem TPR-Fuß](https://bsg-i.nbxc.com/product/7d/a1/5c/6ad30c43c8c5326b59018d25e1.jpg@80Q_800w.jpg)
 
 Zwei Maße entscheiden, welche Gehstütze Sie in Ihrem Markt verkaufen können, und keines davon ist das Rohrmaterial. Der Griff muss bei aufrecht stehendem Nutzer auf Höhe der Handgelenkfalte liegen, und eine Achselstütze muss zwei bis drei Fingerbreiten Abstand unter der Achselhöhle lassen. Wer das falsch macht, bekommt die Stütze zurück — wegen Handgelenkschmerzen oder, schlimmer, wegen Nervendrucks unter dem Arm. Alles andere — Carbon oder Aluminium, faltbar oder starr, 100 kg oder 200 lb — wird erst danach entschieden.
 

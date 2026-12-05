@@ -2,7 +2,7 @@
 title: "Orinal o marco sobre inodoro"
 description: "Cuatro de las seis sillas orinal anuncian 150 kg, dos no anuncian nada. Qué modelos van de verdad sobre el inodoro y el informe RoHS que omite tres."
 date: 2026-11-25
-image: "https://bsg-i.nbxc.com/product/44/14/13/1d2187a57cad247c1f27b0fa31.jpg"
+image: "https://bsg-i.nbxc.com/product/44/14/13/1d2187a57cad247c1f27b0fa31.jpg@80Q_1200w.jpg"
 category: "Sillas orinal"
 tags:
   - "silla orinal"
@@ -11,7 +11,7 @@ tags:
   - "compra B2B"
 ---
 
-![Silla orinal plegable con asiento de cuero impermeable y altura regulable](https://bsg-i.nbxc.com/product/44/14/13/1d2187a57cad247c1f27b0fa31.jpg)
+![Silla orinal plegable con asiento de cuero impermeable y altura regulable](https://bsg-i.nbxc.com/product/44/14/13/1d2187a57cad247c1f27b0fa31.jpg@80Q_800w.jpg)
 
 «Silla orinal» cubre dos productos que resuelven problemas distintos. Uno es un bastidor que se coloca sobre el inodoro existente: no hay que vaciar nada. El otro es una silla con cubo propio, para una habitación sin fontanería. De las seis referencias de esta serie, solo dos mencionan el uso sobre inodoro en su ficha; las demás son sillas con cubo, y en una de ellas no se publica ni la carga ni el material.
 

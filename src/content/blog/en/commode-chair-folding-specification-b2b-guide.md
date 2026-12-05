@@ -2,7 +2,7 @@
 title: "Commode Chair Specification Guide"
 description: "Folded width 17 cm, 150 kg rated, five seat heights and a 33×28×13 cm bucket — the four figures that decide a commode chair order, across seven models."
 date: 2026-11-09
-image: "https://bsg-i.nbxc.com/product/e1/04/af/9f5972100ec3d03bd45ad565a5.jpg"
+image: "https://bsg-i.nbxc.com/product/e1/04/af/9f5972100ec3d03bd45ad565a5.jpg@80Q_1200w.jpg"
 category: "Commode Chairs"
 tags:
   - "commode chair"
@@ -12,7 +12,7 @@ tags:
   - "b2b sourcing"
 ---
 
-![White powder-coated folding commode chair with a flip-back leather backrest](https://bsg-i.nbxc.com/product/e1/04/af/9f5972100ec3d03bd45ad565a5.jpg)
+![White powder-coated folding commode chair with a flip-back leather backrest](https://bsg-i.nbxc.com/product/e1/04/af/9f5972100ec3d03bd45ad565a5.jpg@80Q_800w.jpg)
 
 "Heavy duty" is the most over-used phrase in this category and the least useful. A commode chair is bought against four figures — seat height range, folded width, bucket dimensions and rated load — and every one of them is checkable before the sample arrives. What follows is how those four figures behave across our seven commode models, where the range stops, and which lines to put in the purchase order so the container that lands matches the catalogue you printed.
 

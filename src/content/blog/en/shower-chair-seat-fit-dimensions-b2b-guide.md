@@ -2,7 +2,7 @@
 title: "Shower Chair Seat Fit: Size and Height"
 description: "Three of fourteen bath-safety records publish a seat size. What seat width, depth and height decide, why the level count is not a height, and the MOQ trap."
 date: 2026-11-18
-image: "https://bsg-i.nbxc.com/product/a0/53/4b/73101d2742f62b421068596f2b.jpg"
+image: "https://bsg-i.nbxc.com/product/a0/53/4b/73101d2742f62b421068596f2b.jpg@80Q_1200w.jpg"
 category: "Bath safety"
 tags:
   - "shower chair"
@@ -12,7 +12,7 @@ tags:
   - "b2b sourcing"
 ---
 
-![White aluminium shower chair rated 500 lb with drainage seat and foam armrests](https://bsg-i.nbxc.com/product/a0/53/4b/73101d2742f62b421068596f2b.jpg)
+![White aluminium shower chair rated 500 lb with drainage seat and foam armrests](https://bsg-i.nbxc.com/product/a0/53/4b/73101d2742f62b421068596f2b.jpg@80Q_800w.jpg)
 
 A shower chair fails on fit before it fails on load. Across fourteen bath-safety records in this catalogue, nine publish a load figure and only three publish a seat size — yet the seat is what decides whether the user stays seated. Seat width, seat depth and seat height above the floor are the three numbers to settle first; the frame material is a consequence of them.
 

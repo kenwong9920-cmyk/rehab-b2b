@@ -2,7 +2,7 @@
 title: "Gehstock: T-Griff oder anatomischer"
 description: "Dreizehn von 22 Gehstock-Modellen nennen den Griff. Wie T-Griff, anatomischer Griff, Rosenholz und die Armauflage das Gewicht von 120 g auf 750 g treiben."
 date: 2026-12-02
-image: "https://bsg-i.nbxc.com/product/a1/4d/b7/68cd6f13d00b156bbd4e896ae4.jpg"
+image: "https://bsg-i.nbxc.com/product/a1/4d/b7/68cd6f13d00b156bbd4e896ae4.jpg@80Q_1200w.jpg"
 category: "Gehstöcke"
 tags:
   - "Gehstock"
@@ -12,7 +12,7 @@ tags:
   - "Mindestbestellmenge"
 ---
 
-![Schwarzer Carbon-Faltstock mit ergonomischem T-Griff und Gummikappe](https://bsg-i.nbxc.com/product/a1/4d/b7/68cd6f13d00b156bbd4e896ae4.jpg)
+![Schwarzer Carbon-Faltstock mit ergonomischem T-Griff und Gummikappe](https://bsg-i.nbxc.com/product/a1/4d/b7/68cd6f13d00b156bbd4e896ae4.jpg@80Q_800w.jpg)
 
 Der Griff entscheidet drei Dinge, die im Datenblatt nicht stehen: wo die Handfläche über der Schaftachse liegt, wie schwer der Stock wird und ob er die tägliche Wischdesinfektion übersteht. In diesem Katalog reicht die Spanne von 120 g bis 750 g — und der Unterschied ist nicht das Carbon, sondern eine Unterarmauflage, die am Griff verschraubt ist. Lesen Sie deshalb zuerst den Griff und dann die Belastungsangabe: Die liegt bei fast allen Modellen bei 100 kg, während sich die Serie genau an der Griffgeometrie auseinanderdividiert. Für Einkauf und Großhandel heißt das: Der Griff ist keine Designfrage, sondern eine Ausschreibungsfrage.
 

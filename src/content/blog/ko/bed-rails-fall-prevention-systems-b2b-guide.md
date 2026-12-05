@@ -2,10 +2,10 @@
 title: "Bed Rails — The Critical Link in Fall Prevention Systems"
 description: "Bed rails prevent falls — the most common source of injury in care settings. This guide examines gap safety standards, locking mechanisms, dual-axis strength testing, and installation requirements that B2B buyers must evaluate."
 date: 2026-05-30
-image: "https://bsg-i.nbxc.com/product/c3/87/be/02a46a89fb40a6755779515afc.jpeg"
+image: "https://bsg-i.nbxc.com/product/c3/87/be/02a46a89fb40a6755779515afc.jpeg@80Q_1200w.jpg"
 ---
 
-![Bed Rails — The Critical Link in Fall Prevention Systems](https://bsg-i.nbxc.com/product/c3/87/be/02a46a89fb40a6755779515afc.jpeg)
+![Bed Rails — The Critical Link in Fall Prevention Systems](https://bsg-i.nbxc.com/product/c3/87/be/02a46a89fb40a6755779515afc.jpeg@80Q_800w.jpg)
 
 *JinDa Rehab Medical — ISO 13485 certified, CE & FDA registered manufacturing facility.*
 

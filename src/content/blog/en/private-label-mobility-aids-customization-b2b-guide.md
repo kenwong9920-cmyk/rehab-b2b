@@ -2,7 +2,7 @@
 title: "Private Label Walking Aids: Three Tiers"
 description: "Logo and carton on all 73 SKUs, colour on all 73, height range on 26. What a private label range can change without new tooling, and what forces a re-test."
 date: 2026-11-16
-image: "https://bsg-i.nbxc.com/product/ca/7a/2b/13ecba8608845251139a5080f6.jpg"
+image: "https://bsg-i.nbxc.com/product/ca/7a/2b/13ecba8608845251139a5080f6.jpg@80Q_1200w.jpg"
 category: "OEM & private label"
 tags:
   - "private label"
@@ -12,7 +12,7 @@ tags:
   - "b2b sourcing"
 ---
 
-![Lightweight black folding rollator with padded seat and height-adjustable handles](https://bsg-i.nbxc.com/product/ca/7a/2b/13ecba8608845251139a5080f6.jpg)
+![Lightweight black folding rollator with padded seat and height-adjustable handles](https://bsg-i.nbxc.com/product/ca/7a/2b/13ecba8608845251139a5080f6.jpg@80Q_800w.jpg)
 
 Almost everything a distributor calls "customization" falls into one of three tiers, and the tier decides the cost, the minimum order and — the part buyers discover late — whether the compliance file still describes the product they are importing. Across this catalogue, all 73 SKUs accept a custom logo, a custom carton and a custom colour. Only 26 accept a custom height range, and 30 accept a change to grip, handle or seat design. Those are different projects, not different checkboxes.
 
