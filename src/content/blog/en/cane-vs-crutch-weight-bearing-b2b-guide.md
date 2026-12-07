@@ -67,7 +67,7 @@ First rule: ask for the basis — per unit or per pair, static or fatigue, to wh
 
 Second rule: treat an empty cell as information. Sixteen canes and nineteen crutches state no load at all. The honest answer to "what does it hold" for those is not a copied figure but "the sheet does not state it, so we will load-test the model you select before you commit" — worth more in a tender than a number nobody can defend.
 
-Third rule: a load figure is not a fitting rule. A 100 kg cane set 5 cm too high is worse than a 90 kg cane set correctly, because the failure mode is a wrist, not a bent tube.
+Third rule: a load figure is not a fitting rule. A 100 kg cane set 5 cm too high is worse than a 90 kg cane set correctly, because the failure mode is a wrist, not a bent tube. The measuring rules behind that sentence are set out in the [crutch size chart by height](/en/blog/crutch-sizing-load-limits-b2b-guide/), which runs the arithmetic across axillary and forearm models.
 
 ## Documents a walking-aid order needs
 

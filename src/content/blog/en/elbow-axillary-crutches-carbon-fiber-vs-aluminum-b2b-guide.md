@@ -17,7 +17,7 @@ Elbow crutches serve a very specific user group: people with long-term mobility 
 
 Our carbon fiber elbow crutches (LM4401 Series) feature three-section folding shafts — the same 3K pure carbon fiber technology used in our premium cane line. Sold as a pair (two units) or individually. Net weight approximately 570 grams per single crutch. By comparison, a typical aluminum elbow crutch of equivalent dimensions weighs around 900 grams. Over hours of daily use, a 330-gram difference per crutch is not incremental — it is transformational.
 
-The adjustment range spans 12 positions, accommodating users from approximately 150 cm to 195 cm in height. The forearm cradle features an ergonomic contoured design with an open structure, allowing users to don the crutch without assistance. The grip angle follows the natural wrist position, reducing wrist strain during extended use.
+The adjustment range spans 12 positions, accommodating users from approximately 150 cm to 195 cm in height. Whether a given stature falls inside that span, and where the handgrip should sit for it, is tabulated in the [crutch size chart by height](/en/blog/crutch-sizing-load-limits-b2b-guide/). The forearm cradle features an ergonomic contoured design with an open structure, allowing users to don the crutch without assistance. The grip angle follows the natural wrist position, reducing wrist strain during extended use.
 
 The carbon fiber shaft is available in glossy or matte finish and — critically — carries the same custom-print capability found in our cane line. A carbon fiber elbow crutch with a brand-exclusive printed pattern has no direct competitor in the current market.
 

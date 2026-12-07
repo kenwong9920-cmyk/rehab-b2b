@@ -17,7 +17,7 @@ Age bands are a proxy; handle height is the specification. A child walker that s
 
 ## The two measurements that set the range
 
-**Handle height at the wrist crease.** With the child standing upright, arms relaxed at the sides, the grip should sit at the crease of the wrist. That is the same rule used for adult walking frames, and it is the one measurement that cannot be averaged across a product line. A frame that is correct for a five-year-old is 8–10 cm too low for a nine-year-old.
+**Handle height at the wrist crease.** With the child standing upright, arms relaxed at the sides, the grip should sit at the crease of the wrist. That is the same rule used for adult walking frames, and it is the one measurement that cannot be averaged across a product line. A frame that is correct for a five-year-old is 8–10 cm too low for a nine-year-old. The same wrist-crease rule fixes crutch length, where it is cross-checked against standing height — the [crutch sizing chart](/en/blog/crutch-sizing-load-limits-b2b-guide/) tabulates that for both axillary and forearm models.
 
 **Growth headroom.** Between roughly four and ten years a child adds several centimetres of standing height per year. A fixed frame therefore has a service life measured in months. This is the commercial argument for the adjustable model in our range: one height-adjustable SKU, [LM2005L-S](/en/products/stainless-steel-folding-walker-children-recovery/), covers the span that would otherwise need two or three fixed sizes. Fewer SKUs means fewer size-related returns and a smaller stock commitment per market.
 
