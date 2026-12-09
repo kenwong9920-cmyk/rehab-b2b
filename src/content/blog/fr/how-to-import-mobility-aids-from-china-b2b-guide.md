@@ -88,6 +88,8 @@ Achetez le premier conteneur sur la qualité documentaire, pas sur le FOB le plu
 
 La liste complète des modèles figure sur la [catégorie déambulateurs et rollators](/fr/products/category/walkers/) ; l'organisation de la production et des contrôles est décrite sur la [page usine](/fr/factory/).
 
+Avant de rédiger les lignes de commande, [Béquilles : taille et charge utile](/fr/blog/crutch-sizing-load-limits-b2b-guide/) donne la hauteur de poignée, le dégagement sous l'aisselle et la charge déclarée des 21 modèles.
+
 ## FAQ
 
 **Faut-il un enregistrement importateur dans l'UE ?**

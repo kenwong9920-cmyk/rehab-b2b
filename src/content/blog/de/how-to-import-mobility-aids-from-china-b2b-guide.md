@@ -96,6 +96,8 @@ Kaufen Sie den ersten Container über die Dokumentenqualität, nicht über den n
 
 Die Modellliste steht in der [Kategorie Gehrahmen & Rollatoren](/de/products/category/walkers/); wie die Fertigung organisiert ist und welche Prüfungen dort laufen, zeigt die [Fabrikseite](/de/factory/).
 
+Bevor die Bestellzeilen geschrieben werden: [Gehstützen Länge: Achsel und Unterarm](/de/blog/crutch-sizing-load-limits-b2b-guide/) nennt für alle 21 Stützenmodelle Griffhöhe, Achselfreiheit und Lastangabe mit Bezugsgröße.
+
 ## FAQ
 
 **Brauche ich in der EU eine eigene Importeursregistrierung?**

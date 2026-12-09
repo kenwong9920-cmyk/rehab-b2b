@@ -88,3 +88,5 @@ Die Ersatzteilverfügbarkeit gehört übrigens in die Nachmarktbeobachtung: Wer 
 6. Ob die Modellnummer eindeutig zu einem Werkstoff gehört. In dieser Serie tut LM4401 das nicht.
 
 Die [Kategorie Gehstützen](/de/products/category/crutches/) reicht von 0,49 kg leichten Unterarmmodellen bis zu 1,15 kg Achselrahmen, und die Kappenkonstruktion folgt dabei keinem erkennbaren Preisverlauf. Sie folgt dem Markt, für den das Modell zuerst gebaut wurde — und genau danach sollte man fragen, statt es anzunehmen.
+
+Wie daraus eine belastbare Bestellzeile wird — Griffhöhe je Körpergröße, Achselfreiheit und Lastangabe für alle 21 Stützenmodelle —, steht im Beitrag [Gehstützen Länge: Achsel und Unterarm](/de/blog/crutch-sizing-load-limits-b2b-guide/).

@@ -78,3 +78,5 @@ Les béquilles sont de classe I au titre du MDR 2017/745 : la conformité est un
 6. Si la référence est propre à une seule matière. Dans cette série, le LM4401 ne l'est pas.
 
 La [catégorie béquilles](/fr/products/category/crutches/) va des modèles avant-bras de 0,49 kg aux cadres axillaires de 1,15 kg, et la construction de l'embout n'y suit aucun cours de prix identifiable. Elle suit le marché pour lequel le modèle a été conçu — et c'est précisément la question à poser plutôt que celle à supposer.
+
+Comment en tirer une ligne de commande solide — hauteur de poignée par stature, dégagement sous l'aisselle et charge déclarée des 21 modèles — est détaillé dans [Béquilles : taille et charge utile](/fr/blog/crutch-sizing-load-limits-b2b-guide/).

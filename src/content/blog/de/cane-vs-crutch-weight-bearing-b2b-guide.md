@@ -101,6 +101,8 @@ Ein **höhenverstellbarer Stock** mit Abdeckung 72–96,5 cm, weil dieses eine M
 
 Vier Zeilen gehören in die Bestellung: der Höhenbereich in Zentimetern, den Ihr Markt braucht; die Lastangabe mit Bezugsgröße je Modell; das Faltmaß; und Fuß sowie Ferrule als Ersatzteilposition. Die Mindestbestellmenge gilt pro Modell und Farbe, nicht pro Auftrag — ein erster Container mit drei Modellen ist der normale Weg. Das ganze Programm steht auf der [Kategorieseite Gehhilfen](/de/products/category/walking-canes/), die Stützen auf der [Kategorieseite Gehstützen](/de/products/category/crutches/); Lieferzeit liegt bei 15–30 Tagen ab Auftragsbestätigung, in der Regel bei 30 % Anzahlung.
 
+Welche Griffhöhe zu welcher Körpergröße gehört und wie die 21 Stützenmodelle bei Achselfreiheit und Lastangabe liegen, steht im Beitrag [Gehstützen Länge: Achsel und Unterarm](/de/blog/crutch-sizing-load-limits-b2b-guide/).
+
 ## FAQ
 
 **Reicht ein Stock für Teilbelastung und für reine Balance?** Ja, wenn der Höhenbereich Ihren Markt abdeckt. Was die Artikelnummer ändert, ist die Frage, ob die Hilfe von allein stehen muss — das ist der Vierpunktstock, nicht der Einpunktstock.

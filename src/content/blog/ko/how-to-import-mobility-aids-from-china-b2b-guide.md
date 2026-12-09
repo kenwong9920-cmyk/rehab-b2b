@@ -86,6 +86,8 @@ tags:
 
 전체 모델 목록은 [워커·롤레이터 카테고리](/ko/products/category/walkers/)에, 생산과 검사 체계는 [공장 안내](/ko/factory/)에 정리되어 있습니다.
 
+발주서를 쓰기 전에 [겨드랑이 목발: 길이와 하중](/ko/blog/crutch-sizing-load-limits-b2b-guide/)에서 21개 모델의 손잡이 높이·겨드랑이 여유·표기 하중을 확인하십시오.
+
 ## FAQ
 
 **EU에 별도 수입업자 등록이 필요한가요?**

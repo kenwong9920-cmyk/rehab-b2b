@@ -87,6 +87,8 @@ Une **canne réglable** couvrant 72–96,5 cm, ce seul modèle servant le groupe
 
 Quatre lignes au bon de commande : la plage de hauteur en centimètres utile à votre marché, la charge avec sa base par modèle, la longueur pliée, et l'embout comme ligne de pièce de rechange. La quantité minimale s'entend par modèle et par coloris, non par commande : un premier conteneur à trois modèles est la voie normale. La gamme complète figure sur la [page catégorie cannes](/fr/products/category/walking-canes/), les béquilles sur la [page catégorie béquilles](/fr/products/category/crutches/), avec un délai de 15 à 30 jours après confirmation.
 
+La hauteur de poignée qui correspond à chaque stature, et le dégagement sous l'aisselle des 21 modèles de béquilles, sont détaillés dans [Béquilles : taille et charge utile](/fr/blog/crutch-sizing-load-limits-b2b-guide/).
+
 ## FAQ
 
 **Une canne suffit-elle pour l'appui partiel et le simple équilibre ?** Oui, si sa plage de hauteur couvre votre marché. Ce qui change la référence, c'est la nécessité que l'aide tienne debout seule : c'est la quadripode, pas la canne simple.

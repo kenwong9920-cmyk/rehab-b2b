@@ -86,6 +86,8 @@ tags:
 
 全型番は[歩行器・ローレーターのカテゴリ](/ja/products/category/walkers/)に、生産と検査の体制は[工場ページ](/ja/factory/)に記載しています。
 
+発注書を書く前に、[松葉杖の長さと耐荷重](/ja/blog/crutch-sizing-load-limits-b2b-guide/)で21機種のグリップ高さ・腋下の余裕・表示耐荷重を確認してください。
+
 ## FAQ
 
 **EUで独自の輸入者登録は必要ですか。**
