@@ -78,6 +78,8 @@ Klären Sie den Sitz vor dem Rahmen. Wer für ein Pflegeheim oder einen Verleihp
 
 Unter 100 Stück entscheiden Sie zwischen den vier Modellen mit 100 bis 200 Stück Mindestbestellmenge, und das ist eine legitime Einschränkung, kein Verhandlungsproblem. Über 300 Stück werden die Klapp- und Lederlehnen-Modelle verfügbar, und die Frage verschiebt sich auf Ersatzteile und die Reinigbarkeit zwischen zwei Nutzern. In beiden Fällen gilt: Lassen Sie sich die Sitzhöhenspanne in Zentimetern schriftlich geben. Ein Lieferant, der das nicht beantworten kann, hat seine eigene Spezifikation nicht gelesen — und ein Duschstuhl, der nicht zur Kniekehlenhöhe passt, kommt aus einem Grund zurück, der nichts mit Qualität zu tun hat.
 
+Zwei Folgefragen entscheiden danach über die Nachbestellung: welche Sitzfläche die Wischdesinfektion im Haus übersteht — [Duschstuhl-Sitzflächen: HDPE, PU, Leder](/de/blog/shower-chair-seat-materials-disinfection-b2b-guide/) — und ob Armauflage oder Lehne zur gewählten Sitzgröße passen — [Duschstuhl: Armlehne oder ohne](/de/blog/shower-chair-armrest-backrest-configuration-b2b-guide/).
+
 ## FAQ
 
 **Ist eine höhere Traglast für ein Pflegeheim immer richtig?** Ja, im vernünftigen Rahmen. Ein 350-kg-Stuhl versorgt einen 60-kg-Bewohner genauso sicher wie ein 150-kg-Stuhl und erspart die zweite Artikelnummer für schwere Fälle. Der Preis dafür sind Stückpreis und Gewicht — die Edelstahlmodelle sind schwerer zwischen den Zimmern zu bewegen.

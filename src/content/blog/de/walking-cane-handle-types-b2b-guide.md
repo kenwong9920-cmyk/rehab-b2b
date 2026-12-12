@@ -90,6 +90,8 @@ Kaufen Sie den Griff für die Hand, nicht für die Preisliste. Drei Regeln decke
 
 Für die erste Bestellung: ein T-Griff-Faltstock und ein Konturmodell zu je 200 Stück in Standardfarbe. Dieses Paar prüft beide Griffphilosophien zum Preis eines Modells und zeigt innerhalb einer Saison, welcher Kunde Tragbarkeit und welcher Griffkomfort kauft. Erweitern Sie den Gewinner über die Oberfläche, nicht über ein zweites Modell.
 
+Zwei Grenzfälle bleiben: der Nutzer, der den Stock freihändig abstellen muss — [Vierfußstock: Gehstock mit eigenem Stand](/de/blog/quad-cane-freestanding-base-b2b-guide/) — und die Frage, wann statt eines Stocks eine Gehstütze die Last trägt — [Gehstock oder Krücke: Last und Auswahl](/de/blog/cane-vs-crutch-weight-bearing-b2b-guide/).
+
 ## FAQ
 
 **Ist ein T-Griff schwächer als ein anatomischer Griff?** Nein. Die veröffentlichte Belastung liegt bei beiden bei 100 kg, und darunter sitzt dasselbe Carbonrohr. Der Unterschied ist der Eintritt der Last in die Hand, nicht die Tragfähigkeit.

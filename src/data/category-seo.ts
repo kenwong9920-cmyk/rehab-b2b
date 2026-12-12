@@ -170,7 +170,7 @@ export const CATEGORY_SEO: Record<string, Record<string, CategorySeo>> = {
       description:
         'Sechs Rollatormodelle ab 100 Stück: Edelstahl-Rahmen, 2-Rad-Rollator mit Handbremse und gepolstertem Sitz, drei pädiatrische Gehwagen. Lieferung 15–30 Tage.',
       intro:
-        'JinDa fertigt in Zhongshan sechs Rollator- und Gehwagen-Modelle: drei für Erwachsene — darunter der Edelstahl-Rollator LM2002-S mit Leder-Sitz und der LM2002-S-W1 mit zwei Rädern und Handbremse — sowie drei pädiatrische Faltrollatoren für Kinder in der Genesung. Alle Rahmen sind pulverbeschichteter Edelstahl, beim LM2005T mit Kohlefaserbeinen. Mindestbestellmenge 100 Stück pro Modell, Lieferzeit 15–30 Tage.',
+        'Als Rollator-Fabrik in Zhongshan fertigt JinDa sechs Rollator- und Gehwagen-Modelle: drei für Erwachsene — darunter der Edelstahl-Rollator LM2002-S mit Leder-Sitz und der LM2002-S-W1 mit zwei Rädern und Handbremse — sowie drei pädiatrische Faltrollatoren für Kinder in der Genesung. Alle Rahmen sind pulverbeschichteter Edelstahl, beim LM2005T mit Kohlefaserbeinen. Mindestbestellmenge 100 Stück pro Modell, Lieferzeit 15–30 Tage. Im deutschsprachigen Handel laufen dieselben Geräte je nach Radzahl und Faltbarkeit als Rollator, Faltrollator, Gehrollator, Seniorenrollator oder Gehwagen — für die Großhandelsanfrage gilt in allen Fällen dieselbe Rahmenplattform mit 100 Stück pro Modell.',
       faqs: [
         {
           q: 'Welche Rollatormodelle fertigt JinDa und für wen sind sie gedacht?',

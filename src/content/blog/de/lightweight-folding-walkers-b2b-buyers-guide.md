@@ -72,7 +72,7 @@ Eine Einschränkung, die wir offen benennen: Der mechanische Festigkeitsnachweis
 
 ## Empfehlung für den Markteintritt
 
-Für ein erstes Europa-Sortiment drei Modelle führen: den LM2002-S-W1 als Volumen-Rollator, den LM2002-S als Sitz-Gehwagen für Pflege und postoperative Versorgung und ein Kinder-Modell passend zum Absatzkanal — LM2005T, wenn bedruckte Beine im Fachhandel tragen, LM2005B-S, wenn schwarz/gelb zum Regal passt. Den LM2002-S-W1-FS nur aufnehmen, wenn ein Kunde ausdrücklich Übergrößen braucht; der Bedarf ist real, aber schmal. Alle Spezifikationen stehen auf der Seite [Rollatoren und Gehwagen](/de/products/category/walkers/).
+Für ein erstes Europa-Sortiment drei Modelle führen: den LM2002-S-W1 als Volumen-Rollator, den LM2002-S als Sitz-Gehwagen für Pflege und postoperative Versorgung und ein Kinder-Modell passend zum Absatzkanal — LM2005T, wenn bedruckte Beine im Fachhandel tragen, LM2005B-S, wenn schwarz/gelb zum Regal passt. Den LM2002-S-W1-FS nur aufnehmen, wenn ein Kunde ausdrücklich Übergrößen braucht; der Bedarf ist real, aber schmal. Alle Spezifikationen stehen auf der Seite [Rollatoren und Gehwagen](/de/products/category/walkers/). Bei den Kinder-Modellen kommt die Größenfrage vor der Bestellung: Sitzbreite, Griffhöhe und Auswahl nach Körpergröße stehen im Beitrag [Kinderrollator: Maße richtig festlegen](/de/blog/pediatric-walker-sizing-b2b-guide/).
 
 ## Häufige Fragen
 

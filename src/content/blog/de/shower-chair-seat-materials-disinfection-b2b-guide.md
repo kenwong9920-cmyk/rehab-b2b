@@ -88,7 +88,7 @@ Für Fachhandel und E-Commerce verkaufen sich die Klapp-Ledermodelle über die O
 
 Drei Zeilen gehören ins Lastenheft, bevor der Preis kommt: Polymername, Sitzdicke und ob die Ablauflöcher durch die Schale gehen. Zwei dieser drei Angaben sind bei elf der vierzehn Modelle nicht veröffentlicht, und wer sie zuerst schriftlich beantwortet, gewinnt den technischen Vergleich ohne Preisdiskussion.
 
-Lieferzeit in der Familie: **15–30 Tage ab Auftragsbestätigung**. Die veröffentlichte FOB-Bandbreite für Badsicherheit liegt bei **10–15 US$ pro Stück** in Standardspezifikation, und das gesamte Sortiment steht auf der [Kategorieseite Badsicherheit](/de/products/category/bath-safety/).
+Lieferzeit in der Familie: **15–30 Tage ab Auftragsbestätigung**. Die veröffentlichte FOB-Bandbreite für Badsicherheit liegt bei **10–15 US$ pro Stück** in Standardspezifikation, und das gesamte Sortiment steht auf der [Kategorieseite Badsicherheit](/de/products/category/bath-safety/). Wer zwischen den beiden Rahmenwerkstoffen schwankt, findet den Vergleich im Beitrag [Duschstuhl: Aluminium oder Edelstahl](/de/blog/aluminium-vs-steel-shower-chairs-b2b-guide/).
 
 ## FAQ
 

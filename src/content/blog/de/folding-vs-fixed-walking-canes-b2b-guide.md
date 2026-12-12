@@ -89,6 +89,8 @@ Kaufen Sie den starren Stock, wenn der Nutzer weit geht und nie faltet; kaufen S
 
 Für die erste Bestellung nehmen Sie ein Faltmodell mit 200 Stück und ein starres Modell mit 200 Stück, beide in Standardfarbe, und stellen sie im eigenen Katalog nebeneinander. Das Paar testet beide Hälften des Marktes zum Preis einer Artikelnummer und zeigt Ihnen innerhalb einer Saison, welche Kunden Portabilität kaufen und welche Gewicht. Danach erweitern Sie den Gewinner um eine zweite Oberfläche statt um ein zweites Modell — Farbe ist das billigste Unterscheidungsmerkmal in dieser Reihe, und Gelenk, Kappe und Rohrdurchmesser sind innerhalb der Faltfamilie bereits gleich.
 
+Welcher Griff zu welchem Absatzkanal gehört, steht im Beitrag [Gehstock: T-Griff oder anatomischer](/de/blog/walking-cane-handle-types-b2b-guide/).
+
 ## FAQ
 
 **Ist ein Faltstock so stabil wie ein starrer Stock?** Die veröffentlichte Last ist bei beiden gleich, 100 kg, bei den Carbon-Modellen wie bei den starren. Der Unterschied liegt in der Wartung: Ein Faltstock hat Gelenke, die verriegelt bleiben müssen, und der Nutzer muss sie prüfen. Festigkeit ab Werk ist keine Zusage für Festigkeit nach zwei Jahren Falten.

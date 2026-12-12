@@ -94,6 +94,8 @@ Der Einstieg bei 30 Stück ist real, hat aber eine Folge: Ein Auftrag über 30 S
 5. **Konformitätserklärung je Modell anfordern, nicht je Kategorie.** ISO 13485 deckt die Fabrik, die Erklärung deckt das Produkt — und sie muss das eingeführte Modell nennen.
 6. **Einführer-Etikett und deutsche Gebrauchsanweisung mitkalkulieren.** Beides ist GPSR- bzw. Pflegekassen-Voraussetzung und beides fehlt regelmäßig im ersten Dokumentenpaket.
 
+Zwei Anschlussfragen klären sich vor der Bestellung: Faltmaß, Becken und Lastangabe je Modell stehen im Beitrag [Toilettenstuhl: Faltmaß, Becken, Last](/de/blog/commode-chair-folding-specification-b2b-guide/); wenn statt eines Stuhls nur eine Erhöhung gebraucht wird, im Beitrag [Toilettensitzerhöhung: 5 bis 8 cm](/de/blog/toilet-seat-height-riser-or-frame-b2b-guide/).
+
 ## FAQ
 
 **Kann einer dieser Toilettenstühle über einer vorhandenen Toilette genutzt werden?**
