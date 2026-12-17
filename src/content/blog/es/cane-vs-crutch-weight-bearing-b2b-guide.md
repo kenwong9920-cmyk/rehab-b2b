@@ -87,6 +87,8 @@ Un **bastón regulable** que cubra 72–96,5 cm, porque ese solo modelo sirve al
 
 Cuatro líneas en el pedido: el rango de altura en centímetros que necesita su mercado, la carga con su base por modelo, la longitud plegada y la contera como línea de recambio. El mínimo es por modelo y por color, no por pedido: un primer contenedor con tres modelos es la vía normal. La gama completa está en la [página de categoría de bastones](/es/products/category/walking-canes/) y las muletas en la [página de categoría de muletas](/es/products/category/crutches/), con un plazo de 15 a 30 días desde la confirmación.
 
+La altura de puño que corresponde a cada estatura, el hueco bajo la axila y la carga declarada de las 21 referencias de muletas están detallados en [Muletas: talla y carga admisible](/es/blog/crutch-sizing-load-limits-b2b-guide/).
+
 ## FAQ
 
 **¿Sirve un bastón para carga parcial y para equilibrio simple?** Sí, si su rango de altura cubre su mercado. Lo que cambia la referencia es la necesidad de que la ayuda se sostenga sola: eso es el de cuatro puntos, no el de uno.

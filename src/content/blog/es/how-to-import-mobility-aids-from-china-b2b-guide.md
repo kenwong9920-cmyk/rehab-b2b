@@ -88,6 +88,8 @@ Compre el primer contenedor por calidad documental, no por el FOB más bajo. Un 
 
 La lista completa de modelos está en la [categoría de andadores y rollators](/es/products/category/walkers/); cómo se organiza la producción y qué controles se aplican figura en la [página de fábrica](/es/factory/).
 
+Antes de redactar las líneas de pedido, [Muletas: talla y carga admisible](/es/blog/crutch-sizing-load-limits-b2b-guide/) reúne la altura de puño por estatura, el hueco bajo la axila y la carga declarada de las 21 referencias de muletas.
+
 ## FAQ
 
 **¿Necesito registro de importador en la UE?**

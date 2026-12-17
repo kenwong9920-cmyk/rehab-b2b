@@ -78,3 +78,5 @@ Las muletas son clase I según el MDR 2017/745, así que la conformidad es una d
 6. Si la referencia es exclusiva de un material. En esta serie, el LM4401 no lo es.
 
 La [categoría de muletas](/es/products/category/crutches/) va de modelos de antebrazo de 0,49 kg a bastidores axilares de 1,15 kg, y la construcción de la punta no sigue ningún orden de precio reconocible. Sigue el mercado para el que se diseñó el modelo, que es justo lo que hay que preguntar en lugar de suponer.
+
+Cómo convertir esas respuestas en una línea de pedido —altura de puño por estatura, hueco bajo la axila y carga declarada de las 21 referencias— está en [Muletas: talla y carga admisible](/es/blog/crutch-sizing-load-limits-b2b-guide/).
